@@ -1,550 +1,191 @@
 {
- "date": "2026-11-30",
- "generatedAt": "2026-11-30T05:05:42.298Z",
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T05:05:28.907Z",
  "requests": {
-  "footballData": 5,
-  "odds": 3,
-  "oddsCreditsLeft": 388
+  "footballData": 3,
+  "odds": 1,
+  "oddsCreditsLeft": 498
  },
- "scanned": 5,
- "analysed": 5,
- "slips": [
-  {
-   "legs": [
-    {
-     "fixtureId": 558516,
-     "label": "Atalanta over 0.5 goals",
-     "settle": {
-      "kind": "away_ou",
-      "side": "over",
-      "line": 0.5
-     },
-     "fair": 0.8427621990721246,
-     "model": 0.8756336812121234,
-     "odd": 1.12,
-     "estimated": true,
-     "p": 0.8559107919281241,
-     "edge": -0.041379913040500926,
-     "gap": 0.0328714821399988,
-     "ctx": {
-      "match": "Lecce v Atalanta",
-      "league": "Serie A",
-      "kickoff": "2026-11-30T17:30:00Z",
-      "referee": null,
-      "xg": [
-       1.27,
-       2.08
-      ],
-      "marketXg": [
-       1.21,
-       1.85
-      ],
-      "books": 25,
-      "why": [
-       "15th (LLLDL) v 12th (DDLWD)",
-       "xG bookies 1.21–1.85, model 1.27–2.08",
-       "Lecce home: 5-12 in 5; Atalanta away: 6-9 in 5",
-       "Lecce relegation battle; Atalanta relegation battle"
-      ]
-     }
-    },
-    {
-     "fixtureId": 558510,
-     "label": "Milan draw no bet",
-     "settle": {
-      "kind": "dnb",
-      "side": "away"
-     },
-     "fair": 0.8037985211171765,
-     "model": 0.838685027192912,
-     "odd": 1.28,
-     "estimated": true,
-     "note": "refund if draw",
-     "p": 0.8177531235474707,
-     "edge": 0.04672399814076256,
-     "gap": 0.03488650607573551,
-     "ctx": {
-      "match": "Cagliari v Milan",
-      "league": "Serie A",
-      "kickoff": "2026-11-30T19:45:00Z",
-      "referee": null,
-      "xg": [
-       0.7,
-       1.52
-      ],
-      "marketXg": [
-       0.96,
-       1.75
-      ],
-      "books": 25,
-      "why": [
-       "11th (LLLWL) v 5th (WLWWW)",
-       "xG bookies 0.96–1.75, model 0.70–1.52",
-       "Cagliari home: 3-4 in 5; Milan away: 10-6 in 6"
-      ]
-     }
-    },
-    {
-     "fixtureId": 564763,
-     "label": "Under 3.5 goals",
-     "settle": {
-      "kind": "ou",
-      "side": "under",
-      "line": 3.5
-     },
-     "fair": 0.7942455299324854,
-     "model": 0.9030394677876908,
-     "odd": 1.19,
-     "estimated": true,
-     "p": 0.8242455299324855,
-     "edge": -0.01914781938034238,
-     "gap": 0.10879393785520541,
-     "ctx": {
-      "match": "Espanyol v Getafe",
-      "league": "La Liga",
-      "kickoff": "2026-11-30T20:00:00Z",
-      "referee": null,
-      "xg": [
-       1.39,
-       0.34
-      ],
-      "marketXg": [
-       1.43,
-       0.9
-      ],
-      "books": 21,
-      "why": [
-       "12th (LLWDW) v 18th (DLWLL)",
-       "xG bookies 1.43–0.90, model 1.39–0.34",
-       "Espanyol home: 6-7 in 6; Getafe away: 0-14 in 6",
-       "Espanyol relegation battle; Getafe in relegation zone"
-      ]
-     }
-    }
-   ],
-   "totalOdds": 1.71,
-   "prob": 0.577,
-   "ev": -0.016,
-   "result": "pending",
-   "paidOdds": null
-  }
- ],
+ "scanned": 1,
+ "analysed": 1,
+ "slips": [],
  "topLegs": [
   {
-   "fixtureId": 558516,
+   "fixtureId": 560668,
    "label": "Over 1.5 goals",
    "settle": {
     "kind": "ou",
     "side": "over",
     "line": 1.5
    },
-   "fair": 0.8183865892328926,
-   "model": 0.8557553924756119,
-   "odd": 1.15,
+   "fair": 0.7965858950737763,
+   "model": 0.9128272544449667,
+   "odd": 1.18,
    "estimated": true,
-   "p": 0.8333341105299803,
-   "edge": -0.041665772890522756,
-   "gap": 0.037368803242719295,
-   "match": "Lecce v Atalanta",
-   "league": "Serie A",
-   "kickoff": "2026-11-30T17:30:00Z"
+   "p": 0.8265858950737763,
+   "edge": -0.02462864381294394,
+   "gap": 0.1162413593711904,
+   "match": "Coventry City v Ipswich Town",
+   "league": "Premier League",
+   "kickoff": "2026-12-01T20:00:00Z"
   },
   {
-   "fixtureId": 558516,
-   "label": "Atalanta over 0.5 goals",
+   "fixtureId": 560668,
+   "label": "Coventry City over 0.5 goals",
    "settle": {
-    "kind": "away_ou",
+    "kind": "home_ou",
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.8427621990721246,
-   "model": 0.8756336812121234,
-   "odd": 1.12,
+   "fair": 0.7850821249327782,
+   "model": 0.8823899653095806,
+   "odd": 1.2,
    "estimated": true,
-   "p": 0.8559107919281241,
-   "edge": -0.041379913040500926,
-   "gap": 0.0328714821399988,
-   "match": "Lecce v Atalanta",
-   "league": "Serie A",
-   "kickoff": "2026-11-30T17:30:00Z"
-  },
-  {
-   "fixtureId": 558510,
-   "label": "Milan or draw (double chance)",
-   "settle": {
-    "kind": "dc",
-    "side": "da"
-   },
-   "fair": 0.8037985211171765,
-   "model": 0.838685027192912,
-   "odd": 1.17,
-   "estimated": true,
-   "p": 0.8177531235474707,
-   "edge": -0.043228845449459374,
-   "gap": 0.03488650607573551,
-   "match": "Cagliari v Milan",
-   "league": "Serie A",
-   "kickoff": "2026-11-30T19:45:00Z"
-  },
-  {
-   "fixtureId": 558510,
-   "label": "Milan draw no bet",
-   "settle": {
-    "kind": "dnb",
-    "side": "away"
-   },
-   "fair": 0.8037985211171765,
-   "model": 0.838685027192912,
-   "odd": 1.28,
-   "estimated": true,
-   "note": "refund if draw",
-   "p": 0.8177531235474707,
-   "edge": 0.04672399814076256,
-   "gap": 0.03488650607573551,
-   "match": "Cagliari v Milan",
-   "league": "Serie A",
-   "kickoff": "2026-11-30T19:45:00Z"
-  },
-  {
-   "fixtureId": 567359,
-   "label": "Braga draw no bet",
-   "settle": {
-    "kind": "dnb",
-    "side": "away"
-   },
-   "fair": 0.8633498271537992,
-   "model": 0.9065329734431602,
-   "odd": 1.14,
-   "estimated": true,
-   "note": "refund if draw",
-   "p": 0.8806230856695436,
-   "edge": 0.003910317663279539,
-   "gap": 0.04318314628936104,
-   "match": "Casa Pia v Braga",
-   "league": "Primeira Liga",
-   "kickoff": "2026-11-30T20:15:00Z"
-  },
-  {
-   "fixtureId": 564763,
-   "label": "Espanyol or draw (double chance)",
-   "settle": {
-    "kind": "dc",
-    "side": "hd"
-   },
-   "fair": 0.7766479231291966,
-   "model": 0.9174551015350014,
-   "odd": 1.21,
-   "estimated": true,
-   "p": 0.8066479231291966,
-   "edge": -0.023956013013672117,
-   "gap": 0.1408071784058048,
-   "match": "Espanyol v Getafe",
-   "league": "La Liga",
-   "kickoff": "2026-11-30T20:00:00Z"
-  },
-  {
-   "fixtureId": 564763,
-   "label": "Espanyol draw no bet",
-   "settle": {
-    "kind": "dnb",
-    "side": "home"
-   },
-   "fair": 0.7766479231291966,
-   "model": 0.9174551015350014,
-   "odd": 1.38,
-   "estimated": true,
-   "note": "refund if draw",
-   "p": 0.8066479231291966,
-   "edge": 0.11317413391829123,
-   "gap": 0.1408071784058048,
-   "match": "Espanyol v Getafe",
-   "league": "La Liga",
-   "kickoff": "2026-11-30T20:00:00Z"
-  },
-  {
-   "fixtureId": 564763,
-   "label": "Under 3.5 goals",
-   "settle": {
-    "kind": "ou",
-    "side": "under",
-    "line": 3.5
-   },
-   "fair": 0.7942455299324854,
-   "model": 0.9030394677876908,
-   "odd": 1.19,
-   "estimated": true,
-   "p": 0.8242455299324855,
-   "edge": -0.01914781938034238,
-   "gap": 0.10879393785520541,
-   "match": "Espanyol v Getafe",
-   "league": "La Liga",
-   "kickoff": "2026-11-30T20:00:00Z"
+   "p": 0.8150821249327782,
+   "edge": -0.02190145008066624,
+   "gap": 0.0973078403768024,
+   "match": "Coventry City v Ipswich Town",
+   "league": "Premier League",
+   "kickoff": "2026-12-01T20:00:00Z"
   }
  ],
  "notice": null,
  "stats": {
-  "settled": 7,
-  "won": 4,
-  "hitRate": 0.5714285714285714,
-  "expectedWins": 4.06,
-  "profitUnits": -0.36,
-  "roi": -0.05142857142857144,
-  "streak": 1
+  "settled": 8,
+  "won": 5,
+  "hitRate": 0.625,
+  "expectedWins": 4.63,
+  "profitUnits": 0.35,
+  "roi": 0.04374999999999998,
+  "streak": 2
  },
  "yesterday": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "slips": [
    {
     "legs": [
      {
-      "fixtureId": 561976,
-      "label": "Swansea over 0.5 goals",
+      "fixtureId": 558516,
+      "label": "Atalanta over 0.5 goals",
       "settle": {
-       "kind": "home_ou",
+       "kind": "away_ou",
        "side": "over",
        "line": 0.5
       },
-      "fair": 0.8367539434226444,
-      "model": 0.9612229219735368,
-      "odd": 1.13,
-      "estimated": true,
-      "p": 0.8667539434226444,
-      "edge": -0.02056804393241185,
-      "gap": 0.12446897855089234,
-      "ctx": {
-       "match": "Swansea v Cardiff",
-       "league": "Championship",
-       "kickoff": "2026-11-29T12:00:00Z",
-       "referee": null,
-       "xg": [
-        3.25,
-        1.24
-       ],
-       "marketXg": [
-        1.81,
-        1.49
-       ],
-       "books": 22,
-       "why": [
-        "13th (WLLDL) v 18th (LDWLL)",
-        "xG bookies 1.81–1.49, model 3.25–1.24",
-        "Swansea home: 8-3 in 3; Cardiff away: 1-5 in 2"
-       ]
-      },
-      "result": "won",
-      "score": "3-0"
-     },
-     {
-      "fixtureId": 564758,
-      "label": "Under 4.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "under",
-       "line": 4.5
-      },
-      "fair": 0.8437623936988151,
-      "model": 0.9374657349348646,
+      "fair": 0.8427621990721246,
+      "model": 0.8756336812121234,
       "odd": 1.12,
       "estimated": true,
-      "p": 0.8737623936988151,
-      "edge": -0.021386119057326902,
-      "gap": 0.09370334123604951,
+      "p": 0.8559107919281241,
+      "edge": -0.041379913040500926,
+      "gap": 0.0328714821399988,
       "ctx": {
-       "match": "Celta v Villarreal",
-       "league": "La Liga",
-       "kickoff": "2026-11-29T17:30:00Z",
+       "match": "Lecce v Atalanta",
+       "league": "Serie A",
+       "kickoff": "2026-11-30T17:30:00Z",
        "referee": null,
        "xg": [
-        1.09,
-        1.01
+        1.27,
+        2.08
        ],
        "marketXg": [
-        1.39,
-        1.44
+        1.21,
+        1.85
        ],
-       "books": 21,
+       "books": 25,
        "why": [
-        "15th (WDLDL) v 10th (DWLWL)",
-        "xG bookies 1.39–1.44, model 1.09–1.01",
-        "Celta home: 9-6 in 7; Villarreal away: 11-11 in 7",
-        "Celta relegation battle"
+        "15th (LLLDL) v 12th (DDLWD)",
+        "xG bookies 1.21–1.85, model 1.27–2.08",
+        "Lecce home: 5-12 in 5; Atalanta away: 6-9 in 5",
+        "Lecce relegation battle; Atalanta relegation battle"
        ]
       },
       "result": "won",
       "score": "1-2"
      },
      {
-      "fixtureId": 567363,
-      "label": "Gil Vicente draw no bet",
-      "settle": {
-       "kind": "dnb",
-       "side": "home"
-      },
-      "fair": 0.7771575199654865,
-      "model": 0.9065879085246789,
-      "odd": 1.35,
-      "estimated": true,
-      "note": "refund if draw",
-      "p": 0.8071575199654866,
-      "edge": 0.08966265195340695,
-      "gap": 0.1294303885591923,
-      "ctx": {
-       "match": "Gil Vicente v Estoril Praia",
-       "league": "Primeira Liga",
-       "kickoff": "2026-11-29T18:00:00Z",
-       "referee": null,
-       "xg": [
-        1.29,
-        0.35
-       ],
-       "marketXg": [
-        1.63,
-        0.99
-       ],
-       "books": 20,
-       "why": [
-        "7th (WWLDW) v 18th (LLLLL)",
-        "xG bookies 1.63–0.99, model 1.29–0.35",
-        "Gil Vicente home: 4-3 in 6; Estoril Praia away: 2-11 in 5",
-        "Estoril Praia in relegation zone"
-       ]
-      },
-      "result": "won",
-      "score": "4-1"
-     }
-    ],
-    "totalOdds": 1.71,
-    "prob": 0.611,
-    "ev": 0.044,
-    "result": "won",
-    "paidOdds": 1.71
-   },
-   {
-    "legs": [
-     {
-      "fixtureId": 560659,
-      "label": "Brighton Hove or draw (double chance)",
-      "settle": {
-       "kind": "dc",
-       "side": "hd"
-      },
-      "fair": 0.8240635641316687,
-      "model": 0.9489749083850081,
-      "odd": 1.14,
-      "estimated": true,
-      "p": 0.8540635641316687,
-      "edge": -0.02636753688989768,
-      "gap": 0.12491134425333938,
-      "ctx": {
-       "match": "Brighton Hove v Newcastle",
-       "league": "Premier League",
-       "kickoff": "2026-11-29T14:05:00Z",
-       "referee": null,
-       "xg": [
-        2.7,
-        0.57
-       ],
-       "marketXg": [
-        2.15,
-        1.07
-       ],
-       "books": 25,
-       "why": [
-        "2nd (WLWWL) v 13th (LWLDD)",
-        "xG bookies 2.15–1.07, model 2.70–0.57",
-        "Brighton Hove home: 15-1 in 5; Newcastle away: 7-9 in 5",
-        "Brighton Hove title race"
-       ]
-      },
-      "result": "lost",
-      "score": "0-1"
-     },
-     {
-      "fixtureId": 555104,
-      "label": "Flamengo draw no bet",
+      "fixtureId": 558510,
+      "label": "Milan draw no bet",
       "settle": {
        "kind": "dnb",
        "side": "away"
       },
-      "fair": 0.7815302577361235,
-      "model": 0.8488999094925035,
-      "odd": 1.32,
+      "fair": 0.8037985211171765,
+      "model": 0.838685027192912,
+      "odd": 1.28,
       "estimated": true,
       "note": "refund if draw",
-      "p": 0.8084781184386756,
-      "edge": 0.06719111633905173,
-      "gap": 0.06736965175637999,
+      "p": 0.8177531235474707,
+      "edge": 0.04672399814076256,
+      "gap": 0.03488650607573551,
       "ctx": {
-       "match": "Coritiba v Flamengo",
-       "league": "Brasileirão",
-       "kickoff": "2026-11-29T19:00:00Z",
+       "match": "Cagliari v Milan",
+       "league": "Serie A",
+       "kickoff": "2026-11-30T19:45:00Z",
        "referee": null,
        "xg": [
-        0.83,
-        1.88
+        0.7,
+        1.52
        ],
        "marketXg": [
-        1.07,
-        1.84
+        0.96,
+        1.75
        ],
-       "books": 24,
+       "books": 25,
        "why": [
-        "12th (LWLLW) v 1st (WWWWD)",
-        "xG bookies 1.07–1.84, model 0.83–1.88",
-        "Coritiba home: 22-22 in 18; Flamengo away: 37-17 in 18",
-        "Flamengo title race",
-        "met this season: 3-0"
-       ]
-      },
-      "result": "void",
-      "score": "2-2"
-     },
-     {
-      "fixtureId": 555106,
-      "label": "Under 4.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "under",
-       "line": 4.5
-      },
-      "fair": 0.8317786450221418,
-      "model": 0.91760171310178,
-      "odd": 1.13,
-      "estimated": true,
-      "p": 0.8617786450221419,
-      "edge": -0.02619013112497981,
-      "gap": 0.08582306807963813,
-      "ctx": {
-       "match": "Internacional v Bragantino",
-       "league": "Brasileirão",
-       "kickoff": "2026-11-29T21:30:00Z",
-       "referee": null,
-       "xg": [
-        1.21,
-        1.08
-       ],
-       "marketXg": [
-        1.7,
-        1.2
-       ],
-       "books": 24,
-       "why": [
-        "18th (WLWLL) v 8th (LWWLW)",
-        "xG bookies 1.70–1.20, model 1.21–1.08",
-        "Internacional home: 24-22 in 18; Bragantino away: 16-23 in 18",
-        "Internacional in relegation zone",
-        "met this season: 3-1"
+        "11th (LLLWL) v 5th (WLWWW)",
+        "xG bookies 0.96–1.75, model 0.70–1.52",
+        "Cagliari home: 3-4 in 5; Milan away: 10-6 in 6"
        ]
       },
       "result": "won",
-      "score": "1-0"
+      "score": "0-1"
+     },
+     {
+      "fixtureId": 564763,
+      "label": "Under 3.5 goals",
+      "settle": {
+       "kind": "ou",
+       "side": "under",
+       "line": 3.5
+      },
+      "fair": 0.7942455299324854,
+      "model": 0.9030394677876908,
+      "odd": 1.19,
+      "estimated": true,
+      "p": 0.8242455299324855,
+      "edge": -0.01914781938034238,
+      "gap": 0.10879393785520541,
+      "ctx": {
+       "match": "Espanyol v Getafe",
+       "league": "La Liga",
+       "kickoff": "2026-11-30T20:00:00Z",
+       "referee": null,
+       "xg": [
+        1.39,
+        0.34
+       ],
+       "marketXg": [
+        1.43,
+        0.9
+       ],
+       "books": 21,
+       "why": [
+        "12th (LLWDW) v 18th (DLWLL)",
+        "xG bookies 1.43–0.90, model 1.39–0.34",
+        "Espanyol home: 6-7 in 6; Getafe away: 0-14 in 6",
+        "Espanyol relegation battle; Getafe in relegation zone"
+       ]
+      },
+      "result": "won",
+      "score": "0-0"
      }
     ],
-    "totalOdds": 1.7,
-    "prob": 0.595,
-    "ev": 0.012,
-    "result": "lost",
-    "paidOdds": 0
+    "totalOdds": 1.71,
+    "prob": 0.577,
+    "ev": -0.016,
+    "result": "won",
+    "paidOdds": 1.71
    }
   ]
  }
