@@ -1,51 +1,342 @@
 {
- "date": "2026-12-03",
- "generatedAt": "2026-12-03T05:05:27.229Z",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T05:05:59.758Z",
  "requests": {
-  "footballData": 3,
-  "odds": 1,
-  "oddsCreditsLeft": 488
+  "footballData": 8,
+  "odds": 7,
+  "oddsCreditsLeft": 474
  },
- "scanned": 1,
- "analysed": 1,
- "slips": [],
+ "scanned": 7,
+ "analysed": 7,
+ "slips": [
+  {
+   "legs": [
+    {
+     "fixtureId": 558812,
+     "label": "Telstar over 0.5 goals",
+     "settle": {
+      "kind": "home_ou",
+      "side": "over",
+      "line": 0.5
+     },
+     "fair": 0.7654296186320296,
+     "model": 0.8742808340807267,
+     "odd": 1.23,
+     "estimated": true,
+     "p": 0.7954296186320297,
+     "edge": -0.021621569082603487,
+     "gap": 0.10885121544869703,
+     "ctx": {
+      "match": "Telstar v Groningen",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-04T19:00:00Z",
+      "referee": null,
+      "xg": [
+       2.07,
+       2.95
+      ],
+      "marketXg": [
+       1.45,
+       1.73
+      ],
+      "books": 21,
+      "why": [
+       "16th (LWDLL) v 11th (DLLLD)",
+       "xG bookies 1.45–1.73, model 2.07–2.95",
+       "Telstar home: 13-20 in 7; Groningen away: 16-14 in 6",
+       "Telstar in relegation zone; Groningen relegation battle"
+      ]
+     }
+    },
+    {
+     "fixtureId": 558502,
+     "label": "Roma draw no bet",
+     "settle": {
+      "kind": "dnb",
+      "side": "away"
+     },
+     "fair": 0.8001722008011081,
+     "model": 0.8873467727313923,
+     "odd": 1.28,
+     "estimated": true,
+     "note": "refund if draw",
+     "p": 0.8301722008011081,
+     "edge": 0.06262041702541832,
+     "gap": 0.08717457193028422,
+     "ctx": {
+      "match": "Bologna v Roma",
+      "league": "Serie A",
+      "kickoff": "2026-12-04T19:45:00Z",
+      "referee": null,
+      "xg": [
+       0.95,
+       2.56
+      ],
+      "marketXg": [
+       1.01,
+       1.83
+      ],
+      "books": 24,
+      "why": [
+       "9th (WWWDD) v 2nd (WWWWW)",
+       "xG bookies 1.01–1.83, model 0.95–2.56",
+       "Bologna home: 7-9 in 6; Roma away: 19-6 in 6",
+       "Roma title race"
+      ]
+     }
+    },
+    {
+     "fixtureId": 567365,
+     "label": "Over 1.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "over",
+      "line": 1.5
+     },
+     "fair": 0.8384189857570052,
+     "model": 0.892346979818237,
+     "odd": 1.13,
+     "estimated": true,
+     "p": 0.8599901833814979,
+     "edge": -0.02821109277890743,
+     "gap": 0.05392799406123172,
+     "ctx": {
+      "match": "Sporting CP v Marítimo",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-04T20:15:00Z",
+      "referee": null,
+      "xg": [
+       2.89,
+       0.85
+      ],
+      "marketXg": [
+       2.66,
+       0.57
+      ],
+      "books": 17,
+      "why": [
+       "3rd (WLWWL) v 16th (DLLLL)",
+       "xG bookies 2.66–0.57, model 2.89–0.85",
+       "Sporting CP home: 12-7 in 6; Marítimo away: 5-12 in 5",
+       "Sporting CP title race; Marítimo in relegation zone"
+      ]
+     }
+    }
+   ],
+   "totalOdds": 1.78,
+   "prob": 0.568,
+   "ev": 0.01,
+   "result": "pending",
+   "paidOdds": null
+  }
+ ],
  "topLegs": [
   {
-   "fixtureId": 560662,
-   "label": "Tottenham or draw (double chance)",
+   "fixtureId": 558812,
+   "label": "Over 1.5 goals",
    "settle": {
-    "kind": "dc",
-    "side": "hd"
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
    },
-   "fair": 0.7945013656903346,
-   "model": 0.824609395164597,
-   "odd": 1.19,
+   "fair": 0.8338722018278223,
+   "model": 0.9636802944772807,
+   "odd": 1.13,
    "estimated": true,
-   "p": 0.8065445774800395,
-   "edge": -0.040211952798753,
-   "gap": 0.030108029474262388,
-   "match": "Tottenham v Fulham",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00Z"
+   "p": 0.8638722018278223,
+   "edge": -0.023824411934560863,
+   "gap": 0.12980809264945836,
+   "match": "Telstar v Groningen",
+   "league": "Eredivisie",
+   "kickoff": "2026-12-04T19:00:00Z"
   },
   {
-   "fixtureId": 560662,
-   "label": "Tottenham draw no bet",
+   "fixtureId": 558812,
+   "label": "Over 0.5 first-half goals",
+   "settle": {
+    "kind": "fh_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.7506827683375613,
+   "model": 0.8855500392347546,
+   "odd": 1.26,
+   "estimated": true,
+   "p": 0.7806827683375613,
+   "edge": -0.01633971189467276,
+   "gap": 0.1348672708971933,
+   "match": "Telstar v Groningen",
+   "league": "Eredivisie",
+   "kickoff": "2026-12-04T19:00:00Z"
+  },
+  {
+   "fixtureId": 558812,
+   "label": "Telstar over 0.5 goals",
+   "settle": {
+    "kind": "home_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.7654296186320296,
+   "model": 0.8742808340807267,
+   "odd": 1.23,
+   "estimated": true,
+   "p": 0.7954296186320297,
+   "edge": -0.021621569082603487,
+   "gap": 0.10885121544869703,
+   "match": "Telstar v Groningen",
+   "league": "Eredivisie",
+   "kickoff": "2026-12-04T19:00:00Z"
+  },
+  {
+   "fixtureId": 558812,
+   "label": "Groningen over 0.5 goals",
+   "settle": {
+    "kind": "away_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.8218265752233499,
+   "model": 0.947826255846479,
+   "odd": 1.15,
+   "estimated": true,
+   "p": 0.8518265752233499,
+   "edge": -0.020399438493147626,
+   "gap": 0.12599968062312905,
+   "match": "Telstar v Groningen",
+   "league": "Eredivisie",
+   "kickoff": "2026-12-04T19:00:00Z"
+  },
+  {
+   "fixtureId": 558502,
+   "label": "Roma or draw (double chance)",
+   "settle": {
+    "kind": "dc",
+    "side": "da"
+   },
+   "fair": 0.8001722008011081,
+   "model": 0.8873467727313923,
+   "odd": 1.18,
+   "estimated": true,
+   "p": 0.8301722008011081,
+   "edge": -0.02039680305469249,
+   "gap": 0.08717457193028422,
+   "match": "Bologna v Roma",
+   "league": "Serie A",
+   "kickoff": "2026-12-04T19:45:00Z"
+  },
+  {
+   "fixtureId": 558502,
+   "label": "Bologna or Roma (no draw)",
+   "settle": {
+    "kind": "dc",
+    "side": "ha"
+   },
+   "fair": 0.7581701793134429,
+   "model": 0.8275825195007511,
+   "odd": 1.24,
+   "estimated": true,
+   "p": 0.7859351153883662,
+   "edge": -0.02544045691842589,
+   "gap": 0.06941234018730824,
+   "match": "Bologna v Roma",
+   "league": "Serie A",
+   "kickoff": "2026-12-04T19:45:00Z"
+  },
+  {
+   "fixtureId": 558502,
+   "label": "Roma draw no bet",
    "settle": {
     "kind": "dnb",
-    "side": "home"
+    "side": "away"
    },
-   "fair": 0.7945013656903346,
-   "model": 0.824609395164597,
-   "odd": 1.3,
+   "fair": 0.8001722008011081,
+   "model": 0.8873467727313923,
+   "odd": 1.28,
    "estimated": true,
    "note": "refund if draw",
-   "p": 0.8065445774800395,
-   "edge": 0.04850795072405134,
-   "gap": 0.030108029474262388,
-   "match": "Tottenham v Fulham",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00Z"
+   "p": 0.8301722008011081,
+   "edge": 0.06262041702541832,
+   "gap": 0.08717457193028422,
+   "match": "Bologna v Roma",
+   "league": "Serie A",
+   "kickoff": "2026-12-04T19:45:00Z"
+  },
+  {
+   "fixtureId": 558502,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.7838879067829734,
+   "model": 0.8715786566893249,
+   "odd": 1.2,
+   "estimated": true,
+   "p": 0.8138879067829734,
+   "edge": -0.023334511860432006,
+   "gap": 0.0876907499063515,
+   "match": "Bologna v Roma",
+   "league": "Serie A",
+   "kickoff": "2026-12-04T19:45:00Z"
+  },
+  {
+   "fixtureId": 558502,
+   "label": "Roma over 0.5 goals",
+   "settle": {
+    "kind": "away_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.8387817828224752,
+   "model": 0.9228616803756898,
+   "odd": 1.12,
+   "estimated": true,
+   "p": 0.8687817828224752,
+   "edge": -0.02696440323882765,
+   "gap": 0.08407989755321466,
+   "match": "Bologna v Roma",
+   "league": "Serie A",
+   "kickoff": "2026-12-04T19:45:00Z"
+  },
+  {
+   "fixtureId": 564770,
+   "label": "Under 3.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 3.5
+   },
+   "fair": 0.7549013200743303,
+   "model": 0.8522725454525606,
+   "odd": 1.25,
+   "estimated": true,
+   "p": 0.7849013200743303,
+   "edge": -0.01887334990708711,
+   "gap": 0.09737122537823029,
+   "match": "Alavés v Espanyol",
+   "league": "La Liga",
+   "kickoff": "2026-12-04T20:00:00Z"
+  },
+  {
+   "fixtureId": 567365,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.8384189857570052,
+   "model": 0.892346979818237,
+   "odd": 1.13,
+   "estimated": true,
+   "p": 0.8599901833814979,
+   "edge": -0.02821109277890743,
+   "gap": 0.05392799406123172,
+   "match": "Sporting CP v Marítimo",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-04T20:15:00Z"
   }
  ],
  "notice": null,
@@ -59,301 +350,7 @@
   "streak": 3
  },
  "yesterday": {
-  "date": "2026-12-02",
-  "slips": [
-   {
-    "legs": [
-     {
-      "fixtureId": 560669,
-      "label": "Under 4.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "under",
-       "line": 4.5
-      },
-      "fair": 0.8067988222433194,
-      "model": 0.8920845308996604,
-      "odd": 1.17,
-      "estimated": true,
-      "p": 0.8367988222433195,
-      "edge": -0.02094537797531626,
-      "gap": 0.085285708656341,
-      "ctx": {
-       "match": "Man City v Leeds United",
-       "league": "Premier League",
-       "kickoff": "2026-12-02T19:30:00Z",
-       "referee": null,
-       "xg": [
-        1.19,
-        1.3
-       ],
-       "marketXg": [
-        1.98,
-        1.07
-       ],
-       "books": 25,
-       "why": [
-        "2nd (LLLDD) v 7th (DLWWW)",
-        "xG bookies 1.98–1.07, model 1.19–1.30",
-        "Man City home: 12-8 in 6; Leeds United away: 7-6 in 6",
-        "Man City title race"
-       ]
-      },
-      "result": "won",
-      "score": "2-0"
-     },
-     {
-      "fixtureId": 560665,
-      "label": "Chelsea draw no bet",
-      "settle": {
-       "kind": "dnb",
-       "side": "home"
-      },
-      "fair": 0.8162487168206483,
-      "model": 0.8597334767156374,
-      "odd": 1.23,
-      "estimated": true,
-      "note": "refund if draw",
-      "p": 0.8336426207786438,
-      "edge": 0.025380423557731957,
-      "gap": 0.04348475989498912,
-      "ctx": {
-       "match": "Chelsea v Crystal Palace",
-       "league": "Premier League",
-       "kickoff": "2026-12-02T19:30:00Z",
-       "referee": null,
-       "xg": [
-        2.98,
-        1.35
-       ],
-       "marketXg": [
-        2.15,
-        1.11
-       ],
-       "books": 25,
-       "why": [
-        "11th (LWLLL) v 20th (LLLLL)",
-        "xG bookies 2.15–1.11, model 2.98–1.35",
-        "Chelsea home: 14-12 in 6; Crystal Palace away: 5-14 in 6",
-        "Crystal Palace in relegation zone"
-       ]
-      },
-      "result": "won",
-      "score": "2-1"
-     },
-     {
-      "fixtureId": 560663,
-      "label": "Under 4.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "under",
-       "line": 4.5
-      },
-      "fair": 0.7960513949912458,
-      "model": 0.8980702619040037,
-      "odd": 1.19,
-      "estimated": true,
-      "p": 0.8260513949912458,
-      "edge": -0.01699883996041751,
-      "gap": 0.10201886691275797,
-      "ctx": {
-       "match": "Liverpool v Sunderland",
-       "league": "Premier League",
-       "kickoff": "2026-12-02T19:30:00Z",
-       "referee": null,
-       "xg": [
-        1.82,
-        0.63
-       ],
-       "marketXg": [
-        2.39,
-        0.72
-       ],
-       "books": 25,
-       "why": [
-        "4th (WLWWD) v 18th (DLWDL)",
-        "xG bookies 2.39–0.72, model 1.82–0.63",
-        "Liverpool home: 8-6 in 6; Sunderland away: 6-13 in 6",
-        "Sunderland in relegation zone"
-       ]
-      },
-      "result": "won",
-      "score": "2-1"
-     }
-    ],
-    "totalOdds": 1.71,
-    "prob": 0.576,
-    "ev": -0.013,
-    "result": "won",
-    "paidOdds": 1.71
-   },
-   {
-    "legs": [
-     {
-      "fixtureId": 564855,
-      "label": "Real Madrid draw no bet",
-      "settle": {
-       "kind": "dnb",
-       "side": "away"
-      },
-      "fair": 0.854787801987633,
-      "model": 0.8417294356113043,
-      "odd": 1.14,
-      "estimated": true,
-      "note": "refund if draw",
-      "p": 0.8495644554371016,
-      "edge": -0.031496520801704286,
-      "gap": -0.013058366376328734,
-      "ctx": {
-       "match": "Real Sociedad v Real Madrid",
-       "league": "La Liga",
-       "kickoff": "2026-12-02T18:00:00Z",
-       "referee": null,
-       "xg": [
-        1.08,
-        2.31
-       ],
-       "marketXg": [
-        1.2,
-        2.66
-       ],
-       "books": 21,
-       "why": [
-        "6th (WLWLL) v 3rd (WWWWL)",
-        "xG bookies 1.20–2.66, model 1.08–2.31",
-        "Real Sociedad home: 10-11 in 7; Real Madrid away: 14-7 in 7",
-        "Real Madrid title race",
-        "met this season: 4-1"
-       ]
-      },
-      "result": "won",
-      "score": "0-4"
-     },
-     {
-      "fixtureId": 560671,
-      "label": "Under 4.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "under",
-       "line": 4.5
-      },
-      "fair": 0.8256547107277035,
-      "model": 0.9023528030027831,
-      "odd": 1.14,
-      "estimated": true,
-      "p": 0.8556547107277035,
-      "edge": -0.024553629770418084,
-      "gap": 0.07669809227507962,
-      "ctx": {
-       "match": "Bournemouth v Brighton Hove",
-       "league": "Premier League",
-       "kickoff": "2026-12-02T20:15:00Z",
-       "referee": null,
-       "xg": [
-        1.37,
-        1.05
-       ],
-       "marketXg": [
-        1.64,
-        1.3
-       ],
-       "books": 25,
-       "why": [
-        "5th (WWWWW) v 3rd (LWWLL)",
-        "xG bookies 1.64–1.30, model 1.37–1.05",
-        "Bournemouth home: 9-4 in 6; Brighton Hove away: 11-8 in 6",
-        "Brighton Hove title race"
-       ]
-      },
-      "result": "won",
-      "score": "0-0"
-     },
-     {
-      "fixtureId": 560670,
-      "label": "Newcastle over 0.5 goals",
-      "settle": {
-       "kind": "home_ou",
-       "side": "over",
-       "line": 0.5
-      },
-      "fair": 0.8262256399055036,
-      "model": 0.8647761421478797,
-      "odd": 1.14,
-      "estimated": true,
-      "p": 0.8416458408024541,
-      "edge": -0.040523741485202436,
-      "gap": 0.038550502242376106,
-      "ctx": {
-       "match": "Newcastle v Man United",
-       "league": "Premier League",
-       "kickoff": "2026-12-02T20:15:00Z",
-       "referee": null,
-       "xg": [
-        2,
-        0.89
-       ],
-       "marketXg": [
-        1.75,
-        1.58
-       ],
-       "books": 25,
-       "why": [
-        "12th (WLDDW) v 19th (LLDLL)",
-        "xG bookies 1.75–1.58, model 2.00–0.89",
-        "Newcastle home: 8-9 in 6; Man United away: 4-12 in 6",
-        "Man United in relegation zone"
-       ]
-      },
-      "result": "won",
-      "score": "2-1"
-     },
-     {
-      "fixtureId": 564857,
-      "label": "Over 0.5 first-half goals",
-      "settle": {
-       "kind": "fh_ou",
-       "side": "over",
-       "line": 0.5
-      },
-      "fair": 0.8188926074991304,
-      "model": 0.8159518579667769,
-      "odd": 1.15,
-      "estimated": true,
-      "p": 0.8177163076861891,
-      "edge": -0.059626246160882634,
-      "gap": -0.0029407495323534594,
-      "ctx": {
-       "match": "Barça v Atleti",
-       "league": "La Liga",
-       "kickoff": "2026-12-02T20:30:00Z",
-       "referee": null,
-       "xg": [
-        2.14,
-        1.75
-       ],
-       "marketXg": [
-        2.69,
-        1.22
-       ],
-       "books": 20,
-       "why": [
-        "1st (LWWWW) v 2nd (WWLWW)",
-        "xG bookies 2.69–1.22, model 2.14–1.75",
-        "Barça home: 27-9 in 7; Atleti away: 17-7 in 8",
-        "Barça title race; Atleti title race",
-        "met this season: 1-2"
-       ]
-      },
-      "result": "won",
-      "score": "2-1"
-     }
-    ],
-    "totalOdds": 1.7,
-    "prob": 0.5,
-    "ev": -0.148,
-    "result": "won",
-    "paidOdds": 1.7
-   }
-  ]
+  "date": "2026-12-03",
+  "slips": []
  }
 }
