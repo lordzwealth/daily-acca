@@ -1,488 +1,737 @@
 {
- "date": "2026-12-08",
- "generatedAt": "2026-12-08T05:05:28.229Z",
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T05:05:35.314Z",
  "requests": {
-  "footballData": 3,
-  "odds": 2,
-  "oddsCreditsLeft": 432
+  "footballData": 4,
+  "odds": 3,
+  "oddsCreditsLeft": 428
  },
- "scanned": 17,
- "analysed": 16,
+ "scanned": 14,
+ "analysed": 13,
  "slips": [
   {
    "legs": [
     {
-     "fixtureId": 561991,
+     "fixtureId": 575423,
+     "label": "Shaktar draw no bet",
+     "settle": {
+      "kind": "dnb",
+      "side": "away"
+     },
+     "fair": 0.8087434784452895,
+     "model": 0.8986679320206248,
+     "odd": 1.26,
+     "estimated": true,
+     "note": "refund if draw",
+     "p": 0.8387434784452895,
+     "edge": 0.05681678284106484,
+     "gap": 0.0899244535753353,
+     "ctx": {
+      "match": "Sl. Bratislava v Shaktar",
+      "league": "Champions League",
+      "kickoff": "2026-12-09T17:45:00Z",
+      "referee": null,
+      "xg": [
+       0.42,
+       1.42
+      ],
+      "marketXg": [
+       1.05,
+       1.94
+      ],
+      "books": 23,
+      "why": [
+       "36th (LLLLL) v 28th (DWLLL)",
+       "xG bookies 1.05–1.94, model 0.42–1.42",
+       "Sl. Bratislava home: 0-5 in 2; Shaktar away: 1-2 in 2"
+      ]
+     }
+    },
+    {
+     "fixtureId": 575295,
      "label": "Over 1.5 goals",
      "settle": {
       "kind": "ou",
       "side": "over",
       "line": 1.5
      },
-     "fair": 0.8442900514820627,
-     "model": 0.8870638303255336,
-     "odd": 1.12,
+     "fair": 0.8375441415281216,
+     "model": 0.9150737356307034,
+     "odd": 1.13,
      "estimated": true,
-     "p": 0.8613995630194511,
-     "edge": -0.03523248941821466,
-     "gap": 0.04277377884347089,
+     "p": 0.8675441415281216,
+     "edge": -0.019675120073222585,
+     "gap": 0.07752959410258176,
      "ctx": {
-      "match": "West Brom v Cardiff",
-      "league": "Championship",
-      "kickoff": "2026-12-08T19:45:00Z",
-      "referee": null,
-      "xg": [
-       3.14,
-       0.56
-      ],
-      "marketXg": [
-       2.09,
-       1.18
-      ],
-      "books": 22,
-      "why": [
-       "2nd (WDWWW) v 17th (WLLLW)",
-       "xG bookies 2.09–1.18, model 3.14–0.56",
-       "West Brom home: 5-1 in 3; Cardiff away: 1-8 in 3",
-       "West Brom title race"
-      ]
-     }
-    },
-    {
-     "fixtureId": 561992,
-     "label": "Wrexham draw no bet",
-     "settle": {
-      "kind": "dnb",
-      "side": "home"
-     },
-     "fair": 0.8010308906751253,
-     "model": 0.8646910525267217,
-     "odd": 1.29,
-     "estimated": true,
-     "note": "refund if draw",
-     "p": 0.8264949554157639,
-     "edge": 0.06617849248633556,
-     "gap": 0.0636601618515964,
-     "ctx": {
-      "match": "Wrexham v Charlton",
-      "league": "Championship",
-      "kickoff": "2026-12-08T19:45:00Z",
-      "referee": null,
-      "xg": [
-       1.33,
-       0.52
-      ],
-      "marketXg": [
-       1.66,
-       0.91
-      ],
-      "books": 22,
-      "why": [
-       "12th (DWDWD) v 14th (WLWLW)",
-       "xG bookies 1.66–0.91, model 1.33–0.52",
-       "Wrexham home: 4-1 in 3; Charlton away: 1-6 in 3"
-      ]
-     }
-    },
-    {
-     "fixtureId": 575420,
-     "label": "Over 0.5 first-half goals",
-     "settle": {
-      "kind": "fh_ou",
-      "side": "over",
-      "line": 0.5
-     },
-     "fair": 0.8015502866572519,
-     "model": 0.8702526259481935,
-     "odd": 1.18,
-     "estimated": true,
-     "p": 0.8290312223736285,
-     "edge": -0.02174315759911849,
-     "gap": 0.0687023392909416,
-     "ctx": {
-      "match": "Man United v RB Leipzig",
+      "match": "Liverpool v Porto",
       "league": "Champions League",
-      "kickoff": "2026-12-08T20:00:00Z",
+      "kickoff": "2026-12-09T20:00:00Z",
       "referee": null,
       "xg": [
-       3.42,
-       1.27
+       2.48,
+       1.53
       ],
       "marketXg": [
-       2.1,
-       1.61
+       2.21,
+       1
       ],
       "books": 23,
       "why": [
-       "19th (WLLWD) v 23rd (LWLLW)",
-       "xG bookies 2.10–1.61, model 3.42–1.27",
-       "Man United home: 7-2 in 2; RB Leipzig away: 2-8 in 2"
+       "5th (WWWLW) v 27th (LLLWW)",
+       "xG bookies 2.21–1.00, model 2.48–1.53",
+       "Liverpool home: 6-4 in 2; Porto away: 3-3 in 2"
+      ]
+     }
+    },
+    {
+     "fixtureId": 575280,
+     "label": "Arsenal over 0.5 goals",
+     "settle": {
+      "kind": "home_ou",
+      "side": "over",
+      "line": 0.5
+     },
+     "fair": 0.7877518656484771,
+     "model": 0.8657625278716017,
+     "odd": 1.2,
+     "estimated": true,
+     "p": 0.8177518656484771,
+     "edge": -0.018697761221827536,
+     "gap": 0.07801066222312458,
+     "ctx": {
+      "match": "Arsenal v Real Madrid",
+      "league": "Champions League",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "referee": null,
+      "xg": [
+       2.01,
+       1.51
+      ],
+      "marketXg": [
+       1.55,
+       1.33
+      ],
+      "books": 23,
+      "why": [
+       "7th (WWDWD) v 2nd (WWWWW)",
+       "xG bookies 1.55–1.33, model 2.01–1.51",
+       "Arsenal home: 4-1 in 2; Real Madrid away: 7-5 in 2"
       ]
      }
     }
    ],
-   "totalOdds": 1.7,
-   "prob": 0.59,
-   "ev": 0.006,
+   "totalOdds": 1.71,
+   "prob": 0.595,
+   "ev": 0.017,
    "result": "pending",
    "paidOdds": null
   },
   {
    "legs": [
     {
-     "fixtureId": 561994,
-     "label": "Swansea draw no bet",
+     "fixtureId": 575422,
+     "label": "Over 1.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "over",
+      "line": 1.5
+     },
+     "fair": 0.8403006719658531,
+     "model": 0.9292412968339033,
+     "odd": 1.12,
+     "estimated": true,
+     "p": 0.8703006719658531,
+     "edge": -0.02526324739824437,
+     "gap": 0.08894062486805021,
+     "ctx": {
+      "match": "Real Betis v Como 1907",
+      "league": "Champions League",
+      "kickoff": "2026-12-09T17:45:00Z",
+      "referee": null,
+      "xg": [
+       1.77,
+       2.47
+      ],
+      "marketXg": [
+       1.63,
+       1.6
+      ],
+      "books": 23,
+      "why": [
+       "6th (WWWLW) v 4th (WLWWW)",
+       "xG bookies 1.63–1.60, model 1.77–2.47",
+       "Real Betis home: 4-2 in 2; Como 1907 away: 11-4 in 2"
+      ]
+     }
+    },
+    {
+     "fixtureId": 561997,
+     "label": "Southampton draw no bet",
      "settle": {
       "kind": "dnb",
       "side": "home"
      },
-     "fair": 0.7938778790731853,
-     "model": 0.8286994959804981,
-     "odd": 1.29,
+     "fair": 0.8065641570684258,
+     "model": 0.8949037298350713,
+     "odd": 1.26,
      "estimated": true,
      "note": "refund if draw",
-     "p": 0.8078065258361105,
-     "edge": 0.04207041832858249,
-     "gap": 0.03482161690731278,
+     "p": 0.8365641570684258,
+     "edge": 0.05407083790621647,
+     "gap": 0.0883395727666455,
      "ctx": {
-      "match": "Swansea v Bolton",
+      "match": "Southampton v Burnley",
       "league": "Championship",
-      "kickoff": "2026-12-08T19:45:00Z",
+      "kickoff": "2026-12-09T20:00:00Z",
       "referee": null,
       "xg": [
-       2.9,
-       1.5
+       2.71,
+       0.98
       ],
       "marketXg": [
-       1.93,
-       1.09
+       2.04,
+       1.11
       ],
       "books": 22,
       "why": [
-       "5th (LDLWW) v 16th (LDLWW)",
-       "xG bookies 1.93–1.09, model 2.90–1.50",
-       "Swansea home: 11-3 in 4; Bolton away: 6-5 in 3"
+       "7th (LWDWL) v 18th (LDLWD)",
+       "xG bookies 2.04–1.11, model 2.71–0.98",
+       "Southampton home: 8-1 in 3; Burnley away: 7-10 in 4"
       ]
      }
     },
     {
-     "fixtureId": 561996,
-     "label": "Under 4.5 goals",
+     "fixtureId": 575317,
+     "label": "Over 0.5 first-half goals",
      "settle": {
-      "kind": "ou",
-      "side": "under",
-      "line": 4.5
+      "kind": "fh_ou",
+      "side": "over",
+      "line": 0.5
      },
-     "fair": 0.8215341126326148,
-     "model": 0.8830548535150776,
-     "odd": 1.15,
+     "fair": 0.7709394694555851,
+     "model": 0.8527399922886797,
+     "odd": 1.22,
      "estimated": true,
-     "p": 0.8461424089856,
-     "edge": -0.026936229666560063,
-     "gap": 0.06152074088246284,
+     "p": 0.8009394694555851,
+     "edge": -0.022853847264186156,
+     "gap": 0.08180052283309458,
      "ctx": {
-      "match": "Birmingham v Watford",
-      "league": "Championship",
-      "kickoff": "2026-12-08T20:00:00Z",
+      "match": "LASK v Fenerbahçe",
+      "league": "Champions League",
+      "kickoff": "2026-12-09T20:00:00Z",
       "referee": null,
       "xg": [
-       1.98,
-       0.58
+       2.98,
+       1.42
       ],
       "marketXg": [
-       2.08,
-       0.89
+       1.6,
+       1.78
       ],
-      "books": 21,
+      "books": 23,
       "why": [
-       "10th (WLWLL) v 22nd (DLLDL)",
-       "xG bookies 2.08–0.89, model 1.98–0.58",
-       "Birmingham home: 8-6 in 4; Watford away: 2-8 in 4"
-      ]
-     }
-    },
-    {
-     "fixtureId": 561989,
-     "label": "Under 4.5 goals",
-     "settle": {
-      "kind": "ou",
-      "side": "under",
-      "line": 4.5
-     },
-     "fair": 0.804655388024432,
-     "model": 0.890147857063766,
-     "odd": 1.17,
-     "estimated": true,
-     "p": 0.8346553880244321,
-     "edge": -0.02345319601141449,
-     "gap": 0.08549246903933394,
-     "ctx": {
-      "match": "West Ham v Middlesbrough",
-      "league": "Championship",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "referee": null,
-      "xg": [
-       1.01,
-       1.5
-      ],
-      "marketXg": [
-       1.61,
-       1.45
-      ],
-      "books": 22,
-      "why": [
-       "20th (LDLWD) v 7th (DWWLD)",
-       "xG bookies 1.61–1.45, model 1.01–1.50",
-       "West Ham home: 5-7 in 4; Middlesbrough away: 5-5 in 4"
+       "26th (LLWWL) v 18th (DLDWW)",
+       "xG bookies 1.60–1.78, model 2.98–1.42",
+       "LASK home: 7-6 in 2; Fenerbahçe away: 1-6 in 2"
       ]
      }
     }
    ],
-   "totalOdds": 1.74,
-   "prob": 0.571,
-   "ev": -0.01,
+   "totalOdds": 1.72,
+   "prob": 0.583,
+   "ev": 0.004,
    "result": "pending",
    "paidOdds": null
   }
  ],
  "topLegs": [
   {
-   "fixtureId": 575413,
+   "fixtureId": 575423,
+   "label": "Shaktar or draw (double chance)",
+   "settle": {
+    "kind": "dc",
+    "side": "da"
+   },
+   "fair": 0.8087434784452895,
+   "model": 0.8986679320206248,
+   "odd": 1.17,
+   "estimated": true,
+   "p": 0.8387434784452895,
+   "edge": -0.018670130219011316,
+   "gap": 0.0899244535753353,
+   "match": "Sl. Bratislava v Shaktar",
+   "league": "Champions League",
+   "kickoff": "2026-12-09T17:45:00Z"
+  },
+  {
+   "fixtureId": 575423,
+   "label": "Shaktar draw no bet",
+   "settle": {
+    "kind": "dnb",
+    "side": "away"
+   },
+   "fair": 0.8087434784452895,
+   "model": 0.8986679320206248,
+   "odd": 1.26,
+   "estimated": true,
+   "note": "refund if draw",
+   "p": 0.8387434784452895,
+   "edge": 0.05681678284106484,
+   "gap": 0.0899244535753353,
+   "match": "Sl. Bratislava v Shaktar",
+   "league": "Champions League",
+   "kickoff": "2026-12-09T17:45:00Z"
+  },
+  {
+   "fixtureId": 575423,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.8173643231967392,
+   "model": 0.9607456348342092,
+   "odd": 1.15,
+   "estimated": true,
+   "p": 0.8473643231967393,
+   "edge": -0.02553102832374987,
+   "gap": 0.14338131163746992,
+   "match": "Sl. Bratislava v Shaktar",
+   "league": "Champions League",
+   "kickoff": "2026-12-09T17:45:00Z"
+  },
+  {
+   "fixtureId": 575422,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.8403006719658531,
+   "model": 0.9292412968339033,
+   "odd": 1.12,
+   "estimated": true,
+   "p": 0.8703006719658531,
+   "edge": -0.02526324739824437,
+   "gap": 0.08894062486805021,
+   "match": "Real Betis v Como 1907",
+   "league": "Champions League",
+   "kickoff": "2026-12-09T17:45:00Z"
+  },
+  {
+   "fixtureId": 575422,
    "label": "Over 0.5 first-half goals",
    "settle": {
     "kind": "fh_ou",
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.8363219599448156,
-   "model": 0.8409326122361531,
-   "odd": 1.13,
-   "estimated": true,
-   "p": 0.8381662208613506,
-   "edge": -0.052872170426673915,
-   "gap": 0.0046106522913375025,
-   "match": "Villarreal v Sabah FK",
-   "league": "Champions League",
-   "kickoff": "2026-12-08T17:45:00Z"
-  },
-  {
-   "fixtureId": 575414,
-   "label": "Viking or Feyenoord (no draw)",
-   "settle": {
-    "kind": "dc",
-    "side": "ha"
-   },
-   "fair": 0.756201881950385,
-   "model": 0.8549944112884877,
+   "fair": 0.7558549832746255,
+   "model": 0.8407727160117084,
    "odd": 1.25,
    "estimated": true,
-   "p": 0.786201881950385,
-   "edge": -0.017247647562018797,
-   "gap": 0.09879252933810279,
-   "match": "Viking v Feyenoord",
+   "p": 0.7858549832746256,
+   "edge": -0.017681270906718005,
+   "gap": 0.08491773273708292,
+   "match": "Real Betis v Como 1907",
    "league": "Champions League",
-   "kickoff": "2026-12-08T17:45:00Z"
+   "kickoff": "2026-12-09T17:45:00Z"
   },
   {
-   "fixtureId": 575414,
-   "label": "Over 0.5 first-half goals",
-   "settle": {
-    "kind": "fh_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.7982427730086632,
-   "model": 0.8303741902316291,
-   "odd": 1.18,
-   "estimated": true,
-   "p": 0.8110953398978495,
-   "edge": -0.04290749892053758,
-   "gap": 0.03213141722296586,
-   "match": "Viking v Feyenoord",
-   "league": "Champions League",
-   "kickoff": "2026-12-08T17:45:00Z"
-  },
-  {
-   "fixtureId": 575415,
-   "label": "Barça or Man City (no draw)",
-   "settle": {
-    "kind": "dc",
-    "side": "ha"
-   },
-   "fair": 0.7804114248690677,
-   "model": 0.8278447157989807,
-   "odd": 1.21,
-   "estimated": true,
-   "p": 0.7993847412410329,
-   "edge": -0.03274446309835022,
-   "gap": 0.047433290929913,
-   "match": "Barça v Man City",
-   "league": "Champions League",
-   "kickoff": "2026-12-08T20:00:00Z"
-  },
-  {
-   "fixtureId": 575415,
-   "label": "Over 0.5 first-half goals",
-   "settle": {
-    "kind": "fh_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.8097526640675204,
-   "model": 0.8537029603686944,
-   "odd": 1.17,
-   "estimated": true,
-   "p": 0.82733278258799,
-   "edge": -0.032020644372051765,
-   "gap": 0.043950296301173974,
-   "match": "Barça v Man City",
-   "league": "Champions League",
-   "kickoff": "2026-12-08T20:00:00Z"
-  },
-  {
-   "fixtureId": 575415,
-   "label": "Man City over 0.5 goals",
-   "settle": {
-    "kind": "away_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.8079498274863319,
-   "model": 0.786790361273633,
-   "odd": 1.17,
-   "estimated": true,
-   "p": 0.7994860410012523,
-   "edge": -0.0646013320285348,
-   "gap": -0.02115946621269893,
-   "match": "Barça v Man City",
-   "league": "Champions League",
-   "kickoff": "2026-12-08T20:00:00Z"
-  },
-  {
-   "fixtureId": 575416,
-   "label": "Over 0.5 first-half goals",
-   "settle": {
-    "kind": "fh_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.7699773737346243,
-   "model": 0.8618553822948563,
-   "odd": 1.23,
-   "estimated": true,
-   "p": 0.7999773737346243,
-   "edge": -0.016027830306412083,
-   "gap": 0.09187800856023198,
-   "match": "Aston Villa v PSG",
-   "league": "Champions League",
-   "kickoff": "2026-12-08T20:00:00Z"
-  },
-  {
-   "fixtureId": 575416,
-   "label": "Aston Villa over 0.5 goals",
+   "fixtureId": 575422,
+   "label": "Real Betis over 0.5 goals",
    "settle": {
     "kind": "home_ou",
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.7534029663085515,
-   "model": 0.8919030113196439,
-   "odd": 1.25,
+   "fair": 0.8030880908120531,
+   "model": 0.8294766753844266,
+   "odd": 1.17,
    "estimated": true,
-   "p": 0.7834029663085516,
-   "edge": -0.02074629211431056,
-   "gap": 0.13850004501109237,
-   "match": "Aston Villa v PSG",
+   "p": 0.8136435246410025,
+   "edge": -0.04803707617002706,
+   "gap": 0.026388584572373475,
+   "match": "Real Betis v Como 1907",
    "league": "Champions League",
-   "kickoff": "2026-12-08T20:00:00Z"
+   "kickoff": "2026-12-09T17:45:00Z"
   },
   {
-   "fixtureId": 575418,
-   "label": "Napoli or Club Brugge (no draw)",
+   "fixtureId": 575422,
+   "label": "Como 1907 over 0.5 goals",
    "settle": {
-    "kind": "dc",
-    "side": "ha"
+    "kind": "away_ou",
+    "side": "over",
+    "line": 0.5
    },
-   "fair": 0.7726550079491256,
-   "model": 0.8041499045888076,
-   "odd": 1.22,
+   "fair": 0.798103275079475,
+   "model": 0.9150723901342677,
+   "odd": 1.18,
    "estimated": true,
-   "p": 0.7852529666049983,
-   "edge": -0.04199138074190212,
-   "gap": 0.03149489663968208,
-   "match": "Napoli v Club Brugge",
+   "p": 0.828103275079475,
+   "edge": -0.022838135406219595,
+   "gap": 0.11696911505479268,
+   "match": "Real Betis v Como 1907",
    "league": "Champions League",
-   "kickoff": "2026-12-08T20:00:00Z"
+   "kickoff": "2026-12-09T17:45:00Z"
   },
   {
-   "fixtureId": 575418,
+   "fixtureId": 575317,
    "label": "Over 0.5 first-half goals",
    "settle": {
     "kind": "fh_ou",
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.7942892656163874,
-   "model": 0.8598298409338685,
-   "odd": 1.19,
+   "fair": 0.7709394694555851,
+   "model": 0.8527399922886797,
+   "odd": 1.22,
    "estimated": true,
-   "p": 0.8205054957433797,
-   "edge": -0.023598460065378135,
-   "gap": 0.06554057531748114,
-   "match": "Napoli v Club Brugge",
+   "p": 0.8009394694555851,
+   "edge": -0.022853847264186156,
+   "gap": 0.08180052283309458,
+   "match": "LASK v Fenerbahçe",
    "league": "Champions League",
-   "kickoff": "2026-12-08T20:00:00Z"
+   "kickoff": "2026-12-09T20:00:00Z"
   },
   {
-   "fixtureId": 575418,
-   "label": "Club Brugge over 0.5 goals",
+   "fixtureId": 575317,
+   "label": "LASK over 0.5 goals",
    "settle": {
-    "kind": "away_ou",
+    "kind": "home_ou",
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.7683434907277779,
-   "model": 0.9224335703394636,
-   "odd": 1.23,
+   "fair": 0.7981032750794742,
+   "model": 0.9493369973331502,
+   "odd": 1.18,
    "estimated": true,
-   "p": 0.7983434907277779,
-   "edge": -0.01803750640483326,
-   "gap": 0.15409007961168575,
-   "match": "Napoli v Club Brugge",
+   "p": 0.8281032750794742,
+   "edge": -0.022838135406220483,
+   "gap": 0.15123372225367604,
+   "match": "LASK v Fenerbahçe",
    "league": "Champions League",
-   "kickoff": "2026-12-08T20:00:00Z"
+   "kickoff": "2026-12-09T20:00:00Z"
   },
   {
-   "fixtureId": 575420,
-   "label": "Man United or RB Leipzig (no draw)",
+   "fixtureId": 575286,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.7557315764586772,
+   "model": 0.8309984548871687,
+   "odd": 1.25,
+   "estimated": true,
+   "p": 0.7857315764586772,
+   "edge": -0.01783552942665345,
+   "gap": 0.07526687842849156,
+   "match": "Dortmund v Inter",
+   "league": "Champions League",
+   "kickoff": "2026-12-09T20:00:00Z"
+  },
+  {
+   "fixtureId": 575295,
+   "label": "Liverpool or Porto (no draw)",
    "settle": {
     "kind": "dc",
     "side": "ha"
    },
-   "fair": 0.7707271885132007,
-   "model": 0.8730108964425448,
-   "odd": 1.22,
+   "fair": 0.7998266522210183,
+   "model": 0.8019412322193668,
+   "odd": 1.18,
    "estimated": true,
-   "p": 0.8007271885132007,
-   "edge": -0.02311283001389519,
-   "gap": 0.10228370792934416,
-   "match": "Man United v RB Leipzig",
+   "p": 0.8006724842203576,
+   "edge": -0.05520646861997802,
+   "gap": 0.0021145799983484093,
+   "match": "Liverpool v Porto",
    "league": "Champions League",
-   "kickoff": "2026-12-08T20:00:00Z"
+   "kickoff": "2026-12-09T20:00:00Z"
+  },
+  {
+   "fixtureId": 575295,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.8375441415281216,
+   "model": 0.9150737356307034,
+   "odd": 1.13,
+   "estimated": true,
+   "p": 0.8675441415281216,
+   "edge": -0.019675120073222585,
+   "gap": 0.07752959410258176,
+   "match": "Liverpool v Porto",
+   "league": "Champions League",
+   "kickoff": "2026-12-09T20:00:00Z"
   }
  ],
  "notice": null,
  "stats": {
-  "settled": 12,
-  "won": 6,
-  "hitRate": 0.5,
-  "expectedWins": 6.97,
-  "profitUnits": -1.94,
-  "roi": -0.16166666666666668,
-  "streak": -3
+  "settled": 13,
+  "won": 7,
+  "hitRate": 0.5384615384615384,
+  "expectedWins": 7.56,
+  "profitUnits": -1.24,
+  "roi": -0.0953846153846154,
+  "streak": 1
  },
  "yesterday": {
-  "date": "2026-12-07",
-  "slips": []
+  "date": "2026-12-08",
+  "slips": [
+   {
+    "legs": [
+     {
+      "fixtureId": 561991,
+      "label": "Over 1.5 goals",
+      "settle": {
+       "kind": "ou",
+       "side": "over",
+       "line": 1.5
+      },
+      "fair": 0.8442900514820627,
+      "model": 0.8870638303255336,
+      "odd": 1.12,
+      "estimated": true,
+      "p": 0.8613995630194511,
+      "edge": -0.03523248941821466,
+      "gap": 0.04277377884347089,
+      "ctx": {
+       "match": "West Brom v Cardiff",
+       "league": "Championship",
+       "kickoff": "2026-12-08T19:45:00Z",
+       "referee": null,
+       "xg": [
+        3.14,
+        0.56
+       ],
+       "marketXg": [
+        2.09,
+        1.18
+       ],
+       "books": 22,
+       "why": [
+        "2nd (WDWWW) v 17th (WLLLW)",
+        "xG bookies 2.09–1.18, model 3.14–0.56",
+        "West Brom home: 5-1 in 3; Cardiff away: 1-8 in 3",
+        "West Brom title race"
+       ]
+      },
+      "result": "won",
+      "score": "1-1"
+     },
+     {
+      "fixtureId": 561992,
+      "label": "Wrexham draw no bet",
+      "settle": {
+       "kind": "dnb",
+       "side": "home"
+      },
+      "fair": 0.8010308906751253,
+      "model": 0.8646910525267217,
+      "odd": 1.29,
+      "estimated": true,
+      "note": "refund if draw",
+      "p": 0.8264949554157639,
+      "edge": 0.06617849248633556,
+      "gap": 0.0636601618515964,
+      "ctx": {
+       "match": "Wrexham v Charlton",
+       "league": "Championship",
+       "kickoff": "2026-12-08T19:45:00Z",
+       "referee": null,
+       "xg": [
+        1.33,
+        0.52
+       ],
+       "marketXg": [
+        1.66,
+        0.91
+       ],
+       "books": 22,
+       "why": [
+        "12th (DWDWD) v 14th (WLWLW)",
+        "xG bookies 1.66–0.91, model 1.33–0.52",
+        "Wrexham home: 4-1 in 3; Charlton away: 1-6 in 3"
+       ]
+      },
+      "result": "won",
+      "score": "2-0"
+     },
+     {
+      "fixtureId": 575420,
+      "label": "Over 0.5 first-half goals",
+      "settle": {
+       "kind": "fh_ou",
+       "side": "over",
+       "line": 0.5
+      },
+      "fair": 0.8015502866572519,
+      "model": 0.8702526259481935,
+      "odd": 1.18,
+      "estimated": true,
+      "p": 0.8290312223736285,
+      "edge": -0.02174315759911849,
+      "gap": 0.0687023392909416,
+      "ctx": {
+       "match": "Man United v RB Leipzig",
+       "league": "Champions League",
+       "kickoff": "2026-12-08T20:00:00Z",
+       "referee": null,
+       "xg": [
+        3.42,
+        1.27
+       ],
+       "marketXg": [
+        2.1,
+        1.61
+       ],
+       "books": 23,
+       "why": [
+        "19th (WLLWD) v 23rd (LWLLW)",
+        "xG bookies 2.10–1.61, model 3.42–1.27",
+        "Man United home: 7-2 in 2; RB Leipzig away: 2-8 in 2"
+       ]
+      },
+      "result": "won",
+      "score": "1-1"
+     }
+    ],
+    "totalOdds": 1.7,
+    "prob": 0.59,
+    "ev": 0.006,
+    "result": "won",
+    "paidOdds": 1.7
+   },
+   {
+    "legs": [
+     {
+      "fixtureId": 561994,
+      "label": "Swansea draw no bet",
+      "settle": {
+       "kind": "dnb",
+       "side": "home"
+      },
+      "fair": 0.7938778790731853,
+      "model": 0.8286994959804981,
+      "odd": 1.29,
+      "estimated": true,
+      "note": "refund if draw",
+      "p": 0.8078065258361105,
+      "edge": 0.04207041832858249,
+      "gap": 0.03482161690731278,
+      "ctx": {
+       "match": "Swansea v Bolton",
+       "league": "Championship",
+       "kickoff": "2026-12-08T19:45:00Z",
+       "referee": null,
+       "xg": [
+        2.9,
+        1.5
+       ],
+       "marketXg": [
+        1.93,
+        1.09
+       ],
+       "books": 22,
+       "why": [
+        "5th (LDLWW) v 16th (LDLWW)",
+        "xG bookies 1.93–1.09, model 2.90–1.50",
+        "Swansea home: 11-3 in 4; Bolton away: 6-5 in 3"
+       ]
+      },
+      "result": "lost",
+      "score": "1-2"
+     },
+     {
+      "fixtureId": 561996,
+      "label": "Under 4.5 goals",
+      "settle": {
+       "kind": "ou",
+       "side": "under",
+       "line": 4.5
+      },
+      "fair": 0.8215341126326148,
+      "model": 0.8830548535150776,
+      "odd": 1.15,
+      "estimated": true,
+      "p": 0.8461424089856,
+      "edge": -0.026936229666560063,
+      "gap": 0.06152074088246284,
+      "ctx": {
+       "match": "Birmingham v Watford",
+       "league": "Championship",
+       "kickoff": "2026-12-08T20:00:00Z",
+       "referee": null,
+       "xg": [
+        1.98,
+        0.58
+       ],
+       "marketXg": [
+        2.08,
+        0.89
+       ],
+       "books": 21,
+       "why": [
+        "10th (WLWLL) v 22nd (DLLDL)",
+        "xG bookies 2.08–0.89, model 1.98–0.58",
+        "Birmingham home: 8-6 in 4; Watford away: 2-8 in 4"
+       ]
+      },
+      "result": "lost",
+      "score": "3-3"
+     },
+     {
+      "fixtureId": 561989,
+      "label": "Under 4.5 goals",
+      "settle": {
+       "kind": "ou",
+       "side": "under",
+       "line": 4.5
+      },
+      "fair": 0.804655388024432,
+      "model": 0.890147857063766,
+      "odd": 1.17,
+      "estimated": true,
+      "p": 0.8346553880244321,
+      "edge": -0.02345319601141449,
+      "gap": 0.08549246903933394,
+      "ctx": {
+       "match": "West Ham v Middlesbrough",
+       "league": "Championship",
+       "kickoff": "2026-12-08T20:00:00Z",
+       "referee": null,
+       "xg": [
+        1.01,
+        1.5
+       ],
+       "marketXg": [
+        1.61,
+        1.45
+       ],
+       "books": 22,
+       "why": [
+        "20th (LDLWD) v 7th (DWWLD)",
+        "xG bookies 1.61–1.45, model 1.01–1.50",
+        "West Ham home: 5-7 in 4; Middlesbrough away: 5-5 in 4"
+       ]
+      },
+      "result": "won",
+      "score": "0-2"
+     }
+    ],
+    "totalOdds": 1.74,
+    "prob": 0.571,
+    "ev": -0.01,
+    "result": "lost",
+    "paidOdds": 0
+   }
+  ]
  }
 }
