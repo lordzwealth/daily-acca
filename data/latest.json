@@ -1,10 +1,10 @@
 {
  "date": "2026-12-11",
- "generatedAt": "2026-12-10T23:31:35.648Z",
+ "generatedAt": "2026-12-11T05:05:58.084Z",
  "requests": {
-  "footballData": 7,
+  "footballData": 8,
   "odds": 6,
-  "oddsCreditsLeft": 416
+  "oddsCreditsLeft": 404
  },
  "scanned": 6,
  "analysed": 6,
@@ -13,19 +13,19 @@
    "legs": [
     {
      "fixtureId": 565888,
-     "label": "HSV over 0.5 goals",
+     "label": "Under 4.5 goals",
      "settle": {
-      "kind": "home_ou",
-      "side": "over",
-      "line": 0.5
+      "kind": "ou",
+      "side": "under",
+      "line": 4.5
      },
-     "fair": 0.7823788023473645,
-     "model": 0.8086723116841374,
-     "odd": 1.21,
+     "fair": 0.8437625280029171,
+     "model": 0.8901750256730119,
+     "odd": 1.12,
      "estimated": true,
-     "p": 0.7928962060820737,
-     "edge": -0.04059559064069085,
-     "gap": 0.02629350933677299,
+     "p": 0.862327527070955,
+     "edge": -0.03419316968053032,
+     "gap": 0.04641249767009481,
      "ctx": {
       "match": "HSV v Schalke",
       "league": "Bundesliga",
@@ -49,46 +49,83 @@
      }
     },
     {
+     "fixtureId": 558491,
+     "label": "Frosinone over 0.5 goals",
+     "settle": {
+      "kind": "away_ou",
+      "side": "over",
+      "line": 0.5
+     },
+     "fair": 0.8218265752233496,
+     "model": 0.8940380711072478,
+     "odd": 1.15,
+     "estimated": true,
+     "p": 0.8507111735769088,
+     "edge": -0.021682150386554855,
+     "gap": 0.07221149588389819,
+     "ctx": {
+      "match": "Udinese v Frosinone",
+      "league": "Serie A",
+      "kickoff": "2026-12-11T19:45:00Z",
+      "referee": null,
+      "xg": [
+       1.23,
+       2.24
+      ],
+      "marketXg": [
+       1.44,
+       1.73
+      ],
+      "books": 24,
+      "why": [
+       "19th (LLDWL) v 6th (WLLWD)",
+       "xG bookies 1.44–1.73, model 1.23–2.24",
+       "Udinese home: 5-14 in 7; Frosinone away: 9-14 in 6",
+       "Udinese in relegation zone"
+      ]
+     }
+    },
+    {
      "fixtureId": 564783,
      "label": "Sevilla FC draw no bet",
      "settle": {
       "kind": "dnb",
       "side": "away"
      },
-     "fair": 0.759637896051194,
-     "model": 0.8640233456181027,
-     "odd": 1.41,
+     "fair": 0.7626038568951228,
+     "model": 0.8635280099413667,
+     "odd": 1.4,
      "estimated": true,
      "note": "refund if draw",
-     "p": 0.789637896051194,
-     "edge": 0.11338943343218366,
-     "gap": 0.10438544956690865,
+     "p": 0.7926038568951228,
+     "edge": 0.10964539965317188,
+     "gap": 0.10092415304624391,
      "ctx": {
       "match": "Elche v Sevilla FC",
       "league": "La Liga",
       "kickoff": "2026-12-11T20:00:00Z",
       "referee": null,
       "xg": [
-       1.12,
-       2.6
+       1.11,
+       2.59
       ],
       "marketXg": [
        1.05,
-       1.59
+       1.61
       ],
       "books": 20,
       "why": [
        "19th (LLDLL) v 5th (LDDWW)",
-       "xG bookies 1.05–1.59, model 1.12–2.60",
+       "xG bookies 1.05–1.61, model 1.11–2.59",
        "Elche home: 6-17 in 7; Sevilla FC away: 14-14 in 7",
        "Elche in relegation zone"
       ]
      }
     }
    ],
-   "totalOdds": 1.71,
-   "prob": 0.626,
-   "ev": 0.068,
+   "totalOdds": 1.8,
+   "prob": 0.581,
+   "ev": 0.048,
    "result": "pending",
    "paidOdds": null
   }
@@ -140,13 +177,13 @@
     "side": "over",
     "line": 1.5
    },
-   "fair": 0.8448543475526032,
+   "fair": 0.8322385738172576,
    "model": 0.8684551290438451,
-   "odd": 1.12,
+   "odd": 1.13,
    "estimated": true,
-   "p": 0.8542946601491,
-   "edge": -0.04318998063300783,
-   "gap": 0.023600781491241896,
+   "p": 0.8467251959078926,
+   "edge": -0.043200528624081413,
+   "gap": 0.03621655522658751,
    "match": "Udinese v Frosinone",
    "league": "Serie A",
    "kickoff": "2026-12-11T19:45:00Z"
@@ -159,13 +196,13 @@
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.8326214179136411,
+   "fair": 0.8218265752233496,
    "model": 0.8940380711072478,
-   "odd": 1.13,
+   "odd": 1.15,
    "estimated": true,
-   "p": 0.8571880791910838,
-   "edge": -0.03137747051407547,
-   "gap": 0.061416653193606674,
+   "p": 0.8507111735769088,
+   "edge": -0.021682150386554855,
+   "gap": 0.07221149588389819,
    "match": "Udinese v Frosinone",
    "league": "Serie A",
    "kickoff": "2026-12-11T19:45:00Z"
@@ -215,13 +252,13 @@
     "kind": "dc",
     "side": "da"
    },
-   "fair": 0.759637896051194,
-   "model": 0.8640233456181027,
+   "fair": 0.7626038568951228,
+   "model": 0.8635280099413667,
    "odd": 1.24,
    "estimated": true,
-   "p": 0.789637896051194,
-   "edge": -0.020849008896519416,
-   "gap": 0.10438544956690865,
+   "p": 0.7926038568951228,
+   "edge": -0.017171217450047682,
+   "gap": 0.10092415304624391,
    "match": "Elche v Sevilla FC",
    "league": "La Liga",
    "kickoff": "2026-12-11T20:00:00Z"
@@ -233,14 +270,33 @@
     "kind": "dnb",
     "side": "away"
    },
-   "fair": 0.759637896051194,
-   "model": 0.8640233456181027,
-   "odd": 1.41,
+   "fair": 0.7626038568951228,
+   "model": 0.8635280099413667,
+   "odd": 1.4,
    "estimated": true,
    "note": "refund if draw",
-   "p": 0.789637896051194,
-   "edge": 0.11338943343218366,
-   "gap": 0.10438544956690865,
+   "p": 0.7926038568951228,
+   "edge": 0.10964539965317188,
+   "gap": 0.10092415304624391,
+   "match": "Elche v Sevilla FC",
+   "league": "La Liga",
+   "kickoff": "2026-12-11T20:00:00Z"
+  },
+  {
+   "fixtureId": 564783,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.7539048556411899,
+   "model": 0.8898283884673068,
+   "odd": 1.25,
+   "estimated": true,
+   "p": 0.78390485564119,
+   "edge": -0.02011893044851254,
+   "gap": 0.1359235328261169,
    "match": "Elche v Sevilla FC",
    "league": "La Liga",
    "kickoff": "2026-12-11T20:00:00Z"
@@ -253,13 +309,13 @@
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.7955637420381203,
-   "model": 0.9259726356403271,
-   "odd": 1.19,
+   "fair": 0.800611260719553,
+   "model": 0.9250279411193494,
+   "odd": 1.18,
    "estimated": true,
-   "p": 0.8255637420381203,
-   "edge": -0.017579146974636806,
-   "gap": 0.13040889360220675,
+   "p": 0.830611260719553,
+   "edge": -0.01987871235092742,
+   "gap": 0.12441668039979636,
    "match": "Elche v Sevilla FC",
    "league": "La Liga",
    "kickoff": "2026-12-11T20:00:00Z"
