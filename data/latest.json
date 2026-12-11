@@ -1,338 +1,620 @@
 {
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T05:05:58.084Z",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-11T23:55:35.839Z",
  "requests": {
-  "footballData": 8,
-  "odds": 6,
-  "oddsCreditsLeft": 404
+  "footballData": 10,
+  "odds": 8,
+  "oddsCreditsLeft": 388
  },
- "scanned": 6,
- "analysed": 6,
+ "scanned": 37,
+ "analysed": 37,
  "slips": [
   {
    "legs": [
     {
-     "fixtureId": 565888,
-     "label": "Under 4.5 goals",
+     "fixtureId": 558804,
+     "label": "Over 1.5 goals",
      "settle": {
       "kind": "ou",
-      "side": "under",
-      "line": 4.5
+      "side": "over",
+      "line": 1.5
      },
-     "fair": 0.8437625280029171,
-     "model": 0.8901750256730119,
-     "odd": 1.12,
+     "fair": 0.8250311428304115,
+     "model": 0.901635363025973,
+     "odd": 1.14,
      "estimated": true,
-     "p": 0.862327527070955,
-     "edge": -0.03419316968053032,
-     "gap": 0.04641249767009481,
+     "p": 0.8550311428304115,
+     "edge": -0.025264497173331013,
+     "gap": 0.07660422019556157,
      "ctx": {
-      "match": "HSV v Schalke",
-      "league": "Bundesliga",
-      "kickoff": "2026-12-11T19:30:00Z",
+      "match": "Utrecht v Sittard",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-12T15:30:00Z",
       "referee": null,
       "xg": [
-       1.65,
-       0.85
+       1.36,
+       2.48
       ],
       "marketXg": [
-       1.53,
-       1.3
+       1.98,
+       1.14
       ],
       "books": 22,
       "why": [
-       "11th (LWLDW) v 16th (LLDLL)",
-       "xG bookies 1.53–1.30, model 1.65–0.85",
-       "HSV home: 6-7 in 5; Schalke away: 6-16 in 6",
-       "Schalke in relegation zone"
+       "14th (LLLWL) v 7th (DDWLD)",
+       "xG bookies 1.98–1.14, model 1.36–2.48",
+       "Utrecht home: 13-21 in 7; Sittard away: 13-9 in 7",
+       "Utrecht relegation battle"
       ]
      }
     },
     {
-     "fixtureId": 558491,
-     "label": "Frosinone over 0.5 goals",
+     "fixtureId": 559597,
+     "label": "Strasbourg over 0.5 goals",
      "settle": {
       "kind": "away_ou",
       "side": "over",
       "line": 0.5
      },
-     "fair": 0.8218265752233496,
-     "model": 0.8940380711072478,
-     "odd": 1.15,
+     "fair": 0.8305160861519575,
+     "model": 0.9161970728329537,
+     "odd": 1.14,
      "estimated": true,
-     "p": 0.8507111735769088,
-     "edge": -0.021682150386554855,
-     "gap": 0.07221149588389819,
+     "p": 0.8605160861519575,
+     "edge": -0.019011661786768497,
+     "gap": 0.08568098668099622,
      "ctx": {
-      "match": "Udinese v Frosinone",
-      "league": "Serie A",
-      "kickoff": "2026-12-11T19:45:00Z",
+      "match": "Angers SCO v Strasbourg",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-12T19:45:00Z",
       "referee": null,
       "xg": [
-       1.23,
-       2.24
+       1.38,
+       2.48
       ],
       "marketXg": [
-       1.44,
-       1.73
+       1.21,
+       1.78
       ],
-      "books": 24,
+      "books": 22,
       "why": [
-       "19th (LLDWL) v 6th (WLLWD)",
-       "xG bookies 1.44–1.73, model 1.23–2.24",
-       "Udinese home: 5-14 in 7; Frosinone away: 9-14 in 6",
-       "Udinese in relegation zone"
+       "17th (LLLLL) v 14th (WLLWL)",
+       "xG bookies 1.21–1.78, model 1.38–2.48",
+       "Angers SCO home: 7-16 in 7; Strasbourg away: 12-17 in 7",
+       "Angers SCO in relegation zone; Strasbourg relegation battle"
       ]
      }
     },
     {
-     "fixtureId": 564783,
-     "label": "Sevilla FC draw no bet",
+     "fixtureId": 559598,
+     "label": "Brest draw no bet",
      "settle": {
       "kind": "dnb",
-      "side": "away"
+      "side": "home"
      },
-     "fair": 0.7626038568951228,
-     "model": 0.8635280099413667,
-     "odd": 1.4,
+     "fair": 0.7896803140773976,
+     "model": 0.8964960100670958,
+     "odd": 1.31,
      "estimated": true,
      "note": "refund if draw",
-     "p": 0.7926038568951228,
-     "edge": 0.10964539965317188,
-     "gap": 0.10092415304624391,
+     "p": 0.8196803140773976,
+     "edge": 0.07378121144139094,
+     "gap": 0.1068156959896982,
      "ctx": {
-      "match": "Elche v Sevilla FC",
-      "league": "La Liga",
-      "kickoff": "2026-12-11T20:00:00Z",
+      "match": "Brest v Troyes",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-12T19:45:00Z",
       "referee": null,
       "xg": [
-       1.11,
-       2.59
+       1.99,
+       0.64
       ],
       "marketXg": [
-       1.05,
-       1.61
+       1.76,
+       1.02
       ],
-      "books": 20,
+      "books": 22,
       "why": [
-       "19th (LLDLL) v 5th (LDDWW)",
-       "xG bookies 1.05–1.61, model 1.11–2.59",
-       "Elche home: 6-17 in 7; Sevilla FC away: 14-14 in 7",
-       "Elche in relegation zone"
+       "7th (WWWWL) v 16th (WLWLL)",
+       "xG bookies 1.76–1.02, model 1.99–0.64",
+       "Brest home: 11-6 in 6; Troyes away: 3-10 in 6",
+       "Troyes in relegation zone"
       ]
      }
     }
    ],
-   "totalOdds": 1.8,
-   "prob": 0.581,
-   "ev": 0.048,
+   "totalOdds": 1.7,
+   "prob": 0.603,
+   "ev": 0.027,
+   "result": "pending",
+   "paidOdds": null
+  },
+  {
+   "legs": [
+    {
+     "fixtureId": 564779,
+     "label": "Barça to win",
+     "settle": {
+      "kind": "1x2",
+      "side": "away"
+     },
+     "fair": 0.8528428093645486,
+     "model": 0.9152084662103585,
+     "odd": 1.12,
+     "estimated": false,
+     "p": 0.8777890721028725,
+     "edge": -0.016876239244782765,
+     "gap": 0.06236565684580986,
+     "ctx": {
+      "match": "Málaga v Barça",
+      "league": "La Liga",
+      "kickoff": "2026-12-12T17:30:00Z",
+      "referee": null,
+      "xg": [
+       0.93,
+       4.5
+      ],
+      "marketXg": [
+       0.81,
+       3.41
+      ],
+      "books": 21,
+      "why": [
+       "20th (LLLLL) v 1st (WWWWW)",
+       "xG bookies 0.81–3.41, model 0.93–4.50",
+       "Málaga home: 9-16 in 7; Barça away: 29-7 in 7",
+       "Málaga in relegation zone; Barça title race"
+      ]
+     }
+    },
+    {
+     "fixtureId": 558809,
+     "label": "Heerenveen draw no bet",
+     "settle": {
+      "kind": "dnb",
+      "side": "home"
+     },
+     "fair": 0.7914626610258118,
+     "model": 0.8954809391525548,
+     "odd": 1.29,
+     "estimated": true,
+     "note": "refund if draw",
+     "p": 0.8214626610258118,
+     "edge": 0.059686832723297334,
+     "gap": 0.10401827812674302,
+     "ctx": {
+      "match": "Heerenveen v Go Ahead",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-12T17:45:00Z",
+      "referee": null,
+      "xg": [
+       2.65,
+       0.94
+      ],
+      "marketXg": [
+       2.21,
+       1.3
+      ],
+      "books": 22,
+      "why": [
+       "4th (WWWWW) v 8th (LWLLW)",
+       "xG bookies 2.21–1.30, model 2.65–0.94",
+       "Heerenveen home: 15-9 in 8; Go Ahead away: 10-23 in 8"
+      ]
+     }
+    },
+    {
+     "fixtureId": 559595,
+     "label": "Nice over 0.5 goals",
+     "settle": {
+      "kind": "home_ou",
+      "side": "over",
+      "line": 0.5
+     },
+     "fair": 0.800611260719553,
+     "model": 0.878665978647079,
+     "odd": 1.18,
+     "estimated": true,
+     "p": 0.830611260719553,
+     "edge": -0.01987871235092742,
+     "gap": 0.07805471792752594,
+     "ctx": {
+      "match": "Nice v RC Lens",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-12T19:45:00Z",
+      "referee": null,
+      "xg": [
+       2.11,
+       1.6
+      ],
+      "marketXg": [
+       1.61,
+       1.44
+      ],
+      "books": 22,
+      "why": [
+       "8th (WWLWL) v 11th (LLDWL)",
+       "xG bookies 1.61–1.44, model 2.11–1.60",
+       "Nice home: 16-9 in 7; RC Lens away: 12-10 in 6",
+       "RC Lens relegation battle"
+      ]
+     }
+    }
+   ],
+   "totalOdds": 1.7,
+   "prob": 0.599,
+   "ev": 0.021,
    "result": "pending",
    "paidOdds": null
   }
  ],
  "topLegs": [
   {
-   "fixtureId": 565888,
+   "fixtureId": 562004,
+   "label": "QPR or draw (double chance)",
+   "settle": {
+    "kind": "dc",
+    "side": "hd"
+   },
+   "fair": 0.8377841755187133,
+   "model": 0.8816792683475335,
+   "odd": 1.13,
+   "estimated": true,
+   "p": 0.8553422126502414,
+   "edge": -0.03346329970522732,
+   "gap": 0.043895092828820204,
+   "match": "QPR v Watford",
+   "league": "Championship",
+   "kickoff": "2026-12-12T12:30:00Z"
+  },
+  {
+   "fixtureId": 562004,
+   "label": "QPR draw no bet",
+   "settle": {
+    "kind": "dnb",
+    "side": "home"
+   },
+   "fair": 0.8377841755187133,
+   "model": 0.8816792683475335,
+   "odd": 1.19,
+   "estimated": true,
+   "note": "refund if draw",
+   "p": 0.8553422126502414,
+   "edge": 0.01785723305378717,
+   "gap": 0.043895092828820204,
+   "match": "QPR v Watford",
+   "league": "Championship",
+   "kickoff": "2026-12-12T12:30:00Z"
+  },
+  {
+   "fixtureId": 562004,
    "label": "Under 4.5 goals",
    "settle": {
     "kind": "ou",
     "side": "under",
     "line": 4.5
    },
-   "fair": 0.8437625280029171,
-   "model": 0.8901750256730119,
-   "odd": 1.12,
+   "fair": 0.8173673003595945,
+   "model": 0.8779799989282057,
+   "odd": 1.15,
    "estimated": true,
-   "p": 0.862327527070955,
-   "edge": -0.03419316968053032,
-   "gap": 0.04641249767009481,
-   "match": "HSV v Schalke",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-11T19:30:00Z"
+   "p": 0.841612379787039,
+   "edge": -0.03214576324490526,
+   "gap": 0.06061269856861118,
+   "match": "QPR v Watford",
+   "league": "Championship",
+   "kickoff": "2026-12-12T12:30:00Z"
   },
   {
-   "fixtureId": 565888,
-   "label": "HSV over 0.5 goals",
+   "fixtureId": 562003,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.7960321736458154,
+   "model": 0.9380806470254556,
+   "odd": 1.19,
+   "estimated": true,
+   "p": 0.8260321736458154,
+   "edge": -0.01702171336147973,
+   "gap": 0.14204847337964022,
+   "match": "Preston NE v Middlesbrough",
+   "league": "Championship",
+   "kickoff": "2026-12-12T12:30:00Z"
+  },
+  {
+   "fixtureId": 562005,
+   "label": "Under 3.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 3.5
+   },
+   "fair": 0.7682090039995144,
+   "model": 0.9171338279361028,
+   "odd": 1.23,
+   "estimated": true,
+   "p": 0.7982090039995144,
+   "edge": -0.018202925080597288,
+   "gap": 0.14892482393658835,
+   "match": "Stoke v West Brom",
+   "league": "Championship",
+   "kickoff": "2026-12-12T12:30:00Z"
+  },
+  {
+   "fixtureId": 562002,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.7982037149953828,
+   "model": 0.9206185891643967,
+   "odd": 1.18,
+   "estimated": true,
+   "p": 0.8282037149953828,
+   "edge": -0.022719616305448387,
+   "gap": 0.12241487416901387,
+   "match": "West Ham v Bristol City",
+   "league": "Championship",
+   "kickoff": "2026-12-12T15:00:00Z"
+  },
+  {
+   "fixtureId": 562011,
+   "label": "Wolverhampton or Millwall (no draw)",
+   "settle": {
+    "kind": "dc",
+    "side": "ha"
+   },
+   "fair": 0.7892310378951044,
+   "model": 0.8630293398957449,
+   "odd": 1.2,
+   "estimated": true,
+   "p": 0.8187503586953606,
+   "edge": -0.017499569565567308,
+   "gap": 0.07379830200064053,
+   "match": "Wolverhampton v Millwall",
+   "league": "Championship",
+   "kickoff": "2026-12-12T15:00:00Z"
+  },
+  {
+   "fixtureId": 562011,
+   "label": "Wolverhampton draw no bet",
+   "settle": {
+    "kind": "dnb",
+    "side": "home"
+   },
+   "fair": 0.8495721520461027,
+   "model": 0.9516843194574135,
+   "odd": 1.17,
+   "estimated": true,
+   "note": "refund if draw",
+   "p": 0.8795721520461027,
+   "edge": 0.029099417893940105,
+   "gap": 0.1021121674113108,
+   "match": "Wolverhampton v Millwall",
+   "league": "Championship",
+   "kickoff": "2026-12-12T15:00:00Z"
+  },
+  {
+   "fixtureId": 562011,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.8120982144326329,
+   "model": 0.8222727644556533,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.816168034441841,
+   "edge": -0.05324508004746442,
+   "gap": 0.010174550023020479,
+   "match": "Wolverhampton v Millwall",
+   "league": "Championship",
+   "kickoff": "2026-12-12T15:00:00Z"
+  },
+  {
+   "fixtureId": 562011,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.8110556371360116,
+   "model": 0.7954886852682256,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.8048288563888972,
+   "edge": -0.06639852658887924,
+   "gap": -0.015566951867786005,
+   "match": "Wolverhampton v Millwall",
+   "league": "Championship",
+   "kickoff": "2026-12-12T15:00:00Z"
+  },
+  {
+   "fixtureId": 562012,
+   "label": "Over 0.5 first-half goals",
+   "settle": {
+    "kind": "fh_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.7827647276696433,
+   "model": 0.8280347256904058,
+   "odd": 1.21,
+   "estimated": true,
+   "p": 0.8008727268779483,
+   "edge": -0.03094400047768253,
+   "gap": 0.04526999802076248,
+   "match": "Cardiff v Southampton",
+   "league": "Championship",
+   "kickoff": "2026-12-12T15:00:00Z"
+  },
+  {
+   "fixtureId": 562012,
+   "label": "Cardiff over 0.5 goals",
    "settle": {
     "kind": "home_ou",
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.7823788023473645,
-   "model": 0.8086723116841374,
-   "odd": 1.21,
+   "fair": 0.8055341523420204,
+   "model": 0.8477689884497218,
+   "odd": 1.17,
    "estimated": true,
-   "p": 0.7928962060820737,
-   "edge": -0.04059559064069085,
-   "gap": 0.02629350933677299,
-   "match": "HSV v Schalke",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-11T19:30:00Z"
-  },
-  {
-   "fixtureId": 558491,
-   "label": "Over 1.5 goals",
-   "settle": {
-    "kind": "ou",
-    "side": "over",
-    "line": 1.5
-   },
-   "fair": 0.8322385738172576,
-   "model": 0.8684551290438451,
-   "odd": 1.13,
-   "estimated": true,
-   "p": 0.8467251959078926,
-   "edge": -0.043200528624081413,
-   "gap": 0.03621655522658751,
-   "match": "Udinese v Frosinone",
-   "league": "Serie A",
-   "kickoff": "2026-12-11T19:45:00Z"
-  },
-  {
-   "fixtureId": 558491,
-   "label": "Frosinone over 0.5 goals",
-   "settle": {
-    "kind": "away_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.8218265752233496,
-   "model": 0.8940380711072478,
-   "odd": 1.15,
-   "estimated": true,
-   "p": 0.8507111735769088,
-   "edge": -0.021682150386554855,
-   "gap": 0.07221149588389819,
-   "match": "Udinese v Frosinone",
-   "league": "Serie A",
-   "kickoff": "2026-12-11T19:45:00Z"
-  },
-  {
-   "fixtureId": 559602,
-   "label": "Under 4.5 goals",
-   "settle": {
-    "kind": "ou",
-    "side": "under",
-    "line": 4.5
-   },
-   "fair": 0.8398086688824168,
-   "model": 0.8630755677698845,
-   "odd": 1.12,
-   "estimated": true,
-   "p": 0.8491154284374038,
-   "edge": -0.048990720150107636,
-   "gap": 0.02326689888746769,
-   "match": "Auxerre v Toulouse",
-   "league": "Ligue 1",
-   "kickoff": "2026-12-11T19:45:00Z"
-  },
-  {
-   "fixtureId": 559602,
-   "label": "Toulouse over 0.5 goals",
-   "settle": {
-    "kind": "away_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.8240398550903351,
-   "model": 0.816872386560859,
-   "odd": 1.14,
-   "estimated": true,
-   "p": 0.8211728676785446,
-   "edge": -0.06386293084645922,
-   "gap": -0.007167468529476029,
-   "match": "Auxerre v Toulouse",
-   "league": "Ligue 1",
-   "kickoff": "2026-12-11T19:45:00Z"
-  },
-  {
-   "fixtureId": 564783,
-   "label": "Sevilla FC or draw (double chance)",
-   "settle": {
-    "kind": "dc",
-    "side": "da"
-   },
-   "fair": 0.7626038568951228,
-   "model": 0.8635280099413667,
-   "odd": 1.24,
-   "estimated": true,
-   "p": 0.7926038568951228,
-   "edge": -0.017171217450047682,
-   "gap": 0.10092415304624391,
-   "match": "Elche v Sevilla FC",
-   "league": "La Liga",
-   "kickoff": "2026-12-11T20:00:00Z"
-  },
-  {
-   "fixtureId": 564783,
-   "label": "Sevilla FC draw no bet",
-   "settle": {
-    "kind": "dnb",
-    "side": "away"
-   },
-   "fair": 0.7626038568951228,
-   "model": 0.8635280099413667,
-   "odd": 1.4,
-   "estimated": true,
-   "note": "refund if draw",
-   "p": 0.7926038568951228,
-   "edge": 0.10964539965317188,
-   "gap": 0.10092415304624391,
-   "match": "Elche v Sevilla FC",
-   "league": "La Liga",
-   "kickoff": "2026-12-11T20:00:00Z"
-  },
-  {
-   "fixtureId": 564783,
-   "label": "Over 1.5 goals",
-   "settle": {
-    "kind": "ou",
-    "side": "over",
-    "line": 1.5
-   },
-   "fair": 0.7539048556411899,
-   "model": 0.8898283884673068,
-   "odd": 1.25,
-   "estimated": true,
-   "p": 0.78390485564119,
-   "edge": -0.02011893044851254,
-   "gap": 0.1359235328261169,
-   "match": "Elche v Sevilla FC",
-   "league": "La Liga",
-   "kickoff": "2026-12-11T20:00:00Z"
-  },
-  {
-   "fixtureId": 564783,
-   "label": "Sevilla FC over 0.5 goals",
-   "settle": {
-    "kind": "away_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.800611260719553,
-   "model": 0.9250279411193494,
-   "odd": 1.18,
-   "estimated": true,
-   "p": 0.830611260719553,
-   "edge": -0.01987871235092742,
-   "gap": 0.12441668039979636,
-   "match": "Elche v Sevilla FC",
-   "league": "La Liga",
-   "kickoff": "2026-12-11T20:00:00Z"
+   "p": 0.822428086785101,
+   "edge": -0.03775913846143186,
+   "gap": 0.0422348361077014,
+   "match": "Cardiff v Southampton",
+   "league": "Championship",
+   "kickoff": "2026-12-12T15:00:00Z"
   }
  ],
  "notice": null,
  "stats": {
-  "settled": 14,
-  "won": 8,
-  "hitRate": 0.5714285714285714,
-  "expectedWins": 8.15,
-  "profitUnits": -0.53,
-  "roi": -0.037857142857142874,
-  "streak": 2
+  "settled": 15,
+  "won": 9,
+  "hitRate": 0.6,
+  "expectedWins": 8.73,
+  "profitUnits": -0.24,
+  "roi": -0.016000000000000014,
+  "streak": 3
  },
  "yesterday": {
-  "date": "2026-12-10",
-  "slips": []
+  "date": "2026-12-11",
+  "slips": [
+   {
+    "legs": [
+     {
+      "fixtureId": 565888,
+      "label": "Under 4.5 goals",
+      "settle": {
+       "kind": "ou",
+       "side": "under",
+       "line": 4.5
+      },
+      "fair": 0.8437625280029171,
+      "model": 0.8901750256730119,
+      "odd": 1.12,
+      "estimated": true,
+      "p": 0.862327527070955,
+      "edge": -0.03419316968053032,
+      "gap": 0.04641249767009481,
+      "ctx": {
+       "match": "HSV v Schalke",
+       "league": "Bundesliga",
+       "kickoff": "2026-12-11T19:30:00Z",
+       "referee": null,
+       "xg": [
+        1.65,
+        0.85
+       ],
+       "marketXg": [
+        1.53,
+        1.3
+       ],
+       "books": 22,
+       "why": [
+        "11th (LWLDW) v 16th (LLDLL)",
+        "xG bookies 1.53–1.30, model 1.65–0.85",
+        "HSV home: 6-7 in 5; Schalke away: 6-16 in 6",
+        "Schalke in relegation zone"
+       ]
+      },
+      "result": "won",
+      "score": "1-3"
+     },
+     {
+      "fixtureId": 558491,
+      "label": "Frosinone over 0.5 goals",
+      "settle": {
+       "kind": "away_ou",
+       "side": "over",
+       "line": 0.5
+      },
+      "fair": 0.8218265752233496,
+      "model": 0.8940380711072478,
+      "odd": 1.15,
+      "estimated": true,
+      "p": 0.8507111735769088,
+      "edge": -0.021682150386554855,
+      "gap": 0.07221149588389819,
+      "ctx": {
+       "match": "Udinese v Frosinone",
+       "league": "Serie A",
+       "kickoff": "2026-12-11T19:45:00Z",
+       "referee": null,
+       "xg": [
+        1.23,
+        2.24
+       ],
+       "marketXg": [
+        1.44,
+        1.73
+       ],
+       "books": 24,
+       "why": [
+        "19th (LLDWL) v 6th (WLLWD)",
+        "xG bookies 1.44–1.73, model 1.23–2.24",
+        "Udinese home: 5-14 in 7; Frosinone away: 9-14 in 6",
+        "Udinese in relegation zone"
+       ]
+      },
+      "result": "won",
+      "score": "2-3"
+     },
+     {
+      "fixtureId": 564783,
+      "label": "Sevilla FC draw no bet",
+      "settle": {
+       "kind": "dnb",
+       "side": "away"
+      },
+      "fair": 0.7626038568951228,
+      "model": 0.8635280099413667,
+      "odd": 1.4,
+      "estimated": true,
+      "note": "refund if draw",
+      "p": 0.7926038568951228,
+      "edge": 0.10964539965317188,
+      "gap": 0.10092415304624391,
+      "ctx": {
+       "match": "Elche v Sevilla FC",
+       "league": "La Liga",
+       "kickoff": "2026-12-11T20:00:00Z",
+       "referee": null,
+       "xg": [
+        1.11,
+        2.59
+       ],
+       "marketXg": [
+        1.05,
+        1.61
+       ],
+       "books": 20,
+       "why": [
+        "19th (LLDLL) v 5th (LDDWW)",
+        "xG bookies 1.05–1.61, model 1.11–2.59",
+        "Elche home: 6-17 in 7; Sevilla FC away: 14-14 in 7",
+        "Elche in relegation zone"
+       ]
+      },
+      "result": "void",
+      "score": "0-0"
+     }
+    ],
+    "totalOdds": 1.8,
+    "prob": 0.581,
+    "ev": 0.048,
+    "result": "won",
+    "paidOdds": 1.29
+   }
+  ]
  }
 }
