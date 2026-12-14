@@ -1,740 +1,529 @@
 {
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T05:06:15.410Z",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T05:05:47.933Z",
  "requests": {
-  "footballData": 10,
-  "odds": 8,
-  "oddsCreditsLeft": 356
+  "footballData": 6,
+  "odds": 4,
+  "oddsCreditsLeft": 348
  },
- "scanned": 29,
- "analysed": 28,
+ "scanned": 5,
+ "analysed": 5,
  "slips": [
   {
    "legs": [
     {
-     "fixtureId": 560682,
-     "label": "Under 3.5 goals",
-     "settle": {
-      "kind": "ou",
-      "side": "under",
-      "line": 3.5
-     },
-     "fair": 0.8018836885657756,
-     "model": 0.9226921448974296,
-     "odd": 1.18,
-     "estimated": true,
-     "p": 0.8318836885657757,
-     "edge": -0.018377247492384785,
-     "gap": 0.12080845633165394,
-     "ctx": {
-      "match": "Sunderland v Nottingham",
-      "league": "Premier League",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "referee": null,
-      "xg": [
-       0.69,
-       0.9
-      ],
-      "marketXg": [
-       0.95,
-       1.34
-      ],
-      "books": 25,
-      "why": [
-       "18th (WDLLW) v 15th (WLWDD)",
-       "xG bookies 0.95–1.34, model 0.69–0.90",
-       "Sunderland home: 2-6 in 6; Nottingham away: 7-12 in 7",
-       "Sunderland in relegation zone; Nottingham relegation battle"
-      ]
-     }
-    },
-    {
-     "fixtureId": 560685,
-     "label": "Brighton Hove draw no bet",
-     "settle": {
-      "kind": "dnb",
-      "side": "home"
-     },
-     "fair": 0.793974356991509,
-     "model": 0.9321247312653448,
-     "odd": 1.3,
-     "estimated": true,
-     "note": "refund if draw",
-     "p": 0.823974356991509,
-     "edge": 0.07116666408896166,
-     "gap": 0.1381503742738358,
-     "ctx": {
-      "match": "Brighton Hove v Everton",
-      "league": "Premier League",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "referee": null,
-      "xg": [
-       1.98,
-       0.45
-      ],
-      "marketXg": [
-       1.83,
-       1.05
-      ],
-      "books": 25,
-      "why": [
-       "4th (WLLDD) v 13th (WLDLD)",
-       "xG bookies 1.83–1.05, model 1.98–0.45",
-       "Brighton Hove home: 15-2 in 6; Everton away: 5-11 in 7",
-       "Everton relegation battle"
-      ]
-     }
-    },
-    {
-     "fixtureId": 564786,
-     "label": "Under 4.5 goals",
-     "settle": {
-      "kind": "ou",
-      "side": "under",
-      "line": 4.5
-     },
-     "fair": 0.8457293716772432,
-     "model": 0.9321580648806566,
-     "odd": 1.12,
-     "estimated": true,
-     "p": 0.8757293716772432,
-     "edge": -0.01918310372148757,
-     "gap": 0.0864286932034134,
-     "ctx": {
-      "match": "Real Sociedad v Getafe",
-      "league": "La Liga",
-      "kickoff": "2026-12-13T17:30:00Z",
-      "referee": null,
-      "xg": [
-       1.61,
-       0.54
-      ],
-      "marketXg": [
-       1.94,
-       0.87
-      ],
-      "books": 21,
-      "why": [
-       "8th (WLLLL) v 18th (WLLDL)",
-       "xG bookies 1.94–0.87, model 1.61–0.54",
-       "Real Sociedad home: 10-15 in 8; Getafe away: 0-14 in 7",
-       "Getafe in relegation zone"
-      ]
-     }
-    }
-   ],
-   "totalOdds": 1.72,
-   "prob": 0.6,
-   "ev": 0.031,
-   "result": "pending",
-   "paidOdds": null
-  },
-  {
-   "legs": [
-    {
-     "fixtureId": 562007,
-     "label": "Norwich over 0.5 goals",
-     "settle": {
-      "kind": "away_ou",
-      "side": "over",
-      "line": 0.5
-     },
-     "fair": 0.7877518656484769,
-     "model": 0.8672292839919257,
-     "odd": 1.2,
-     "estimated": true,
-     "p": 0.8177518656484769,
-     "edge": -0.018697761221827758,
-     "gap": 0.07947741834344879,
-     "ctx": {
-      "match": "Lincoln City v Norwich",
-      "league": "Championship",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "referee": null,
-      "xg": [
-       1.05,
-       2.02
-      ],
-      "marketXg": [
-       1.17,
-       1.55
-      ],
-      "books": 21,
-      "why": [
-       "22nd (LLDLW) v 5th (WDDDD)",
-       "xG bookies 1.17–1.55, model 1.05–2.02",
-       "Lincoln City home: 7-5 in 5; Norwich away: 16-6 in 6"
-      ]
-     }
-    },
-    {
-     "fixtureId": 560688,
-     "label": "Arsenal draw no bet",
-     "settle": {
-      "kind": "dnb",
-      "side": "home"
-     },
-     "fair": 0.818808027164209,
-     "model": 0.8073576226076993,
-     "odd": 1.24,
-     "estimated": true,
-     "note": "refund if draw",
-     "p": 0.8142278653416051,
-     "edge": 0.009642553023590184,
-     "gap": -0.011450404556509697,
-     "ctx": {
-      "match": "Arsenal v Bournemouth",
-      "league": "Premier League",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "referee": null,
-      "xg": [
-       1.8,
-       0.97
-      ],
-      "marketXg": [
-       1.86,
-       0.94
-      ],
-      "books": 25,
-      "why": [
-       "1st (WDDDD) v 8th (WWWDL)",
-       "xG bookies 1.86–0.94, model 1.80–0.97",
-       "Arsenal home: 12-4 in 6; Bournemouth away: 11-11 in 6",
-       "Arsenal title race"
-      ]
-     }
-    },
-    {
-     "fixtureId": 560687,
+     "fixtureId": 558497,
      "label": "Over 1.5 goals",
      "settle": {
       "kind": "ou",
       "side": "over",
       "line": 1.5
      },
-     "fair": 0.8184708998939341,
-     "model": 0.907973207647804,
-     "odd": 1.15,
+     "fair": 0.7980591268608414,
+     "model": 0.8603935765823754,
+     "odd": 1.18,
      "estimated": true,
-     "p": 0.8484708998939341,
-     "edge": -0.024258465121975825,
-     "gap": 0.08950230775386991,
+     "p": 0.822992906749455,
+     "edge": -0.02886837003564313,
+     "gap": 0.06233444972153401,
      "ctx": {
-      "match": "Coventry City v Aston Villa",
-      "league": "Premier League",
-      "kickoff": "2026-12-13T16:30:00Z",
+      "match": "Atalanta v Genoa",
+      "league": "Serie A",
+      "kickoff": "2026-12-14T17:30:00Z",
       "referee": null,
       "xg": [
-       1.94,
-       1.98
+       2.04,
+       1.36
       ],
       "marketXg": [
-       1.25,
-       1.81
+       1.8,
+       1.12
       ],
-      "books": 25,
+      "books": 23,
       "why": [
-       "14th (LWLWL) v 11th (DDDWD)",
-       "xG bookies 1.25–1.81, model 1.94–1.98",
-       "Coventry City home: 12-11 in 7; Aston Villa away: 10-12 in 6",
-       "Coventry City relegation battle"
+       "10th (LWDWD) v 11th (WLWLD)",
+       "xG bookies 1.80–1.12, model 2.04–1.36",
+       "Atalanta home: 15-15 in 7; Genoa away: 5-10 in 6",
+       "Genoa relegation battle"
+      ]
+     }
+    },
+    {
+     "fixtureId": 558496,
+     "label": "Juventus or Monza (no draw)",
+     "settle": {
+      "kind": "dc",
+      "side": "ha"
+     },
+     "fair": 0.80632258517245,
+     "model": 0.8646621410282748,
+     "odd": 1.17,
+     "estimated": true,
+     "p": 0.8296584075147799,
+     "edge": -0.029299663207707494,
+     "gap": 0.05833955585582473,
+     "ctx": {
+      "match": "Juventus v Monza",
+      "league": "Serie A",
+      "kickoff": "2026-12-14T19:45:00Z",
+      "referee": null,
+      "xg": [
+       2.84,
+       0.75
+      ],
+      "marketXg": [
+       2.16,
+       0.77
+      ],
+      "books": 23,
+      "why": [
+       "7th (WDWLW) v 14th (LLWLW)",
+       "xG bookies 2.16–0.77, model 2.84–0.75",
+       "Juventus home: 15-4 in 7; Monza away: 8-20 in 7",
+       "Monza relegation battle"
+      ]
+     }
+    },
+    {
+     "fixtureId": 564778,
+     "label": "Under 3.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "under",
+      "line": 3.5
+     },
+     "fair": 0.7629067369682441,
+     "model": 0.943196443129715,
+     "odd": 1.24,
+     "estimated": true,
+     "p": 0.7929067369682441,
+     "edge": -0.016795646159377342,
+     "gap": 0.1802897061614709,
+     "ctx": {
+      "match": "Espanyol v Celta",
+      "league": "La Liga",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "referee": null,
+      "xg": [
+       0.99,
+       0.44
+      ],
+      "marketXg": [
+       1.27,
+       1.2
+      ],
+      "books": 20,
+      "why": [
+       "14th (WDWDD) v 16th (LDLLL)",
+       "xG bookies 1.27–1.20, model 0.99–0.44",
+       "Espanyol home: 6-7 in 7; Celta away: 3-10 in 7",
+       "Espanyol relegation battle; Celta relegation battle"
       ]
      }
     }
    ],
    "totalOdds": 1.71,
-   "prob": 0.565,
-   "ev": -0.033,
+   "prob": 0.541,
+   "ev": -0.073,
    "result": "pending",
    "paidOdds": null
   }
  ],
  "topLegs": [
   {
-   "fixtureId": 558806,
-   "label": "Under 4.5 goals",
+   "fixtureId": 558497,
+   "label": "Over 1.5 goals",
    "settle": {
     "kind": "ou",
-    "side": "under",
-    "line": 4.5
+    "side": "over",
+    "line": 1.5
    },
-   "fair": 0.8256543534712882,
-   "model": 0.8702973337570247,
-   "odd": 1.14,
+   "fair": 0.7980591268608414,
+   "model": 0.8603935765823754,
+   "odd": 1.18,
    "estimated": true,
-   "p": 0.8435115455855828,
-   "edge": -0.038396838032435654,
-   "gap": 0.04464298028573643,
-   "match": "Willem II v Den Haag",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-13T13:30:00Z"
+   "p": 0.822992906749455,
+   "edge": -0.02886837003564313,
+   "gap": 0.06233444972153401,
+   "match": "Atalanta v Genoa",
+   "league": "Serie A",
+   "kickoff": "2026-12-14T17:30:00Z"
   },
   {
-   "fixtureId": 558806,
-   "label": "Den Haag over 0.5 goals",
+   "fixtureId": 558497,
+   "label": "Atalanta over 0.5 goals",
    "settle": {
-    "kind": "away_ou",
+    "kind": "home_ou",
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.7850821249327786,
-   "model": 0.7740130782016388,
-   "odd": 1.2,
+   "fair": 0.83470059538907,
+   "model": 0.8701068636926943,
+   "odd": 1.13,
    "estimated": true,
-   "p": 0.7806545062403227,
-   "edge": -0.06321459251161277,
-   "gap": -0.011069046731139842,
-   "match": "Willem II v Den Haag",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-13T13:30:00Z"
+   "p": 0.8488631027105198,
+   "edge": -0.040784693937112704,
+   "gap": 0.035406268303624255,
+   "match": "Atalanta v Genoa",
+   "league": "Serie A",
+   "kickoff": "2026-12-14T17:30:00Z"
   },
   {
-   "fixtureId": 558803,
-   "label": "Groningen or Feyenoord (no draw)",
+   "fixtureId": 558496,
+   "label": "Juventus or Monza (no draw)",
    "settle": {
     "kind": "dc",
     "side": "ha"
    },
-   "fair": 0.7577592732778198,
-   "model": 0.8285637190167308,
-   "odd": 1.24,
+   "fair": 0.80632258517245,
+   "model": 0.8646621410282748,
+   "odd": 1.17,
    "estimated": true,
-   "p": 0.7860810515733841,
-   "edge": -0.025259496049003682,
-   "gap": 0.07080444573891098,
-   "match": "Groningen v Feyenoord",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-13T13:30:00Z"
+   "p": 0.8296584075147799,
+   "edge": -0.029299663207707494,
+   "gap": 0.05833955585582473,
+   "match": "Juventus v Monza",
+   "league": "Serie A",
+   "kickoff": "2026-12-14T19:45:00Z"
   },
   {
-   "fixtureId": 558803,
-   "label": "Over 0.5 first-half goals",
-   "settle": {
-    "kind": "fh_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.7734849678860435,
-   "model": 0.8683876053364209,
-   "odd": 1.22,
-   "estimated": true,
-   "p": 0.8034849678860435,
-   "edge": -0.019748339179026964,
-   "gap": 0.09490263745037741,
-   "match": "Groningen v Feyenoord",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-13T13:30:00Z"
-  },
-  {
-   "fixtureId": 558803,
-   "label": "Groningen over 0.5 goals",
-   "settle": {
-    "kind": "home_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.7740630929498743,
-   "model": 0.8208283213695551,
-   "odd": 1.22,
-   "estimated": true,
-   "p": 0.7927691843177467,
-   "edge": -0.03282159513234906,
-   "gap": 0.04676522841968078,
-   "match": "Groningen v Feyenoord",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-13T13:30:00Z"
-  },
-  {
-   "fixtureId": 560685,
-   "label": "Brighton Hove or draw (double chance)",
-   "settle": {
-    "kind": "dc",
-    "side": "hd"
-   },
-   "fair": 0.793974356991509,
-   "model": 0.9321247312653448,
-   "odd": 1.19,
-   "estimated": true,
-   "p": 0.823974356991509,
-   "edge": -0.019470515180104342,
-   "gap": 0.1381503742738358,
-   "match": "Brighton Hove v Everton",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z"
-  },
-  {
-   "fixtureId": 560685,
-   "label": "Brighton Hove draw no bet",
-   "settle": {
-    "kind": "dnb",
-    "side": "home"
-   },
-   "fair": 0.793974356991509,
-   "model": 0.9321247312653448,
-   "odd": 1.3,
-   "estimated": true,
-   "note": "refund if draw",
-   "p": 0.823974356991509,
-   "edge": 0.07116666408896166,
-   "gap": 0.1381503742738358,
-   "match": "Brighton Hove v Everton",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z"
-  },
-  {
-   "fixtureId": 560685,
-   "label": "Under 4.5 goals",
+   "fixtureId": 558496,
+   "label": "Over 1.5 goals",
    "settle": {
     "kind": "ou",
-    "side": "under",
-    "line": 4.5
-   },
-   "fair": 0.835814541939056,
-   "model": 0.8994884222095613,
-   "odd": 1.13,
-   "estimated": true,
-   "p": 0.8612840940472581,
-   "edge": -0.026748973726598346,
-   "gap": 0.06367388027050525,
-   "match": "Brighton Hove v Everton",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z"
-  },
-  {
-   "fixtureId": 560685,
-   "label": "Brighton Hove over 0.5 goals",
-   "settle": {
-    "kind": "home_ou",
     "side": "over",
-    "line": 0.5
+    "line": 1.5
    },
-   "fair": 0.8387817828224756,
-   "model": 0.8624304303675907,
-   "odd": 1.12,
+   "fair": 0.7984224442751356,
+   "model": 0.8775871791902667,
+   "odd": 1.18,
    "estimated": true,
-   "p": 0.8482412418405216,
-   "edge": -0.049969809138615706,
-   "gap": 0.023648647545115087,
-   "match": "Brighton Hove v Everton",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z"
+   "p": 0.8284224442751357,
+   "edge": -0.022461515755339945,
+   "gap": 0.0791647349151311,
+   "match": "Juventus v Monza",
+   "league": "Serie A",
+   "kickoff": "2026-12-14T19:45:00Z"
   },
   {
-   "fixtureId": 560682,
+   "fixtureId": 564778,
    "label": "Under 3.5 goals",
    "settle": {
     "kind": "ou",
     "side": "under",
     "line": 3.5
    },
-   "fair": 0.8018836885657756,
-   "model": 0.9226921448974296,
-   "odd": 1.18,
+   "fair": 0.7629067369682441,
+   "model": 0.943196443129715,
+   "odd": 1.24,
    "estimated": true,
-   "p": 0.8318836885657757,
-   "edge": -0.018377247492384785,
-   "gap": 0.12080845633165394,
-   "match": "Sunderland v Nottingham",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z"
+   "p": 0.7929067369682441,
+   "edge": -0.016795646159377342,
+   "gap": 0.1802897061614709,
+   "match": "Espanyol v Celta",
+   "league": "La Liga",
+   "kickoff": "2026-12-14T20:00:00Z"
   },
   {
-   "fixtureId": 560688,
-   "label": "Arsenal or draw (double chance)",
-   "settle": {
-    "kind": "dc",
-    "side": "hd"
-   },
-   "fair": 0.818808027164209,
-   "model": 0.8073576226076993,
-   "odd": 1.15,
-   "estimated": true,
-   "p": 0.8142278653416051,
-   "edge": -0.06363795485715429,
-   "gap": -0.011450404556509697,
-   "match": "Arsenal v Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z"
-  },
-  {
-   "fixtureId": 560688,
-   "label": "Arsenal draw no bet",
+   "fixtureId": 567381,
+   "label": "SL Benfica draw no bet",
    "settle": {
     "kind": "dnb",
     "side": "home"
    },
-   "fair": 0.818808027164209,
-   "model": 0.8073576226076993,
-   "odd": 1.24,
+   "fair": 0.8506084786007471,
+   "model": 0.8652001013975821,
+   "odd": 1.16,
    "estimated": true,
    "note": "refund if draw",
-   "p": 0.8142278653416051,
-   "edge": 0.009642553023590184,
-   "gap": -0.011450404556509697,
-   "match": "Arsenal v Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z"
+   "p": 0.8564451277194811,
+   "edge": -0.006523651845401934,
+   "gap": 0.014591622796835013,
+   "match": "SL Benfica v Braga",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-14T20:15:00Z"
+  },
+  {
+   "fixtureId": 567381,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.7603305868592999,
+   "model": 0.891791529372687,
+   "odd": 1.24,
+   "estimated": true,
+   "p": 0.7903305868592999,
+   "edge": -0.019990072294468142,
+   "gap": 0.13146094251338714,
+   "match": "SL Benfica v Braga",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-14T20:15:00Z"
   }
  ],
  "notice": null,
  "stats": {
-  "settled": 16,
+  "settled": 17,
   "won": 9,
-  "hitRate": 0.5625,
-  "expectedWins": 9.34,
-  "profitUnits": -1.24,
-  "roi": -0.07750000000000001,
-  "streak": -1
+  "hitRate": 0.5294117647058824,
+  "expectedWins": 9.94,
+  "profitUnits": -2.24,
+  "roi": -0.13176470588235295,
+  "streak": -2
  },
  "yesterday": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "slips": [
    {
     "legs": [
      {
-      "fixtureId": 558804,
-      "label": "Over 1.5 goals",
+      "fixtureId": 560682,
+      "label": "Under 3.5 goals",
       "settle": {
        "kind": "ou",
-       "side": "over",
-       "line": 1.5
+       "side": "under",
+       "line": 3.5
       },
-      "fair": 0.8127386318180922,
-      "model": 0.901635363025973,
-      "odd": 1.16,
+      "fair": 0.8018836885657756,
+      "model": 0.9226921448974296,
+      "odd": 1.18,
       "estimated": true,
-      "p": 0.8427386318180923,
-      "edge": -0.022423187091012986,
-      "gap": 0.08889673120788077,
+      "p": 0.8318836885657757,
+      "edge": -0.018377247492384785,
+      "gap": 0.12080845633165394,
       "ctx": {
-       "match": "Utrecht v Sittard",
-       "league": "Eredivisie",
-       "kickoff": "2026-12-12T15:30:00Z",
+       "match": "Sunderland v Nottingham",
+       "league": "Premier League",
+       "kickoff": "2026-12-13T14:00:00Z",
        "referee": null,
        "xg": [
-        1.36,
-        2.48
+        0.69,
+        0.9
        ],
        "marketXg": [
-        1.94,
-        1.09
+        0.95,
+        1.34
        ],
-       "books": 22,
+       "books": 25,
        "why": [
-        "14th (LLLWL) v 7th (DDWLD)",
-        "xG bookies 1.94–1.09, model 1.36–2.48",
-        "Utrecht home: 13-21 in 7; Sittard away: 13-9 in 7",
-        "Utrecht relegation battle"
+        "18th (WDLLW) v 15th (WLWDD)",
+        "xG bookies 0.95–1.34, model 0.69–0.90",
+        "Sunderland home: 2-6 in 6; Nottingham away: 7-12 in 7",
+        "Sunderland in relegation zone; Nottingham relegation battle"
        ]
       },
       "result": "lost",
-      "score": "1-0"
+      "score": "2-2"
      },
      {
-      "fixtureId": 564779,
-      "label": "Barça to win",
-      "settle": {
-       "kind": "1x2",
-       "side": "away"
-      },
-      "fair": 0.8528428093645486,
-      "model": 0.9155500791027386,
-      "odd": 1.12,
-      "estimated": false,
-      "p": 0.8779257172598245,
-      "edge": -0.016723196668996465,
-      "gap": 0.06270726973818996,
-      "ctx": {
-       "match": "Málaga v Barça",
-       "league": "La Liga",
-       "kickoff": "2026-12-12T17:30:00Z",
-       "referee": null,
-       "xg": [
-        0.92,
-        4.5
-       ],
-       "marketXg": [
-        0.8,
-        3.39
-       ],
-       "books": 21,
-       "why": [
-        "20th (LLLLL) v 1st (WWWWW)",
-        "xG bookies 0.80–3.39, model 0.92–4.50",
-        "Málaga home: 9-16 in 7; Barça away: 29-7 in 7",
-        "Málaga in relegation zone; Barça title race"
-       ]
-      },
-      "result": "won",
-      "score": "0-6"
-     },
-     {
-      "fixtureId": 559598,
-      "label": "Brest draw no bet",
+      "fixtureId": 560685,
+      "label": "Brighton Hove draw no bet",
       "settle": {
        "kind": "dnb",
        "side": "home"
       },
-      "fair": 0.7897233201581029,
-      "model": 0.8964960100670958,
-      "odd": 1.31,
+      "fair": 0.793974356991509,
+      "model": 0.9321247312653448,
+      "odd": 1.3,
       "estimated": true,
       "note": "refund if draw",
-      "p": 0.8197233201581029,
-      "edge": 0.07383754940711484,
-      "gap": 0.10677268990899291,
+      "p": 0.823974356991509,
+      "edge": 0.07116666408896166,
+      "gap": 0.1381503742738358,
       "ctx": {
-       "match": "Brest v Troyes",
-       "league": "Ligue 1",
-       "kickoff": "2026-12-12T19:45:00Z",
+       "match": "Brighton Hove v Everton",
+       "league": "Premier League",
+       "kickoff": "2026-12-13T14:00:00Z",
        "referee": null,
        "xg": [
-        1.99,
-        0.64
+        1.98,
+        0.45
        ],
        "marketXg": [
-        1.78,
-        1.02
+        1.83,
+        1.05
        ],
-       "books": 22,
+       "books": 25,
        "why": [
-        "7th (WWWWL) v 16th (WLWLL)",
-        "xG bookies 1.78–1.02, model 1.99–0.64",
-        "Brest home: 11-6 in 6; Troyes away: 3-10 in 6",
-        "Troyes in relegation zone"
+        "4th (WLLDD) v 13th (WLDLD)",
+        "xG bookies 1.83–1.05, model 1.98–0.45",
+        "Brighton Hove home: 15-2 in 6; Everton away: 5-11 in 7",
+        "Everton relegation battle"
        ]
       },
-      "result": "lost",
-      "score": "0-1"
+      "result": "won",
+      "score": "2-1"
+     },
+     {
+      "fixtureId": 564786,
+      "label": "Under 4.5 goals",
+      "settle": {
+       "kind": "ou",
+       "side": "under",
+       "line": 4.5
+      },
+      "fair": 0.8457293716772432,
+      "model": 0.9321580648806566,
+      "odd": 1.12,
+      "estimated": true,
+      "p": 0.8757293716772432,
+      "edge": -0.01918310372148757,
+      "gap": 0.0864286932034134,
+      "ctx": {
+       "match": "Real Sociedad v Getafe",
+       "league": "La Liga",
+       "kickoff": "2026-12-13T17:30:00Z",
+       "referee": null,
+       "xg": [
+        1.61,
+        0.54
+       ],
+       "marketXg": [
+        1.94,
+        0.87
+       ],
+       "books": 21,
+       "why": [
+        "8th (WLLLL) v 18th (WLLDL)",
+        "xG bookies 1.94–0.87, model 1.61–0.54",
+        "Real Sociedad home: 10-15 in 8; Getafe away: 0-14 in 7",
+        "Getafe in relegation zone"
+       ]
+      },
+      "result": "won",
+      "score": "2-0"
      }
     ],
-    "totalOdds": 1.7,
-    "prob": 0.606,
-    "ev": 0.032,
+    "totalOdds": 1.72,
+    "prob": 0.6,
+    "ev": 0.031,
     "result": "lost",
     "paidOdds": 0
    },
    {
     "legs": [
      {
-      "fixtureId": 562003,
-      "label": "Under 4.5 goals",
+      "fixtureId": 562007,
+      "label": "Norwich over 0.5 goals",
       "settle": {
-       "kind": "ou",
-       "side": "under",
-       "line": 4.5
+       "kind": "away_ou",
+       "side": "over",
+       "line": 0.5
       },
-      "fair": 0.8025195664939586,
-      "model": 0.9387621693234051,
-      "odd": 1.18,
+      "fair": 0.7877518656484769,
+      "model": 0.8672292839919257,
+      "odd": 1.2,
       "estimated": true,
-      "p": 0.8325195664939586,
-      "edge": -0.01762691153712881,
-      "gap": 0.13624260282944645,
+      "p": 0.8177518656484769,
+      "edge": -0.018697761221827758,
+      "gap": 0.07947741834344879,
       "ctx": {
-       "match": "Preston NE v Middlesbrough",
+       "match": "Lincoln City v Norwich",
        "league": "Championship",
-       "kickoff": "2026-12-12T12:30:00Z",
+       "kickoff": "2026-12-13T14:00:00Z",
        "referee": null,
        "xg": [
-        0.89,
-        1.2
+        1.05,
+        2.02
        ],
        "marketXg": [
-        0.94,
-        2.14
+        1.17,
+        1.55
        ],
-       "books": 22,
+       "books": 21,
        "why": [
-        "17th (DWDDL) v 5th (WWLDW)",
-        "xG bookies 0.94–2.14, model 0.89–1.20",
-        "Preston NE home: 5-6 in 5; Middlesbrough away: 7-5 in 5"
+        "22nd (LLDLW) v 5th (WDDDD)",
+        "xG bookies 1.17–1.55, model 1.05–2.02",
+        "Lincoln City home: 7-5 in 5; Norwich away: 16-6 in 6"
        ]
       },
       "result": "won",
-      "score": "1-3"
+      "score": "2-2"
      },
      {
-      "fixtureId": 560690,
-      "label": "Under 4.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "under",
-       "line": 4.5
-      },
-      "fair": 0.8358131238310615,
-      "model": 0.9301414801124971,
-      "odd": 1.13,
-      "estimated": true,
-      "p": 0.8658131238310616,
-      "edge": -0.02163117007090054,
-      "gap": 0.09432835628143554,
-      "ctx": {
-       "match": "Liverpool v Leeds United",
-       "league": "Premier League",
-       "kickoff": "2026-12-12T15:00:00Z",
-       "referee": null,
-       "xg": [
-        1.18,
-        1
-       ],
-       "marketXg": [
-        1.7,
-        1.17
-       ],
-       "books": 25,
-       "why": [
-        "3rd (WWDWL) v 5th (WWWLW)",
-        "xG bookies 1.70–1.17, model 1.18–1.00",
-        "Liverpool home: 10-7 in 7; Leeds United away: 7-8 in 7",
-        "Liverpool title race"
-       ]
-      },
-      "result": "won",
-      "score": "0-0"
-     },
-     {
-      "fixtureId": 558809,
-      "label": "Heerenveen draw no bet",
+      "fixtureId": 560688,
+      "label": "Arsenal draw no bet",
       "settle": {
        "kind": "dnb",
        "side": "home"
       },
-      "fair": 0.79620083945803,
-      "model": 0.8954809391525548,
-      "odd": 1.28,
+      "fair": 0.818808027164209,
+      "model": 0.8073576226076993,
+      "odd": 1.24,
       "estimated": true,
       "note": "refund if draw",
-      "p": 0.82620083945803,
-      "edge": 0.05753707450627843,
-      "gap": 0.09928009969452478,
+      "p": 0.8142278653416051,
+      "edge": 0.009642553023590184,
+      "gap": -0.011450404556509697,
       "ctx": {
-       "match": "Heerenveen v Go Ahead",
-       "league": "Eredivisie",
-       "kickoff": "2026-12-12T17:45:00Z",
+       "match": "Arsenal v Bournemouth",
+       "league": "Premier League",
+       "kickoff": "2026-12-13T14:00:00Z",
        "referee": null,
        "xg": [
-        2.65,
-        0.94
+        1.8,
+        0.97
        ],
        "marketXg": [
-        2.23,
-        1.28
+        1.86,
+        0.94
        ],
-       "books": 22,
+       "books": 25,
        "why": [
-        "4th (WWWWW) v 8th (LWLLW)",
-        "xG bookies 2.23–1.28, model 2.65–0.94",
-        "Heerenveen home: 15-9 in 8; Go Ahead away: 10-23 in 8"
+        "1st (WDDDD) v 8th (WWWDL)",
+        "xG bookies 1.86–0.94, model 1.80–0.97",
+        "Arsenal home: 12-4 in 6; Bournemouth away: 11-11 in 6",
+        "Arsenal title race"
        ]
       },
       "result": "won",
-      "score": "3-0"
+      "score": "4-1"
+     },
+     {
+      "fixtureId": 560687,
+      "label": "Over 1.5 goals",
+      "settle": {
+       "kind": "ou",
+       "side": "over",
+       "line": 1.5
+      },
+      "fair": 0.8184708998939341,
+      "model": 0.907973207647804,
+      "odd": 1.15,
+      "estimated": true,
+      "p": 0.8484708998939341,
+      "edge": -0.024258465121975825,
+      "gap": 0.08950230775386991,
+      "ctx": {
+       "match": "Coventry City v Aston Villa",
+       "league": "Premier League",
+       "kickoff": "2026-12-13T16:30:00Z",
+       "referee": null,
+       "xg": [
+        1.94,
+        1.98
+       ],
+       "marketXg": [
+        1.25,
+        1.81
+       ],
+       "books": 25,
+       "why": [
+        "14th (LWLWL) v 11th (DDDWD)",
+        "xG bookies 1.25–1.81, model 1.94–1.98",
+        "Coventry City home: 12-11 in 7; Aston Villa away: 10-12 in 6",
+        "Coventry City relegation battle"
+       ]
+      },
+      "result": "won",
+      "score": "0-6"
      }
     ],
     "totalOdds": 1.71,
-    "prob": 0.596,
-    "ev": 0.016,
+    "prob": 0.565,
+    "ev": -0.033,
     "result": "won",
     "paidOdds": 1.71
    }
