@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "generatedAt": "2026-12-15T05:05:16.431Z",
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T01:19:17.303Z",
  "requests": {
   "footballData": 1,
   "odds": 0,
@@ -21,133 +21,7 @@
   "streak": 1
  },
  "yesterday": {
-  "date": "2026-12-14",
-  "slips": [
-   {
-    "legs": [
-     {
-      "fixtureId": 558497,
-      "label": "Over 1.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "over",
-       "line": 1.5
-      },
-      "fair": 0.7980591268608414,
-      "model": 0.8603935765823754,
-      "odd": 1.18,
-      "estimated": true,
-      "p": 0.822992906749455,
-      "edge": -0.02886837003564313,
-      "gap": 0.06233444972153401,
-      "ctx": {
-       "match": "Atalanta v Genoa",
-       "league": "Serie A",
-       "kickoff": "2026-12-14T17:30:00Z",
-       "referee": null,
-       "xg": [
-        2.04,
-        1.36
-       ],
-       "marketXg": [
-        1.8,
-        1.12
-       ],
-       "books": 23,
-       "why": [
-        "10th (LWDWD) v 11th (WLWLD)",
-        "xG bookies 1.80–1.12, model 2.04–1.36",
-        "Atalanta home: 15-15 in 7; Genoa away: 5-10 in 6",
-        "Genoa relegation battle"
-       ]
-      },
-      "result": "won",
-      "score": "3-0"
-     },
-     {
-      "fixtureId": 558496,
-      "label": "Juventus or Monza (no draw)",
-      "settle": {
-       "kind": "dc",
-       "side": "ha"
-      },
-      "fair": 0.80632258517245,
-      "model": 0.8646621410282748,
-      "odd": 1.17,
-      "estimated": true,
-      "p": 0.8296584075147799,
-      "edge": -0.029299663207707494,
-      "gap": 0.05833955585582473,
-      "ctx": {
-       "match": "Juventus v Monza",
-       "league": "Serie A",
-       "kickoff": "2026-12-14T19:45:00Z",
-       "referee": null,
-       "xg": [
-        2.84,
-        0.75
-       ],
-       "marketXg": [
-        2.16,
-        0.77
-       ],
-       "books": 23,
-       "why": [
-        "7th (WDWLW) v 14th (LLWLW)",
-        "xG bookies 2.16–0.77, model 2.84–0.75",
-        "Juventus home: 15-4 in 7; Monza away: 8-20 in 7",
-        "Monza relegation battle"
-       ]
-      },
-      "result": "won",
-      "score": "1-2"
-     },
-     {
-      "fixtureId": 564778,
-      "label": "Under 3.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "under",
-       "line": 3.5
-      },
-      "fair": 0.7629067369682441,
-      "model": 0.943196443129715,
-      "odd": 1.24,
-      "estimated": true,
-      "p": 0.7929067369682441,
-      "edge": -0.016795646159377342,
-      "gap": 0.1802897061614709,
-      "ctx": {
-       "match": "Espanyol v Celta",
-       "league": "La Liga",
-       "kickoff": "2026-12-14T20:00:00Z",
-       "referee": null,
-       "xg": [
-        0.99,
-        0.44
-       ],
-       "marketXg": [
-        1.27,
-        1.2
-       ],
-       "books": 20,
-       "why": [
-        "14th (WDWDD) v 16th (LDLLL)",
-        "xG bookies 1.27–1.20, model 0.99–0.44",
-        "Espanyol home: 6-7 in 7; Celta away: 3-10 in 7",
-        "Espanyol relegation battle; Celta relegation battle"
-       ]
-      },
-      "result": "won",
-      "score": "1-1"
-     }
-    ],
-    "totalOdds": 1.71,
-    "prob": 0.541,
-    "ev": -0.073,
-    "result": "won",
-    "paidOdds": 1.71
-   }
-  ]
+  "date": "2026-12-15",
+  "slips": []
  }
 }
