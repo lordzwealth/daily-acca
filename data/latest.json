@@ -1,16 +1,285 @@
 {
- "date": "2026-12-17",
- "generatedAt": "2026-12-17T05:05:15.858Z",
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T05:05:45.029Z",
  "requests": {
-  "footballData": 1,
-  "odds": 0,
-  "oddsCreditsLeft": null
+  "footballData": 5,
+  "odds": 4,
+  "oddsCreditsLeft": 340
  },
- "scanned": 0,
- "analysed": 0,
- "slips": [],
- "topLegs": [],
- "notice": "No matches in covered leagues today.",
+ "scanned": 5,
+ "analysed": 5,
+ "slips": [
+  {
+   "legs": [
+    {
+     "fixtureId": 558794,
+     "label": "Telstar draw no bet",
+     "settle": {
+      "kind": "dnb",
+      "side": "home"
+     },
+     "fair": 0.7769883902269971,
+     "model": 0.7863210776957406,
+     "odd": 1.34,
+     "estimated": true,
+     "note": "refund if draw",
+     "p": 0.7807214652144945,
+     "edge": 0.04616676338742276,
+     "gap": 0.009332687468743495,
+     "ctx": {
+      "match": "Telstar v Willem II",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-18T19:00:00Z",
+      "referee": null,
+      "xg": [
+       2.23,
+       1.33
+      ],
+      "marketXg": [
+       1.88,
+       1.15
+      ],
+      "books": 22,
+      "why": [
+       "16th (DLLDL) v 18th (DLDWD)",
+       "xG bookies 1.88–1.15, model 2.23–1.33",
+       "Telstar home: 14-21 in 8; Willem II away: 8-26 in 8",
+       "Telstar in relegation zone; Willem II in relegation zone"
+      ]
+     }
+    },
+    {
+     "fixtureId": 565894,
+     "label": "Over 0.5 first-half goals",
+     "settle": {
+      "kind": "fh_ou",
+      "side": "over",
+      "line": 0.5
+     },
+     "fair": 0.8202447379088271,
+     "model": 0.8064595610148777,
+     "odd": 1.15,
+     "estimated": true,
+     "p": 0.8147306671512473,
+     "edge": -0.06305973277606569,
+     "gap": -0.013785176893949425,
+     "ctx": {
+      "match": "Bayern v Bremen",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "referee": null,
+      "xg": [
+       2.83,
+       0.91
+      ],
+      "marketXg": [
+       2.79,
+       1.14
+      ],
+      "books": 23,
+      "why": [
+       "4th (WDDWL) v 7th (LWDLL)",
+       "xG bookies 2.79–1.14, model 2.83–0.91",
+       "Bayern home: 22-5 in 6; Bremen away: 8-12 in 6"
+      ]
+     }
+    },
+    {
+     "fixtureId": 558486,
+     "label": "Lecce or Inter (no draw)",
+     "settle": {
+      "kind": "dc",
+      "side": "ha"
+     },
+     "fair": 0.8402787919551211,
+     "model": 0.8566726813898005,
+     "odd": 1.12,
+     "estimated": true,
+     "p": 0.8468363477289929,
+     "edge": -0.05154329054352791,
+     "gap": 0.016393889434679343,
+     "ctx": {
+      "match": "Lecce v Inter",
+      "league": "Serie A",
+      "kickoff": "2026-12-18T19:45:00Z",
+      "referee": null,
+      "xg": [
+       1.13,
+       3.05
+      ],
+      "marketXg": [
+       0.85,
+       2.53
+      ],
+      "books": 25,
+      "why": [
+       "15th (DLLWL) v 2nd (WDWDD)",
+       "xG bookies 0.85–2.53, model 1.13–3.05",
+       "Lecce home: 6-15 in 7; Inter away: 17-14 in 7",
+       "Lecce relegation battle; Inter title race"
+      ]
+     }
+    }
+   ],
+   "totalOdds": 1.73,
+   "prob": 0.539,
+   "ev": -0.07,
+   "result": "pending",
+   "paidOdds": null
+  }
+ ],
+ "topLegs": [
+  {
+   "fixtureId": 558482,
+   "label": "Over 0.5 first-half goals",
+   "settle": {
+    "kind": "fh_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.7993658026982148,
+   "model": 0.7890639537157245,
+   "odd": 1.18,
+   "estimated": true,
+   "p": 0.7952450631052187,
+   "edge": -0.06161082553584196,
+   "gap": -0.010301848982490314,
+   "match": "Frosinone v Lazio",
+   "league": "Serie A",
+   "kickoff": "2026-12-18T17:30:00Z"
+  },
+  {
+   "fixtureId": 558486,
+   "label": "Lecce or Inter (no draw)",
+   "settle": {
+    "kind": "dc",
+    "side": "ha"
+   },
+   "fair": 0.8402787919551211,
+   "model": 0.8566726813898005,
+   "odd": 1.12,
+   "estimated": true,
+   "p": 0.8468363477289929,
+   "edge": -0.05154329054352791,
+   "gap": 0.016393889434679343,
+   "match": "Lecce v Inter",
+   "league": "Serie A",
+   "kickoff": "2026-12-18T19:45:00Z"
+  },
+  {
+   "fixtureId": 558486,
+   "label": "Over 0.5 first-half goals",
+   "settle": {
+    "kind": "fh_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.7734005842721304,
+   "model": 0.8393175848941253,
+   "odd": 1.22,
+   "estimated": true,
+   "p": 0.7997673845209283,
+   "edge": -0.024283790884467416,
+   "gap": 0.0659170006219949,
+   "match": "Lecce v Inter",
+   "league": "Serie A",
+   "kickoff": "2026-12-18T19:45:00Z"
+  },
+  {
+   "fixtureId": 558794,
+   "label": "Telstar or draw (double chance)",
+   "settle": {
+    "kind": "dc",
+    "side": "hd"
+   },
+   "fair": 0.7769883902269971,
+   "model": 0.7863210776957406,
+   "odd": 1.21,
+   "estimated": true,
+   "p": 0.7807214652144945,
+   "edge": -0.05532702709046167,
+   "gap": 0.009332687468743495,
+   "match": "Telstar v Willem II",
+   "league": "Eredivisie",
+   "kickoff": "2026-12-18T19:00:00Z"
+  },
+  {
+   "fixtureId": 558794,
+   "label": "Telstar draw no bet",
+   "settle": {
+    "kind": "dnb",
+    "side": "home"
+   },
+   "fair": 0.7769883902269971,
+   "model": 0.7863210776957406,
+   "odd": 1.34,
+   "estimated": true,
+   "note": "refund if draw",
+   "p": 0.7807214652144945,
+   "edge": 0.04616676338742276,
+   "gap": 0.009332687468743495,
+   "match": "Telstar v Willem II",
+   "league": "Eredivisie",
+   "kickoff": "2026-12-18T19:00:00Z"
+  },
+  {
+   "fixtureId": 558794,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.8129301303447504,
+   "model": 0.8768766385775539,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.8385087336378718,
+   "edge": -0.027329868980068728,
+   "gap": 0.06394650823280357,
+   "match": "Telstar v Willem II",
+   "league": "Eredivisie",
+   "kickoff": "2026-12-18T19:00:00Z"
+  },
+  {
+   "fixtureId": 565894,
+   "label": "Bayern or Bremen (no draw)",
+   "settle": {
+    "kind": "dc",
+    "side": "ha"
+   },
+   "fair": 0.8392995231344246,
+   "model": 0.8530214086514322,
+   "odd": 1.12,
+   "estimated": true,
+   "p": 0.8447882773412276,
+   "edge": -0.05383712937782492,
+   "gap": 0.013721885517007593,
+   "match": "Bayern v Bremen",
+   "league": "Bundesliga",
+   "kickoff": "2026-12-18T19:30:00Z"
+  },
+  {
+   "fixtureId": 565894,
+   "label": "Over 0.5 first-half goals",
+   "settle": {
+    "kind": "fh_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.8202447379088271,
+   "model": 0.8064595610148777,
+   "odd": 1.15,
+   "estimated": true,
+   "p": 0.8147306671512473,
+   "edge": -0.06305973277606569,
+   "gap": -0.013785176893949425,
+   "match": "Bayern v Bremen",
+   "league": "Bundesliga",
+   "kickoff": "2026-12-18T19:30:00Z"
+  }
+ ],
+ "notice": null,
  "stats": {
   "settled": 18,
   "won": 10,
@@ -21,7 +290,7 @@
   "streak": 1
  },
  "yesterday": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "slips": []
  }
 }
