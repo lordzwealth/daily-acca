@@ -84,3 +84,33 @@ export function buildSlips(candidates, meta, howMany = 2) {
   }
   return slips;
 }
+
+/**
+ * Lottery acca: the single most likely leg from each of up to `targetLegs` different matches.
+ * Only legs where our model agrees with the bookmakers (model ≥ market − 1 point). No draw-no-bet (refunds cut the payout).
+ */
+export function buildLottery(candidates, meta) {
+  const L = CONFIG.lottery;
+  const ok = candidates.filter(
+    (l) => !l.blocked && l.model != null && l.settle.kind !== 'dnb' &&
+      l.odd >= L.minLegOdds && l.odd <= L.maxLegOdds && l.p >= L.minLegProb && l.model >= l.fair - 0.01,
+  );
+  const best = new Map();
+  for (const l of ok) {
+    const cur = best.get(l.fixtureId);
+    if (!cur || l.p > cur.p || (l.p === cur.p && l.odd > cur.odd)) best.set(l.fixtureId, l);
+  }
+  const legs = [...best.values()].sort((a, b) => b.p - a.p).slice(0, L.targetLegs);
+  if (legs.length < L.minLegs) return null;
+  legs.sort((a, b) => meta[a.fixtureId].ts - meta[b.fixtureId].ts);
+  const totalOdds = legs.reduce((o, l) => o * l.odd, 1);
+  const prob = legs.reduce((p, l) => p * l.p, 1);
+  return {
+    kind: 'lottery',
+    legs,
+    totalOdds: +totalOdds.toFixed(2),
+    prob: +prob.toPrecision(3),
+    oneIn: Math.round(1 / prob),
+    expectedReturn: +(prob * totalOdds).toFixed(3), // per 1 unit staked
+  };
+}

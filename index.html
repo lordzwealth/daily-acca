@@ -41,6 +41,12 @@
   th { color: var(--muted); font-weight: 500; font-size: 12px; }
   td.r, th.r { text-align: right; }
   details summary { cursor: pointer; color: var(--muted); padding: 12px 0; }
+  .kv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+  .level { display: flex; gap: 4px; margin: 10px 0 4px; }
+  .level i { flex: 1; height: 6px; border-radius: 3px; background: #0b100d; }
+  .level i.on { background: var(--accent); }
+  .note { color: var(--muted); font-size: 12.5px; }
+  @media (max-width: 520px) { .kv { grid-template-columns: 1fr 1fr; } }
   .empty { padding: 18px 0; color: var(--muted); }
   footer { color: var(--muted); font-size: 12px; margin-top: 32px; }
   @media (max-width: 520px) { .stats { grid-template-columns: repeat(2, 1fr); } }
@@ -58,6 +64,12 @@
   <h2>Today's slip</h2>
   <div id="main"></div>
   <div id="backup"></div>
+
+  <h2>Lottery acca</h2>
+  <div id="lottery"></div>
+
+  <h2>Is it working?</h2>
+  <div id="evidence"></div>
 
   <h2>Yesterday</h2>
   <div id="yesterday"></div>
@@ -136,6 +148,44 @@ async function load() {
   $('pool').innerHTML = pool.length
     ? pool.map((l) => `<div class="leg"><div class="match">${esc(l.match)}</div><div class="meta">${esc(l.league)} · ${t(l.kickoff)}</div><div class="pick"><span>${esc(l.label)} <span class="meta">${pct(l.p)}</span></span><span class="odd">${l.estimated ? '≈' : ''}${l.odd.toFixed(2)}</span></div></div>`).join('')
     : '<div class="empty">None today.</div>';
+
+
+  // ---------- Lottery acca ----------
+  const lot = latest.lottery;
+  if (lot) {
+    const res = lot.result && lot.result !== 'pending' ? ` <span class="res ${lot.result}">${lot.result}</span>` : '';
+    $('lottery').innerHTML = `<details class="card" style="padding:0 16px"><summary>${lot.legs.length} games · odds ≈${lot.totalOdds.toLocaleString('en-GB')} · 1 in ${lot.oneIn.toLocaleString('en-GB')}${res}</summary>
+      ${lot.legs.map((l) => `<div class="leg"><div class="match">${esc(l.ctx?.match)}${l.result && l.result !== 'pending' ? ` <span class="res ${l.result}">${l.result}</span>` : ''}</div>
+        <div class="pick"><span><span class="label">${esc(l.label)}</span> <span class="meta">${pct(l.p)} · ${l.ctx?.kickoff ? t(l.ctx.kickoff) : ''}</span></span><span class="odd">${l.estimated ? '≈' : ''}${l.odd.toFixed(2)}</span></div></div>`).join('')}
+      <div class="total"><span>Average return per ₦1,000</span><span class="big">₦${Math.round(lot.expectedReturn * 1000).toLocaleString('en-GB')}</span></div>
+      <p class="note" style="margin:0 0 14px">A lottery ticket: built only on busy days, from the single most likely pick in each game. Stake a small fixed amount.</p></details>`;
+  } else {
+    $('lottery').innerHTML = '<div class="card empty">No lottery acca today — it is only built when enough games are on (usually weekends).</div>';
+  }
+
+  // ---------- Evidence (statistics guide) ----------
+  const m = latest.metrics;
+  if (m && m.legsSettled) {
+    const sg = (x, d = 1) => x == null ? '–' : `${x >= 0 ? '+' : ''}${(x * 100).toFixed(d)}`;
+    const tile = (b, s) => `<div class="stat"><b>${b}</b><small>${s}</small></div>`;
+    $('evidence').innerHTML = `<div class="kv">
+        ${tile(m.legsSettled, 'legs settled')}
+        ${tile(m.brier.skill == null ? '–' : sg(m.brier.skill) + '%', `Brier vs bookies (ours ${m.brier.ours} · theirs ${m.brier.bookmakers})`)}
+        ${tile(sg(m.edgeOverPrice.mean) + ' pts', `result − price · t ${m.edgeOverPrice.t ?? '–'}`)}
+        ${tile(m.clv.n ? sg(m.clv.mean, 2) + ' pts' : '–', m.clv.n ? `closing line value · ${m.clv.n} legs · t ${m.clv.t ?? '–'}` : 'closing line value · no snapshots yet')}
+        ${tile(m.clv.positiveShare == null ? '–' : Math.round(m.clv.positiveShare * 100) + '%', 'legs that beat the close')}
+        ${tile(m.lottery.played ? `${m.lottery.won}/${m.lottery.played}` : '–', 'lottery accas won')}
+      </div>
+      <div class="card" style="padding:12px 16px">
+        <div class="level">${[1, 2, 3, 4].map((i) => `<i class="${i <= m.evidence.level ? 'on' : ''}"></i>`).join('')}</div>
+        <div class="meta">Evidence level ${m.evidence.level}/4 — ${esc(m.evidence.text)}</div>
+        <table style="margin-top:10px"><tr><th>We said</th><th class="r">Legs</th><th class="r">Predicted</th><th class="r">Happened</th></tr>
+        ${m.calibration.map((b) => `<tr><td>${b.range}</td><td class="r">${b.n}</td><td class="r">${pct(b.predicted)}</td><td class="r">${b.n ? pct(b.actual) : '–'}</td></tr>`).join('')}</table>
+        <p class="note">Positive Brier % = our chances beat the bookmakers' own. Positive CLV = prices moved our way before kick-off, the earliest real sign of an edge. A t above 3 is the guide's bar for "not luck".</p>
+      </div>`;
+  } else {
+    $('evidence').innerHTML = '<div class="card empty">Appears once legs start settling.</div>';
+  }
 
   const rows = [...history].reverse().filter((h) => h.slips?.[0]).slice(0, 60);
   $('history').innerHTML = `<tr><th>Date</th><th class="r">Legs</th><th class="r">Odds</th><th class="r">Chance</th><th class="r">Result</th></tr>` +

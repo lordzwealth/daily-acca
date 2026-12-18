@@ -1,25 +1,17 @@
 // Daily pipeline: settle open slips → today's fixtures → season context + odds → model → slip → Telegram → save.
 // Data: football-data.org (fixtures, results, referees) + The Odds API (bookmaker prices). Both free.
-import fs from 'node:fs';
-import path from 'node:path';
 import { CONFIG } from './config.mjs';
 import { createFootballData, createOddsApi, SourceError } from './sources.mjs';
 import { expectedGoals, fitMarket, marketProbs } from './model.mjs';
 import { summariseOdds, buildLegs } from './markets.mjs';
 import { buildTable, importance, refereeStats, refereeFactor, refName, headToHead } from './context.mjs';
 import { pairMatches } from './teams.mjs';
-import { scoreLeg, filterLegs, buildSlips } from './builder.mjs';
+import { scoreLeg, filterLegs, buildSlips, buildLottery } from './builder.mjs';
 import { gradeLeg, gradeSlip, recordStats } from './settle.mjs';
-import { formatMessage, sendTelegram } from './telegram.mjs';
+import { formatMessage, formatLottery, sendTelegram } from './telegram.mjs';
+import { readJson, saveAll, ymd, shiftDay as shift } from './store.mjs';
 
-const DATA = path.resolve(process.env.DATA_DIR || 'data');
-const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8')); } catch { return d; } };
-const writeJson = (f, v, pretty = true) => { fs.mkdirSync(DATA, { recursive: true }); fs.writeFileSync(path.join(DATA, f), JSON.stringify(v, null, pretty ? 1 : 0)); };
-
-const ymd = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: CONFIG.timezone }).format(d);
 const today = process.env.RUN_DATE || ymd(new Date());
-const dayMs = 864e5;
-const shift = (d, n) => ymd(new Date(Date.parse(`${d}T12:00:00Z`) + n * dayMs));
 const yesterday = shift(today, -1);
 const isoNoMs = (t) => new Date(t).toISOString().replace(/\.\d{3}Z$/, 'Z');
 const ord = (n) => (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
@@ -37,12 +29,13 @@ async function main() {
 
   // ---------- 1. Settle open slips ----------
   try {
-    const open = history.filter((d) => d.slips?.some((s) => s.result === 'pending')).slice(-7);
-    const ids = [...new Set(open.flatMap((d) => d.slips.flatMap((s) => s.legs.map((l) => l.fixtureId))))];
+    const slipsOf = (d) => [...(d.slips || []), d.lottery].filter(Boolean);
+    const open = history.filter((d) => slipsOf(d).some((s) => s.result === 'pending')).slice(-7);
+    const ids = [...new Set(open.flatMap((d) => slipsOf(d).flatMap((s) => s.legs.map((l) => l.fixtureId))))];
     if (ids.length) {
       const res = (await fd.get('matches', { ids: ids.join(',') })).matches || [];
       const byId = Object.fromEntries(res.map((m) => [m.id, m]));
-      for (const d of open) for (const s of d.slips) {
+      for (const d of open) for (const s of slipsOf(d)) {
         for (const l of s.legs) {
           if (l.result && l.result !== 'pending') continue;
           const m = byId[l.fixtureId];
@@ -127,7 +120,8 @@ async function main() {
         if (h2h.length) why.push(`met this season: ${h2h.map((g) => `${g.h}-${g.a}`).join(', ')}`);
 
         const ctx = {
-          match: `${H} v ${A}`, league: comp.name, kickoff: m.utcDate, referee: ref,
+          match: `${H} v ${A}`, league: comp.name, comp: code, kickoff: m.utcDate, referee: ref,
+          teams: { home: { name: m.homeTeam.name, shortName: m.homeTeam.shortName }, away: { name: m.awayTeam.name, shortName: m.awayTeam.shortName } },
           xg: [+md.lh.toFixed(2), +md.la.toFixed(2)], marketXg: [+mk.lh.toFixed(2), +mk.la.toFixed(2)], books: S.books, why,
         };
         for (const leg of buildLegs(m, F, M, S).map(scoreLeg)) {
@@ -147,6 +141,8 @@ async function main() {
 
   const passed = filterLegs(candidates);
   const slips = buildSlips(passed, meta, 2);
+  const lottery = buildLottery(candidates, meta);
+  if (lottery) log(`lottery acca: ${lottery.legs.length} legs, odds ${lottery.totalOdds}, 1 in ${lottery.oneIn}`);
   log(`${priced} matches priced, ${candidates.length} legs analysed, ${passed.length} passed filters, ${slips.length} slip(s); odds credits left: ${odds.remaining()}`);
   if (!matches.length) notices.push('No matches in covered leagues today.');
   else if (!priced) notices.push('No bookmaker odds were available for today\'s matches.');
@@ -161,20 +157,17 @@ async function main() {
     scanned: matches.length,
     analysed: priced,
     slips: slips.map((s) => ({ ...s, result: 'pending', paidOdds: null })),
+    lottery: lottery ? { ...lottery, result: 'pending', paidOdds: null } : null,
     topLegs: passed.slice(0, 12).map(({ ctx, ...l }) => ({ ...l, match: ctx.match, league: ctx.league, kickoff: ctx.kickoff })),
     notice,
   };
   const idx = history.findIndex((d) => d.date === today);
   if (idx >= 0) history[idx] = entry; else history.push(entry);
-  history.sort((a, b) => a.date.localeCompare(b.date));
+  saveAll(history);
 
-  const stats = recordStats(history);
-  const yEntry = history.find((d) => d.date === yesterday);
-  const lean = history.map(({ topLegs, ...d }) => d);
-  writeJson('history.json', lean, false);
-  writeJson('latest.json', { ...entry, stats, yesterday: yEntry ? { date: yEntry.date, slips: yEntry.slips } : null });
-
-  await sendTelegram(formatMessage({ date: today, slips: entry.slips, yesterday: yEntry, stats, dashboardUrl: process.env.DASHBOARD_URL, notice }));
+  const latest = readJson('latest.json', {});
+  await sendTelegram(formatMessage({ date: today, slips: entry.slips, yesterday: latest.yesterday, stats: latest.stats, metrics: latest.metrics, dashboardUrl: process.env.DASHBOARD_URL, notice }));
+  if (entry.lottery) await sendTelegram(formatLottery(today, entry.lottery));
   log('done');
 }
 

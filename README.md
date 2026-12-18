@@ -23,6 +23,28 @@ If nothing passes the safety filters, it sends "no slip today".
 
 `API_FOOTBALL_KEY` is no longer used. You can delete it.
 
+## Lottery acca (busy days)
+On days with enough games (usually weekends, sometimes big midweek nights), the bot also sends a **Lottery Acca**: the single most likely pick from each of up to **30 different games**.
+- It's only built when at least 20 games have a pick that passes (chance of at least 80%, odds 1.05–1.50, our model agrees with the bookmakers, no draw-no-bet).
+- The message shows the total odds, the honest chance that all legs win ("1 in N") and the **average return per ₦1,000**, which is always below ₦1,000 because the bookmaker margin multiplies across legs.
+- Treat it as a lottery ticket and stake a small fixed amount.
+- Settings (optional Variables): `LOTTERY_LEGS` (30), `LOTTERY_MIN_LEGS` (20), `LOTTERY_MIN_LEG_ODDS` (1.05), `LOTTERY_MAX_LEG_ODDS` (1.50), `LOTTERY_MIN_LEG_PROB` (0.80).
+
+## Is it working? (statistics guide)
+The dashboard and the Telegram message track the evidence measures from the guide:
+- **Brier score, ours vs the bookmakers:** positive % means our chances beat the bookmakers' own.
+- **Result − price:** the average of (won? 1 : 0) − the bookmakers' probability, with a t-statistic.
+- **Closing line value (CLV):** how much the bookmakers' probability for our pick moved before kick-off. This is the earliest real sign of an edge.
+- **Calibration table:** when we said 85%, how often it happened.
+- **Evidence level 1–4:** win rate → profit → edge with t > 3 → CLV plus results.
+
+### Closing-odds trigger
+Add a second cronjob at cron-job.org with the same URL and headers as the daily one:
+- **Schedule:** every 2 hours from 11:00 to 21:00, Africa/Lagos
+- **Body:** `{"ref":"main","inputs":{"mode":"close"}}`
+
+Each run snapshots the odds for picked games kicking off in the next 2½ hours. It costs 2 odds credits per league, and it stops when fewer than 80 credits are left for the month.
+
 ## Daily trigger
 cron-job.org POSTs to `https://api.github.com/repos/<you>/daily-acca/actions/workflows/daily.yml/dispatches` at 06:05 Lagos time, with the body `{"ref":"main"}`. GitHub's own schedule is a backup and skips the run if today's slip already exists.
 

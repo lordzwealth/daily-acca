@@ -24,6 +24,19 @@ export const CONFIG = {
   // Typical bookmaker margin, used to estimate prices for markets the free odds feed doesn't carry
   assumedMargin: num(process.env.ASSUMED_MARGIN, 0.06),
 
+  // Lottery acca: built on busy days only. Entertainment stake — expected return is shown on the slip.
+  lottery: {
+    targetLegs: num(process.env.LOTTERY_LEGS, 30),
+    minLegs: num(process.env.LOTTERY_MIN_LEGS, 20),      // fewer eligible legs than this → no lottery that day
+    minLegOdds: num(process.env.LOTTERY_MIN_LEG_ODDS, 1.05),
+    maxLegOdds: num(process.env.LOTTERY_MAX_LEG_ODDS, 1.50),
+    minLegProb: num(process.env.LOTTERY_MIN_LEG_PROB, 0.80),
+  },
+
+  // Closing-odds snapshots (CLV). Skipped when monthly credits run low.
+  closeWindowMinutes: num(process.env.CLOSE_WINDOW_MIN, 150),
+  minCreditsForClose: num(process.env.MIN_CREDITS_FOR_CLOSE, 80),
+
   // The Odds API free plan = 500 credits/month. Each league call costs 2 (h2h + totals, 1 region).
   oddsRegion: process.env.ODDS_REGION || 'eu',
   minOddsCreditsLeft: 4,
