@@ -41,6 +41,11 @@
         "shortName": "Fulham"
        }
       }
+     },
+     "close": {
+      "fair": 0.7908,
+      "odd": null,
+      "at": "2026-12-19T14:07:17.033Z"
      }
     },
     {
@@ -73,6 +78,11 @@
         "shortName": "AZ"
        }
       }
+     },
+     "close": {
+      "fair": 0.8504,
+      "odd": null,
+      "at": "2026-12-19T14:07:17.033Z"
      }
     },
     {
@@ -131,6 +141,11 @@
      "p": 0.8094602325726012,
      "edge": 0.06848750699583372,
      "gap": 0.10878108415801502,
+     "close": {
+      "fair": 0.7888,
+      "odd": null,
+      "at": "2026-12-19T12:07:15.299Z"
+     },
      "ctx": {
       "match": "Elversberg v HSV",
       "league": "Bundesliga",
@@ -161,11 +176,6 @@
        "Elversberg home: 17-11 in 6; HSV away: 6-18 in 7",
        "HSV relegation battle"
       ]
-     },
-     "close": {
-      "fair": 0.7888,
-      "odd": null,
-      "at": "2026-12-19T12:07:15.299Z"
      }
     },
     {
@@ -213,6 +223,11 @@
        "Norwich home: 8-7 in 5; Wolverhampton away: 4-2 in 4",
        "Wolverhampton title race"
       ]
+     },
+     "close": {
+      "fair": 0.8438,
+      "odd": null,
+      "at": "2026-12-19T14:07:17.033Z"
      }
     },
     {
@@ -510,6 +525,11 @@
     "p": 0.8738733420551899,
     "edge": -0.04747805715984299,
     "gap": 0.018471352253191187,
+    "close": {
+     "fair": 0.8692,
+     "odd": null,
+     "at": "2026-12-19T12:07:15.299Z"
+    },
     "ctx": {
      "match": "Sevilla FC v Santander",
      "league": "La Liga",
@@ -525,11 +545,6 @@
        "shortName": "Santander"
       }
      }
-    },
-    "close": {
-     "fair": 0.8692,
-     "odd": null,
-     "at": "2026-12-19T12:07:15.299Z"
     }
    },
    {
@@ -547,6 +562,11 @@
     "p": 0.8739838168339165,
     "edge": -0.03861780148269178,
     "gap": 0.03704259040302493,
+    "close": {
+     "fair": 0.8496,
+     "odd": null,
+     "at": "2026-12-19T12:07:15.299Z"
+    },
     "ctx": {
      "match": "Sassuolo v Parma",
      "league": "Serie A",
@@ -562,11 +582,6 @@
        "shortName": "Parma"
       }
      }
-    },
-    "close": {
-     "fair": 0.8496,
-     "odd": null,
-     "at": "2026-12-19T12:07:15.299Z"
     }
    },
    {
@@ -584,6 +599,11 @@
     "p": 0.8963447027926172,
     "edge": -0.022984273956047185,
     "gap": 0.08226999329941387,
+    "close": {
+     "fair": 0.8729,
+     "odd": null,
+     "at": "2026-12-19T12:07:15.299Z"
+    },
     "ctx": {
      "match": "Elversberg v HSV",
      "league": "Bundesliga",
@@ -599,11 +619,6 @@
        "shortName": "HSV"
       }
      }
-    },
-    "close": {
-     "fair": 0.8729,
-     "odd": null,
-     "at": "2026-12-19T12:07:15.299Z"
     }
    },
    {
@@ -620,6 +635,11 @@
     "p": 0.8577287959576251,
     "edge": -0.03076646056788379,
     "gap": 0.056425736291756956,
+    "close": {
+     "fair": 0.8419,
+     "odd": null,
+     "at": "2026-12-19T12:07:15.299Z"
+    },
     "ctx": {
      "match": "Leverkusen v Frankfurt",
      "league": "Bundesliga",
@@ -635,11 +655,6 @@
        "shortName": "Frankfurt"
       }
      }
-    },
-    "close": {
-     "fair": 0.8419,
-     "odd": null,
-     "at": "2026-12-19T12:07:15.299Z"
     }
    },
    {
@@ -656,6 +671,11 @@
     "p": 0.8368037827061353,
     "edge": -0.02930761206088306,
     "gap": 0.05719508372224902,
+    "close": {
+     "fair": 0.8182,
+     "odd": null,
+     "at": "2026-12-19T12:07:15.299Z"
+    },
     "ctx": {
      "match": "Augsburg v SC Paderborn",
      "league": "Bundesliga",
@@ -671,11 +691,6 @@
        "shortName": "SC Paderborn"
       }
      }
-    },
-    "close": {
-     "fair": 0.8182,
-     "odd": null,
-     "at": "2026-12-19T12:07:15.299Z"
     }
    },
    {
@@ -708,6 +723,11 @@
        "shortName": "QPR"
       }
      }
+    },
+    "close": {
+     "fair": 0.8994,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -740,6 +760,11 @@
        "shortName": "Fulham"
       }
      }
+    },
+    "close": {
+     "fair": 0.9133,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -772,6 +797,11 @@
        "shortName": "Stoke"
       }
      }
+    },
+    "close": {
+     "fair": 0.8703,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -804,6 +834,11 @@
        "shortName": "Blackburn"
       }
      }
+    },
+    "close": {
+     "fair": 0.8906,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -835,6 +870,11 @@
        "shortName": "Coventry City"
       }
      }
+    },
+    "close": {
+     "fair": 0.8732,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -867,6 +907,11 @@
        "shortName": "Wolverhampton"
       }
      }
+    },
+    "close": {
+     "fair": 0.8438,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -899,6 +944,11 @@
        "shortName": "Portsmouth"
       }
      }
+    },
+    "close": {
+     "fair": 0.8418,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -931,6 +981,11 @@
        "shortName": "Espanyol"
       }
      }
+    },
+    "close": {
+     "fair": 0.8912,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -963,6 +1018,11 @@
        "shortName": "AZ"
       }
      }
+    },
+    "close": {
+     "fair": 0.8504,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -1447,10 +1507,10 @@
    "n": 85
   },
   "clv": {
-   "mean": 0.001,
-   "t": 1.04,
-   "n": 12,
-   "positiveShare": 0.58
+   "mean": 0.004,
+   "t": 2.58,
+   "n": 22,
+   "positiveShare": 0.77
   },
   "calibration": [
    {
