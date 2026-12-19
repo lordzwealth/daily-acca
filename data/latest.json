@@ -1,10 +1,10 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T05:06:26.075Z",
+ "generatedAt": "2026-12-19T09:07:47.604Z",
  "requests": {
   "footballData": 9,
   "odds": 7,
-  "oddsCreditsLeft": 326
+  "oddsCreditsLeft": 312
  },
  "scanned": 33,
  "analysed": 33,
@@ -12,119 +12,152 @@
   {
    "legs": [
     {
-     "fixtureId": 562013,
-     "label": "Under 4.5 goals",
-     "settle": {
-      "kind": "ou",
-      "side": "under",
-      "line": 4.5
-     },
-     "fair": 0.8378233508597637,
-     "model": 0.9786832360675277,
-     "odd": 1.13,
-     "estimated": true,
-     "p": 0.8678233508597637,
-     "edge": -0.019359613528467157,
-     "gap": 0.14085988520776405,
-     "ctx": {
-      "match": "Middlesbrough v Portsmouth",
-      "league": "Championship",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "referee": null,
-      "xg": [
-       1.13,
-       0.43
-      ],
-      "marketXg": [
-       2.06,
-       0.8
-      ],
-      "books": 22,
-      "why": [
-       "5th (WLDWW) v 13th (WLLWL)",
-       "xG bookies 2.06–0.80, model 1.13–0.43",
-       "Middlesbrough home: 8-2 in 4; Portsmouth away: 3-3 in 5"
-      ]
-     }
-    },
-    {
-     "fixtureId": 562015,
-     "label": "Under 4.5 goals",
-     "settle": {
-      "kind": "ou",
-      "side": "under",
-      "line": 4.5
-     },
-     "fair": 0.8378149641850282,
-     "model": 0.9292848704098936,
-     "odd": 1.13,
-     "estimated": true,
-     "p": 0.8678149641850282,
-     "edge": -0.01936909047091817,
-     "gap": 0.0914699062248654,
-     "ctx": {
-      "match": "Norwich v Wolverhampton",
-      "league": "Championship",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "referee": null,
-      "xg": [
-       0.87,
-       1.32
-      ],
-      "marketXg": [
-       1.29,
-       1.58
-      ],
-      "books": 22,
-      "why": [
-       "4th (DDDDD) v 1st (WDWWD)",
-       "xG bookies 1.29–1.58, model 0.87–1.32",
-       "Norwich home: 8-7 in 5; Wolverhampton away: 4-2 in 4",
-       "Wolverhampton title race"
-      ]
-     }
-    },
-    {
      "fixtureId": 560692,
      "label": "Leeds United draw no bet",
      "settle": {
       "kind": "dnb",
       "side": "home"
      },
-     "fair": 0.7829592003932493,
+     "fair": 0.7831766935915303,
      "model": 0.8596936764995129,
      "odd": 1.34,
      "estimated": true,
      "note": "refund if draw",
-     "p": 0.8129592003932493,
-     "edge": 0.08936532852695422,
-     "gap": 0.0767344761062636,
+     "p": 0.8131766935915303,
+     "edge": 0.08965676941265066,
+     "gap": 0.07651698290798259,
      "ctx": {
       "match": "Leeds United v Fulham",
       "league": "Premier League",
+      "comp": "PL",
       "kickoff": "2026-12-19T15:00:00Z",
       "referee": null,
+      "teams": {
+       "home": {
+        "name": "Leeds United FC",
+        "shortName": "Leeds United"
+       },
+       "away": {
+        "name": "Fulham FC",
+        "shortName": "Fulham"
+       }
+      },
       "xg": [
        1.38,
        0.55
       ],
       "marketXg": [
-       1.6,
+       1.59,
        0.95
       ],
       "books": 25,
       "why": [
        "7th (WWLWD) v 16th (DLDDL)",
-       "xG bookies 1.60–0.95, model 1.38–0.55",
+       "xG bookies 1.59–0.95, model 1.38–0.55",
        "Leeds United home: 12-4 in 7; Fulham away: 7-8 in 8",
        "Fulham relegation battle"
+      ]
+     }
+    },
+    {
+     "fixtureId": 558800,
+     "label": "AZ over 0.5 goals",
+     "settle": {
+      "kind": "away_ou",
+      "side": "over",
+      "line": 0.5
+     },
+     "fair": 0.8447153978048886,
+     "model": 0.9322913973444511,
+     "odd": 1.12,
+     "estimated": true,
+     "p": 0.8747153978048886,
+     "edge": -0.020318754458524713,
+     "gap": 0.08757599953956252,
+     "ctx": {
+      "match": "Excelsior v AZ",
+      "league": "Eredivisie",
+      "comp": "DED",
+      "kickoff": "2026-12-19T15:30:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "SBV Excelsior",
+        "shortName": "Excelsior"
+       },
+       "away": {
+        "name": "AZ",
+        "shortName": "AZ"
+       }
+      },
+      "xg": [
+       0.92,
+       2.69
+      ],
+      "marketXg": [
+       1.14,
+       1.86
+      ],
+      "books": 22,
+      "why": [
+       "10th (LLWWW) v 5th (WWDLL)",
+       "xG bookies 1.14–1.86, model 0.92–2.69",
+       "Excelsior home: 6-20 in 7; AZ away: 17-10 in 8"
+      ]
+     }
+    },
+    {
+     "fixtureId": 558799,
+     "label": "Over 1.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "over",
+      "line": 1.5
+     },
+     "fair": 0.8256060195487084,
+     "model": 0.9368009593122968,
+     "odd": 1.14,
+     "estimated": true,
+     "p": 0.8556060195487084,
+     "edge": -0.024609137714472484,
+     "gap": 0.11119493976358841,
+     "ctx": {
+      "match": "Utrecht v Heerenveen",
+      "league": "Eredivisie",
+      "comp": "DED",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "FC Utrecht",
+        "shortName": "Utrecht"
+       },
+       "away": {
+        "name": "SC Heerenveen",
+        "shortName": "Heerenveen"
+       }
+      },
+      "xg": [
+       1.34,
+       3.04
+      ],
+      "marketXg": [
+       1.44,
+       1.68
+      ],
+      "books": 22,
+      "why": [
+       "13th (LLWLW) v 3rd (WWWWW)",
+       "xG bookies 1.44–1.68, model 1.34–3.04",
+       "Utrecht home: 14-21 in 8; Heerenveen away: 16-10 in 7",
+       "Utrecht relegation battle; Heerenveen title race"
       ]
      }
     }
    ],
    "totalOdds": 1.71,
-   "prob": 0.612,
-   "ev": 0.048,
+   "prob": 0.609,
+   "ev": 0.041,
    "result": "pending",
    "paidOdds": null
   },
@@ -137,21 +170,32 @@
       "kind": "dnb",
       "side": "home"
      },
-     "fair": 0.7789662749358088,
-     "model": 0.888500275658697,
+     "fair": 0.7794602325726012,
+     "model": 0.8882413167306162,
      "odd": 1.32,
      "estimated": true,
      "note": "refund if draw",
-     "p": 0.8089662749358089,
-     "edge": 0.06783548291526764,
-     "gap": 0.10953400072288821,
+     "p": 0.8094602325726012,
+     "edge": 0.06848750699583372,
+     "gap": 0.10878108415801502,
      "ctx": {
       "match": "Elversberg v HSV",
       "league": "Bundesliga",
+      "comp": "BL1",
       "kickoff": "2026-12-19T14:30:00Z",
       "referee": null,
+      "teams": {
+       "home": {
+        "name": "SV 07 Elversberg",
+        "shortName": "Elversberg"
+       },
+       "away": {
+        "name": "Hamburger SV",
+        "shortName": "HSV"
+       }
+      },
       "xg": [
-       2.98,
+       2.97,
        1.15
       ],
       "marketXg": [
@@ -161,94 +205,1409 @@
       "books": 23,
       "why": [
        "8th (LLLWW) v 14th (WLDWL)",
-       "xG bookies 2.01–1.22, model 2.98–1.15",
+       "xG bookies 2.01–1.22, model 2.97–1.15",
        "Elversberg home: 17-11 in 6; HSV away: 6-18 in 7",
        "HSV relegation battle"
       ]
      }
     },
     {
-     "fixtureId": 558799,
-     "label": "Over 1.5 goals",
+     "fixtureId": 562015,
+     "label": "Under 4.5 goals",
      "settle": {
       "kind": "ou",
-      "side": "over",
-      "line": 1.5
+      "side": "under",
+      "line": 4.5
      },
-     "fair": 0.8386853406928386,
-     "model": 0.9368009593122968,
+     "fair": 0.843762642443615,
+     "model": 0.9292848704098936,
      "odd": 1.12,
      "estimated": true,
-     "p": 0.8686853406928386,
-     "edge": -0.02707241842402064,
-     "gap": 0.09811561861945817,
+     "p": 0.873762642443615,
+     "edge": -0.021385840463151062,
+     "gap": 0.08552222796627862,
      "ctx": {
-      "match": "Utrecht v Heerenveen",
-      "league": "Eredivisie",
-      "kickoff": "2026-12-19T20:00:00Z",
+      "match": "Norwich v Wolverhampton",
+      "league": "Championship",
+      "comp": "ELC",
+      "kickoff": "2026-12-19T15:00:00Z",
       "referee": null,
+      "teams": {
+       "home": {
+        "name": "Norwich City FC",
+        "shortName": "Norwich"
+       },
+       "away": {
+        "name": "Wolverhampton Wanderers FC",
+        "shortName": "Wolverhampton"
+       }
+      },
       "xg": [
-       1.34,
-       3.04
+       0.87,
+       1.32
       ],
       "marketXg": [
-       1.49,
-       1.73
+       1.26,
+       1.56
       ],
       "books": 22,
       "why": [
-       "13th (LLWLW) v 3rd (WWWWW)",
-       "xG bookies 1.49–1.73, model 1.34–3.04",
-       "Utrecht home: 14-21 in 8; Heerenveen away: 16-10 in 7",
-       "Utrecht relegation battle; Heerenveen title race"
+       "4th (DDDDD) v 1st (WDWWD)",
+       "xG bookies 1.26–1.56, model 0.87–1.32",
+       "Norwich home: 8-7 in 5; Wolverhampton away: 4-2 in 4",
+       "Wolverhampton title race"
       ]
      }
     },
     {
-     "fixtureId": 564793,
-     "label": "Over 2.5 goals",
+     "fixtureId": 564792,
+     "label": "Under 4.5 goals",
      "settle": {
       "kind": "ou",
-      "side": "over",
-      "line": 2.5
+      "side": "under",
+      "line": 4.5
      },
-     "fair": 0.8202334630350194,
-     "model": 0.9333508914179591,
-     "odd": 1.1549999999999998,
-     "estimated": false,
-     "p": 0.8502334630350195,
-     "edge": -0.017980350194552686,
-     "gap": 0.1131174283829397,
+     "fair": 0.8215257998600337,
+     "model": 0.9358411098132587,
+     "odd": 1.15,
+     "estimated": true,
+     "p": 0.8515257998600337,
+     "edge": -0.02074533016096125,
+     "gap": 0.11431530995322503,
      "ctx": {
-      "match": "Barça v Real Sociedad",
+      "match": "Osasuna v Villarreal",
       "league": "La Liga",
-      "kickoff": "2026-12-19T20:00:00Z",
+      "comp": "PD",
+      "kickoff": "2026-12-19T17:30:00Z",
       "referee": null,
+      "teams": {
+       "home": {
+        "name": "CA Osasuna",
+        "shortName": "Osasuna"
+       },
+       "away": {
+        "name": "Villarreal CF",
+        "shortName": "Villarreal"
+       }
+      },
       "xg": [
-       4.5,
-       1.41
+       0.97,
+       1.15
       ],
       "marketXg": [
-       3.48,
-       0.97
+       1.31,
+       1.65
       ],
       "books": 21,
       "why": [
-       "1st (WWWWW) v 6th (LLLLW)",
-       "xG bookies 3.48–0.97, model 4.50–1.41",
-       "Barça home: 33-11 in 9; Real Sociedad away: 16-19 in 8",
-       "Barça title race"
+       "12th (DWDWL) v 8th (WLWWW)",
+       "xG bookies 1.31–1.65, model 0.97–1.15",
+       "Osasuna home: 8-4 in 8; Villarreal away: 13-12 in 8",
+       "Osasuna relegation battle"
       ]
      }
     }
    ],
-   "totalOdds": 1.71,
-   "prob": 0.597,
-   "ev": 0.02,
+   "totalOdds": 1.7,
+   "prob": 0.602,
+   "ev": 0.024,
    "result": "pending",
    "paidOdds": null
   }
  ],
+ "lottery": {
+  "kind": "lottery",
+  "legs": [
+   {
+    "fixtureId": 562016,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8476778492071109,
+    "model": 0.9284565499372074,
+    "odd": 1.11,
+    "estimated": true,
+    "p": 0.8776778492071109,
+    "edge": -0.025777587380106826,
+    "gap": 0.08077870073009652,
+    "ctx": {
+     "match": "Millwall v Charlton",
+     "league": "Championship",
+     "comp": "ELC",
+     "kickoff": "2026-12-19T12:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Millwall FC",
+       "shortName": "Millwall"
+      },
+      "away": {
+       "name": "Charlton Athletic FC",
+       "shortName": "Charlton"
+      }
+     },
+     "xg": [
+      1.37,
+      0.82
+     ],
+     "marketXg": [
+      1.73,
+      1.07
+     ],
+     "books": 22,
+     "why": [
+      "22nd (LLWDD) v 16th (WLWLD)",
+      "xG bookies 1.73–1.07, model 1.37–0.82",
+      "Millwall home: 6-6 in 5; Charlton away: 1-8 in 4",
+      "Millwall in relegation zone"
+     ]
+    }
+   },
+   {
+    "fixtureId": 562024,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8457246595118211,
+    "model": 0.8699297896015755,
+    "odd": 1.12,
+    "estimated": true,
+    "p": 0.8554067115477229,
+    "edge": -0.0419444830665503,
+    "gap": 0.024205130089754445,
+    "ctx": {
+     "match": "Watford v Bolton",
+     "league": "Championship",
+     "comp": "ELC",
+     "kickoff": "2026-12-19T12:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Watford FC",
+       "shortName": "Watford"
+      },
+      "away": {
+       "name": "Bolton Wanderers FC",
+       "shortName": "Bolton"
+      }
+     },
+     "xg": [
+      1.08,
+      1.58
+     ],
+     "marketXg": [
+      1.46,
+      1.35
+     ],
+     "books": 22,
+     "why": [
+      "23rd (LDLDL) v 10th (LWWWW)",
+      "xG bookies 1.46–1.35, model 1.08–1.58",
+      "Watford home: 2-3 in 4; Bolton away: 8-6 in 4",
+      "Watford in relegation zone"
+     ]
+    }
+   },
+   {
+    "fixtureId": 562014,
+    "label": "Over 1.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "over",
+     "line": 1.5
+    },
+    "fair": 0.844923407680808,
+    "model": 0.8486501433175848,
+    "odd": 1.12,
+    "estimated": true,
+    "p": 0.8464141019355187,
+    "edge": -0.052016205832219,
+    "gap": 0.0037267356367768345,
+    "ctx": {
+     "match": "Bristol City v Cardiff",
+     "league": "Championship",
+     "comp": "ELC",
+     "kickoff": "2026-12-19T12:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Bristol City FC",
+       "shortName": "Bristol City"
+      },
+      "away": {
+       "name": "Cardiff City FC",
+       "shortName": "Cardiff"
+      }
+     },
+     "xg": [
+      1.43,
+      1.87
+     ],
+     "marketXg": [
+      1.59,
+      1.68
+     ],
+     "books": 22,
+     "why": [
+      "24th (DLLLL) v 15th (LLWDW)",
+      "xG bookies 1.59–1.68, model 1.43–1.87",
+      "Bristol City home: 4-12 in 4; Cardiff away: 2-9 in 4",
+      "Bristol City in relegation zone"
+     ]
+    }
+   },
+   {
+    "fixtureId": 560695,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.7981919198943849,
+    "model": 0.8925920050595619,
+    "odd": 1.18,
+    "estimated": true,
+    "p": 0.8281919198943849,
+    "edge": -0.022733534524625898,
+    "gap": 0.09440008516517706,
+    "ctx": {
+     "match": "Brentford v Newcastle",
+     "league": "Premier League",
+     "comp": "PL",
+     "kickoff": "2026-12-19T12:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Brentford FC",
+       "shortName": "Brentford"
+      },
+      "away": {
+       "name": "Newcastle United FC",
+       "shortName": "Newcastle"
+      }
+     },
+     "xg": [
+      1.7,
+      0.79
+     ],
+     "marketXg": [
+      1.79,
+      1.31
+     ],
+     "books": 25,
+     "why": [
+      "5th (WWDDW) v 10th (DWWLW)",
+      "xG bookies 1.79–1.31, model 1.70–0.79",
+      "Brentford home: 16-5 in 8; Newcastle away: 11-9 in 7"
+     ]
+    }
+   },
+   {
+    "fixtureId": 562023,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8131665129808163,
+    "model": 0.8141385103518788,
+    "odd": 1.16,
+    "estimated": true,
+    "p": 0.8135553119292414,
+    "edge": -0.05627583816208015,
+    "gap": 0.0009719973710624608,
+    "ctx": {
+     "match": "Swansea v Preston NE",
+     "league": "Championship",
+     "comp": "ELC",
+     "kickoff": "2026-12-19T12:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Swansea City AFC",
+       "shortName": "Swansea"
+      },
+      "away": {
+       "name": "Preston North End FC",
+       "shortName": "Preston NE"
+      }
+     },
+     "xg": [
+      1.76,
+      1.25
+     ],
+     "marketXg": [
+      2.04,
+      0.97
+     ],
+     "books": 22,
+     "why": [
+      "8th (LWWLD) v 18th (WDDLL)",
+      "xG bookies 2.04–0.97, model 1.76–1.25",
+      "Swansea home: 12-5 in 5; Preston NE away: 6-4 in 4"
+     ]
+    }
+   },
+   {
+    "fixtureId": 562022,
+    "label": "Over 1.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "over",
+     "line": 1.5
+    },
+    "fair": 0.7742261893209473,
+    "model": 0.8612697998739627,
+    "odd": 1.22,
+    "estimated": true,
+    "p": 0.8042261893209474,
+    "edge": -0.018844049028444276,
+    "gap": 0.08704361055301535,
+    "ctx": {
+     "match": "Birmingham v West Ham",
+     "league": "Championship",
+     "comp": "ELC",
+     "kickoff": "2026-12-19T12:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Birmingham City FC",
+       "shortName": "Birmingham"
+      },
+      "away": {
+       "name": "West Ham United FC",
+       "shortName": "West Ham"
+      }
+     },
+     "xg": [
+      2.05,
+      1.36
+     ],
+     "marketXg": [
+      1.35,
+      1.43
+     ],
+     "books": 22,
+     "why": [
+      "7th (WLLDW) v 19th (LWDLW)",
+      "xG bookies 1.35–1.43, model 2.05–1.36",
+      "Birmingham home: 11-9 in 5; West Ham away: 5-7 in 4"
+     ]
+    }
+   },
+   {
+    "fixtureId": 564797,
+    "label": "Over 1.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "over",
+     "line": 1.5
+    },
+    "fair": 0.8664848011539135,
+    "model": 0.8849561534071047,
+    "odd": 1.09,
+    "estimated": true,
+    "p": 0.8738733420551899,
+    "edge": -0.04747805715984299,
+    "gap": 0.018471352253191187,
+    "ctx": {
+     "match": "Sevilla FC v Santander",
+     "league": "La Liga",
+     "comp": "PD",
+     "kickoff": "2026-12-19T13:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Sevilla FC",
+       "shortName": "Sevilla FC"
+      },
+      "away": {
+       "name": "Real Racing Club de Santander",
+       "shortName": "Santander"
+      }
+     },
+     "xg": [
+      2.52,
+      1.13
+     ],
+     "marketXg": [
+      2.4,
+      1.06
+     ],
+     "books": 21,
+     "why": [
+      "5th (DDWWD) v 10th (WWWLD)",
+      "xG bookies 2.40–1.06, model 2.52–1.13",
+      "Sevilla FC home: 14-9 in 8; Santander away: 10-21 in 8"
+     ]
+    }
+   },
+   {
+    "fixtureId": 558480,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8591667806727065,
+    "model": 0.8962093710757314,
+    "odd": 1.1,
+    "estimated": true,
+    "p": 0.8739838168339165,
+    "edge": -0.03861780148269178,
+    "gap": 0.03704259040302493,
+    "ctx": {
+     "match": "Sassuolo v Parma",
+     "league": "Serie A",
+     "comp": "SA",
+     "kickoff": "2026-12-19T14:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "US Sassuolo Calcio",
+       "shortName": "Sassuolo"
+      },
+      "away": {
+       "name": "Parma Calcio 1913",
+       "shortName": "Parma"
+      }
+     },
+     "xg": [
+      1.41,
+      1.05
+     ],
+     "marketXg": [
+      1.7,
+      1.02
+     ],
+     "books": 25,
+     "why": [
+      "17th (LLDLW) v 18th (LLLLW)",
+      "xG bookies 1.70–1.02, model 1.41–1.05",
+      "Sassuolo home: 10-16 in 7; Parma away: 5-13 in 7",
+      "Sassuolo relegation battle; Parma in relegation zone"
+     ]
+    }
+   },
+   {
+    "fixtureId": 565895,
+    "label": "Elversberg over 0.5 goals",
+    "settle": {
+     "kind": "home_ou",
+     "side": "over",
+     "line": 0.5
+    },
+    "fair": 0.8663447027926172,
+    "model": 0.9486146960920311,
+    "odd": 1.09,
+    "estimated": true,
+    "p": 0.8963447027926172,
+    "edge": -0.022984273956047185,
+    "gap": 0.08226999329941387,
+    "ctx": {
+     "match": "Elversberg v HSV",
+     "league": "Bundesliga",
+     "comp": "BL1",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "SV 07 Elversberg",
+       "shortName": "Elversberg"
+      },
+      "away": {
+       "name": "Hamburger SV",
+       "shortName": "HSV"
+      }
+     },
+     "xg": [
+      2.97,
+      1.15
+     ],
+     "marketXg": [
+      2.01,
+      1.22
+     ],
+     "books": 23,
+     "why": [
+      "8th (LLLWW) v 14th (WLDWL)",
+      "xG bookies 2.01–1.22, model 2.97–1.15",
+      "Elversberg home: 17-11 in 6; HSV away: 6-18 in 7",
+      "HSV relegation battle"
+     ]
+    }
+   },
+   {
+    "fixtureId": 565896,
+    "label": "Leverkusen or draw (double chance)",
+    "settle": {
+     "kind": "dc",
+     "side": "hd"
+    },
+    "fair": 0.8351585014409223,
+    "model": 0.8915842377326793,
+    "odd": 1.13,
+    "estimated": true,
+    "p": 0.8577287959576251,
+    "edge": -0.03076646056788379,
+    "gap": 0.056425736291756956,
+    "ctx": {
+     "match": "Leverkusen v Frankfurt",
+     "league": "Bundesliga",
+     "comp": "BL1",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Bayer 04 Leverkusen",
+       "shortName": "Leverkusen"
+      },
+      "away": {
+       "name": "Eintracht Frankfurt",
+       "shortName": "Frankfurt"
+      }
+     },
+     "xg": [
+      2.98,
+      1.13
+     ],
+     "marketXg": [
+      2.74,
+      1.35
+     ],
+     "books": 23,
+     "why": [
+      "2nd (WWWWW) v 6th (DWDWD)",
+      "xG bookies 2.74–1.35, model 2.98–1.13",
+      "Leverkusen home: 17-6 in 6; Frankfurt away: 12-17 in 7",
+      "Leverkusen title race"
+     ]
+    }
+   },
+   {
+    "fixtureId": 565901,
+    "label": "Augsburg or draw (double chance)",
+    "settle": {
+     "kind": "dc",
+     "side": "hd"
+    },
+    "fair": 0.8139257492172357,
+    "model": 0.8711208329394847,
+    "odd": 1.16,
+    "estimated": true,
+    "p": 0.8368037827061353,
+    "edge": -0.02930761206088306,
+    "gap": 0.05719508372224902,
+    "ctx": {
+     "match": "Augsburg v SC Paderborn",
+     "league": "Bundesliga",
+     "comp": "BL1",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "FC Augsburg",
+       "shortName": "Augsburg"
+      },
+      "away": {
+       "name": "SC Paderborn 07",
+       "shortName": "SC Paderborn"
+      }
+     },
+     "xg": [
+      2.19,
+      0.87
+     ],
+     "marketXg": [
+      2.39,
+      1.28
+     ],
+     "books": 23,
+     "why": [
+      "9th (LWWWL) v 15th (DLWLL)",
+      "xG bookies 2.39–1.28, model 2.19–0.87",
+      "Augsburg home: 14-8 in 7; SC Paderborn away: 2-10 in 6",
+      "SC Paderborn relegation battle"
+     ]
+    }
+   },
+   {
+    "fixtureId": 562019,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8977573251510634,
+    "model": 0.969258103101894,
+    "odd": 1.05,
+    "estimated": true,
+    "p": 0.9263576363313957,
+    "edge": -0.02732448185203451,
+    "gap": 0.07150077795083054,
+    "ctx": {
+     "match": "Wrexham v QPR",
+     "league": "Championship",
+     "comp": "ELC",
+     "kickoff": "2026-12-19T15:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Wrexham AFC",
+       "shortName": "Wrexham"
+      },
+      "away": {
+       "name": "Queens Park Rangers FC",
+       "shortName": "QPR"
+      }
+     },
+     "xg": [
+      1.24,
+      0.48
+     ],
+     "marketXg": [
+      1.32,
+      1.12
+     ],
+     "books": 22,
+     "why": [
+      "12th (DWDWL) v 11th (DDLLW)",
+      "xG bookies 1.32–1.12, model 1.24–0.48",
+      "Wrexham home: 6-1 in 4; QPR away: 3-6 in 4"
+     ]
+    }
+   },
+   {
+    "fixtureId": 560692,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8861127662154945,
+    "model": 0.953226518167955,
+    "odd": 1.06,
+    "estimated": true,
+    "p": 0.9129582669964786,
+    "edge": -0.0322642369837326,
+    "gap": 0.0671137519524605,
+    "ctx": {
+     "match": "Leeds United v Fulham",
+     "league": "Premier League",
+     "comp": "PL",
+     "kickoff": "2026-12-19T15:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Leeds United FC",
+       "shortName": "Leeds United"
+      },
+      "away": {
+       "name": "Fulham FC",
+       "shortName": "Fulham"
+      }
+     },
+     "xg": [
+      1.38,
+      0.55
+     ],
+     "marketXg": [
+      1.59,
+      0.95
+     ],
+     "books": 25,
+     "why": [
+      "7th (WWLWD) v 16th (DLDDL)",
+      "xG bookies 1.59–0.95, model 1.38–0.55",
+      "Leeds United home: 12-4 in 7; Fulham away: 7-8 in 8",
+      "Fulham relegation battle"
+     ]
+    }
+   },
+   {
+    "fixtureId": 562017,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8629082063188415,
+    "model": 0.9641599407527874,
+    "odd": 1.09,
+    "estimated": true,
+    "p": 0.8929082063188415,
+    "edge": -0.026730055112462736,
+    "gap": 0.10125173443394597,
+    "ctx": {
+     "match": "Burnley v Stoke",
+     "league": "Championship",
+     "comp": "ELC",
+     "kickoff": "2026-12-19T15:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Burnley FC",
+       "shortName": "Burnley"
+      },
+      "away": {
+       "name": "Stoke City FC",
+       "shortName": "Stoke"
+      }
+     },
+     "xg": [
+      0.73,
+      1.07
+     ],
+     "marketXg": [
+      1.36,
+      1.34
+     ],
+     "books": 22,
+     "why": [
+      "20th (LWDDL) v 3rd (WLWLW)",
+      "xG bookies 1.36–1.34, model 0.73–1.07",
+      "Burnley home: 4-6 in 5; Stoke away: 4-5 in 4",
+      "Stoke title race"
+     ]
+    }
+   },
+   {
+    "fixtureId": 562020,
+    "label": "Southampton over 0.5 goals",
+    "settle": {
+     "kind": "home_ou",
+     "side": "over",
+     "line": 0.5
+    },
+    "fair": 0.8712637550092098,
+    "model": 0.8927383634218933,
+    "odd": 1.08,
+    "estimated": true,
+    "p": 0.8798535983742832,
+    "edge": -0.0497581137557741,
+    "gap": 0.02147460841268345,
+    "ctx": {
+     "match": "Southampton v Blackburn",
+     "league": "Championship",
+     "comp": "ELC",
+     "kickoff": "2026-12-19T15:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Southampton FC",
+       "shortName": "Southampton"
+      },
+      "away": {
+       "name": "Blackburn Rovers FC",
+       "shortName": "Blackburn"
+      }
+     },
+     "xg": [
+      2.23,
+      0.94
+     ],
+     "marketXg": [
+      2.05,
+      1.05
+     ],
+     "books": 22,
+     "why": [
+      "9th (DWLDL) v 14th (WWLDL)",
+      "xG bookies 2.05–1.05, model 2.23–0.94",
+      "Southampton home: 9-2 in 4; Blackburn away: 6-11 in 5"
+     ]
+    }
+   },
+   {
+    "fixtureId": 560698,
+    "label": "Bournemouth or draw (double chance)",
+    "settle": {
+     "kind": "dc",
+     "side": "hd"
+    },
+    "fair": 0.8726075893351033,
+    "model": 0.877453226011237,
+    "odd": 1.08,
+    "estimated": true,
+    "p": 0.8745458440055567,
+    "edge": -0.055490488473998734,
+    "gap": 0.004845636676133691,
+    "ctx": {
+     "match": "Bournemouth v Coventry City",
+     "league": "Premier League",
+     "comp": "PL",
+     "kickoff": "2026-12-19T15:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "AFC Bournemouth",
+       "shortName": "Bournemouth"
+      },
+      "away": {
+       "name": "Coventry City FC",
+       "shortName": "Coventry City"
+      }
+     },
+     "xg": [
+      1.87,
+      0.69
+     ],
+     "marketXg": [
+      2.25,
+      0.89
+     ],
+     "books": 25,
+     "why": [
+      "11th (WWDLL) v 15th (WLWLL)",
+      "xG bookies 2.25–0.89, model 1.87–0.69",
+      "Bournemouth home: 9-6 in 8; Coventry City away: 4-16 in 7",
+      "Coventry City relegation battle"
+     ]
+    }
+   },
+   {
+    "fixtureId": 562015,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.843762642443615,
+    "model": 0.9292848704098936,
+    "odd": 1.12,
+    "estimated": true,
+    "p": 0.873762642443615,
+    "edge": -0.021385840463151062,
+    "gap": 0.08552222796627862,
+    "ctx": {
+     "match": "Norwich v Wolverhampton",
+     "league": "Championship",
+     "comp": "ELC",
+     "kickoff": "2026-12-19T15:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Norwich City FC",
+       "shortName": "Norwich"
+      },
+      "away": {
+       "name": "Wolverhampton Wanderers FC",
+       "shortName": "Wolverhampton"
+      }
+     },
+     "xg": [
+      0.87,
+      1.32
+     ],
+     "marketXg": [
+      1.26,
+      1.56
+     ],
+     "books": 22,
+     "why": [
+      "4th (DDDDD) v 1st (WDWWD)",
+      "xG bookies 1.26–1.56, model 0.87–1.32",
+      "Norwich home: 8-7 in 5; Wolverhampton away: 4-2 in 4",
+      "Wolverhampton title race"
+     ]
+    }
+   },
+   {
+    "fixtureId": 562013,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8378233508597637,
+    "model": 0.9786832360675277,
+    "odd": 1.13,
+    "estimated": true,
+    "p": 0.8678233508597637,
+    "edge": -0.019359613528467157,
+    "gap": 0.14085988520776405,
+    "ctx": {
+     "match": "Middlesbrough v Portsmouth",
+     "league": "Championship",
+     "comp": "ELC",
+     "kickoff": "2026-12-19T15:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Middlesbrough FC",
+       "shortName": "Middlesbrough"
+      },
+      "away": {
+       "name": "Portsmouth FC",
+       "shortName": "Portsmouth"
+      }
+     },
+     "xg": [
+      1.13,
+      0.43
+     ],
+     "marketXg": [
+      2.06,
+      0.8
+     ],
+     "books": 22,
+     "why": [
+      "5th (WLDWW) v 13th (WLLWL)",
+      "xG bookies 2.06–0.80, model 1.13–0.43",
+      "Middlesbrough home: 8-2 in 4; Portsmouth away: 3-3 in 5"
+     ]
+    }
+   },
+   {
+    "fixtureId": 564791,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8911783145448899,
+    "model": 0.9555055838523185,
+    "odd": 1.06,
+    "estimated": true,
+    "p": 0.9169092222678613,
+    "edge": -0.02807622439606694,
+    "gap": 0.0643272693074286,
+    "ctx": {
+     "match": "Valencia v Espanyol",
+     "league": "La Liga",
+     "comp": "PD",
+     "kickoff": "2026-12-19T15:15:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Valencia CF",
+       "shortName": "Valencia"
+      },
+      "away": {
+       "name": "RCD Espanyol de Barcelona",
+       "shortName": "Espanyol"
+      }
+     },
+     "xg": [
+      0.62,
+      1.29
+     ],
+     "marketXg": [
+      1.41,
+      1.09
+     ],
+     "books": 21,
+     "why": [
+      "15th (LWDWD) v 13th (DWDDD)",
+      "xG bookies 1.41–1.09, model 0.62–1.29",
+      "Valencia home: 4-15 in 8; Espanyol away: 10-9 in 8",
+      "Valencia relegation battle; Espanyol relegation battle"
+     ]
+    }
+   },
+   {
+    "fixtureId": 558800,
+    "label": "AZ over 0.5 goals",
+    "settle": {
+     "kind": "away_ou",
+     "side": "over",
+     "line": 0.5
+    },
+    "fair": 0.8447153978048886,
+    "model": 0.9322913973444511,
+    "odd": 1.12,
+    "estimated": true,
+    "p": 0.8747153978048886,
+    "edge": -0.020318754458524713,
+    "gap": 0.08757599953956252,
+    "ctx": {
+     "match": "Excelsior v AZ",
+     "league": "Eredivisie",
+     "comp": "DED",
+     "kickoff": "2026-12-19T15:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "SBV Excelsior",
+       "shortName": "Excelsior"
+      },
+      "away": {
+       "name": "AZ",
+       "shortName": "AZ"
+      }
+     },
+     "xg": [
+      0.92,
+      2.69
+     ],
+     "marketXg": [
+      1.14,
+      1.86
+     ],
+     "books": 22,
+     "why": [
+      "10th (LLWWW) v 5th (WWDLL)",
+      "xG bookies 1.14–1.86, model 0.92–2.69",
+      "Excelsior home: 6-20 in 7; AZ away: 17-10 in 8"
+     ]
+    }
+   },
+   {
+    "fixtureId": 564792,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8215257998600337,
+    "model": 0.9358411098132587,
+    "odd": 1.15,
+    "estimated": true,
+    "p": 0.8515257998600337,
+    "edge": -0.02074533016096125,
+    "gap": 0.11431530995322503,
+    "ctx": {
+     "match": "Osasuna v Villarreal",
+     "league": "La Liga",
+     "comp": "PD",
+     "kickoff": "2026-12-19T17:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "CA Osasuna",
+       "shortName": "Osasuna"
+      },
+      "away": {
+       "name": "Villarreal CF",
+       "shortName": "Villarreal"
+      }
+     },
+     "xg": [
+      0.97,
+      1.15
+     ],
+     "marketXg": [
+      1.31,
+      1.65
+     ],
+     "books": 21,
+     "why": [
+      "12th (DWDWL) v 8th (WLWWW)",
+      "xG bookies 1.31–1.65, model 0.97–1.15",
+      "Osasuna home: 8-4 in 8; Villarreal away: 13-12 in 8",
+      "Osasuna relegation battle"
+     ]
+    }
+   },
+   {
+    "fixtureId": 560700,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.7828390894115744,
+    "model": 0.9717430462172939,
+    "odd": 1.21,
+    "estimated": true,
+    "p": 0.8128390894115745,
+    "edge": -0.016464701811994886,
+    "gap": 0.18890395680571948,
+    "ctx": {
+     "match": "Liverpool v Tottenham",
+     "league": "Premier League",
+     "comp": "PL",
+     "kickoff": "2026-12-19T17:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Liverpool FC",
+       "shortName": "Liverpool"
+      },
+      "away": {
+       "name": "Tottenham Hotspur FC",
+       "shortName": "Tottenham"
+      }
+     },
+     "xg": [
+      0.99,
+      0.69
+     ],
+     "marketXg": [
+      1.89,
+      1.3
+     ],
+     "books": 25,
+     "why": [
+      "4th (WDWLD) v 12th (WWDDL)",
+      "xG bookies 1.89–1.30, model 0.99–0.69",
+      "Liverpool home: 10-7 in 8; Tottenham away: 5-7 in 7"
+     ]
+    }
+   },
+   {
+    "fixtureId": 558793,
+    "label": "Over 1.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "over",
+     "line": 1.5
+    },
+    "fair": 0.7946614309195628,
+    "model": 0.8229246522075302,
+    "odd": 1.19,
+    "estimated": true,
+    "p": 0.8059667194347497,
+    "edge": -0.040899603872647905,
+    "gap": 0.028263221287967433,
+    "ctx": {
+     "match": "Sittard v Sparta",
+     "league": "Eredivisie",
+     "comp": "DED",
+     "kickoff": "2026-12-19T17:45:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "Fortuna Sittard",
+       "shortName": "Sittard"
+      },
+      "away": {
+       "name": "Sparta Rotterdam",
+       "shortName": "Sparta"
+      }
+     },
+     "xg": [
+      1.6,
+      1.49
+     ],
+     "marketXg": [
+      1.43,
+      1.48
+     ],
+     "books": 22,
+     "why": [
+      "7th (DWLDL) v 16th (WLLDL)",
+      "xG bookies 1.43–1.48, model 1.60–1.49",
+      "Sittard home: 9-13 in 8; Sparta away: 14-17 in 7",
+      "Sparta in relegation zone"
+     ]
+    }
+   },
+   {
+    "fixtureId": 558481,
+    "label": "Roma over 0.5 goals",
+    "settle": {
+     "kind": "home_ou",
+     "side": "over",
+     "line": 0.5
+    },
+    "fair": 0.8150182855003847,
+    "model": 0.9111931783149293,
+    "odd": 1.16,
+    "estimated": true,
+    "p": 0.8450182855003847,
+    "edge": -0.01977878881955375,
+    "gap": 0.09617489281454461,
+    "ctx": {
+     "match": "Roma v Juventus",
+     "league": "Serie A",
+     "comp": "SA",
+     "kickoff": "2026-12-19T19:45:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "AS Roma",
+       "shortName": "Roma"
+      },
+      "away": {
+       "name": "Juventus FC",
+       "shortName": "Juventus"
+      }
+     },
+     "xg": [
+      2.42,
+      0.83
+     ],
+     "marketXg": [
+      1.69,
+      1.24
+     ],
+     "books": 25,
+     "why": [
+      "4th (WWWLL) v 7th (DWLWL)",
+      "xG bookies 1.69–1.24, model 2.42–0.83",
+      "Roma home: 21-5 in 7; Juventus away: 8-11 in 7"
+     ]
+    }
+   },
+   {
+    "fixtureId": 564793,
+    "label": "Barça or Real Sociedad (no draw)",
+    "settle": {
+     "kind": "dc",
+     "side": "ha"
+    },
+    "fair": 0.8991533111581493,
+    "model": 0.9203858354721833,
+    "odd": 1.05,
+    "estimated": true,
+    "p": 0.907646320883763,
+    "edge": -0.046971363072048855,
+    "gap": 0.021232524314033996,
+    "ctx": {
+     "match": "Barça v Real Sociedad",
+     "league": "La Liga",
+     "comp": "PD",
+     "kickoff": "2026-12-19T20:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "FC Barcelona",
+       "shortName": "Barça"
+      },
+      "away": {
+       "name": "Real Sociedad de Fútbol",
+       "shortName": "Real Sociedad"
+      }
+     },
+     "xg": [
+      4.5,
+      1.41
+     ],
+     "marketXg": [
+      3.48,
+      0.97
+     ],
+     "books": 21,
+     "why": [
+      "1st (WWWWW) v 6th (LLLLW)",
+      "xG bookies 3.48–0.97, model 4.50–1.41",
+      "Barça home: 33-11 in 9; Real Sociedad away: 16-19 in 8",
+      "Barça title race"
+     ]
+    }
+   },
+   {
+    "fixtureId": 558799,
+    "label": "Over 1.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "over",
+     "line": 1.5
+    },
+    "fair": 0.8256060195487084,
+    "model": 0.9368009593122968,
+    "odd": 1.14,
+    "estimated": true,
+    "p": 0.8556060195487084,
+    "edge": -0.024609137714472484,
+    "gap": 0.11119493976358841,
+    "ctx": {
+     "match": "Utrecht v Heerenveen",
+     "league": "Eredivisie",
+     "comp": "DED",
+     "kickoff": "2026-12-19T20:00:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "FC Utrecht",
+       "shortName": "Utrecht"
+      },
+      "away": {
+       "name": "SC Heerenveen",
+       "shortName": "Heerenveen"
+      }
+     },
+     "xg": [
+      1.34,
+      3.04
+     ],
+     "marketXg": [
+      1.44,
+      1.68
+     ],
+     "books": 22,
+     "why": [
+      "13th (LLWLW) v 3rd (WWWWW)",
+      "xG bookies 1.44–1.68, model 1.34–3.04",
+      "Utrecht home: 14-21 in 8; Heerenveen away: 16-10 in 7",
+      "Utrecht relegation battle; Heerenveen title race"
+     ]
+    }
+   },
+   {
+    "fixtureId": 567391,
+    "label": "Under 4.5 goals",
+    "settle": {
+     "kind": "ou",
+     "side": "under",
+     "line": 4.5
+    },
+    "fair": 0.8911783612433415,
+    "model": 0.9665188443622519,
+    "odd": 1.06,
+    "estimated": true,
+    "p": 0.9211783612433415,
+    "edge": -0.02355093708205791,
+    "gap": 0.0753404831189104,
+    "ctx": {
+     "match": "Arouca v Casa Pia",
+     "league": "Primeira Liga",
+     "comp": "PPL",
+     "kickoff": "2026-12-19T20:30:00Z",
+     "referee": null,
+     "teams": {
+      "home": {
+       "name": "FC Arouca",
+       "shortName": "Arouca"
+      },
+      "away": {
+       "name": "Casa Pia AC",
+       "shortName": "Casa Pia"
+      }
+     },
+     "xg": [
+      1.19,
+      0.57
+     ],
+     "marketXg": [
+      1.44,
+      1.06
+     ],
+     "books": 20,
+     "why": [
+      "5th (WLDLD) v 16th (LDDDL)",
+      "xG bookies 1.44–1.06, model 1.19–0.57",
+      "Arouca home: 9-3 in 6; Casa Pia away: 7-7 in 7",
+      "Casa Pia in relegation zone"
+     ]
+    }
+   }
+  ],
+  "totalOdds": 20.64,
+  "prob": 0.0202,
+  "oneIn": 50,
+  "expectedReturn": 0.416,
+  "result": "pending",
+  "paidOdds": null
+ },
  "topLegs": [
   {
    "fixtureId": 562014,
@@ -315,13 +1674,13 @@
     "side": "over",
     "line": 1.5
    },
-   "fair": 0.7826039803544718,
+   "fair": 0.7742261893209473,
    "model": 0.8612697998739627,
-   "odd": 1.21,
+   "odd": 1.22,
    "estimated": true,
-   "p": 0.8126039803544718,
-   "edge": -0.016749183771089138,
-   "gap": 0.07866581951949092,
+   "p": 0.8042261893209474,
+   "edge": -0.018844049028444276,
+   "gap": 0.08704361055301535,
    "match": "Birmingham v West Ham",
    "league": "Championship",
    "kickoff": "2026-12-19T12:30:00Z"
@@ -334,13 +1693,13 @@
     "side": "over",
     "line": 1.5
    },
-   "fair": 0.812368907417268,
+   "fair": 0.8105232306010234,
    "model": 0.8105375467578965,
    "odd": 1.16,
    "estimated": true,
-   "p": 0.8116363631535194,
-   "edge": -0.05850181874191762,
-   "gap": -0.001831360659371506,
+   "p": 0.8105289570637726,
+   "edge": -0.0597864098060239,
+   "gap": 0.000014316156873084296,
    "match": "Swansea v Preston NE",
    "league": "Championship",
    "kickoff": "2026-12-19T12:30:00Z"
@@ -353,13 +1712,13 @@
     "side": "under",
     "line": 4.5
    },
-   "fair": 0.8110531015202995,
+   "fair": 0.8131665129808163,
    "model": 0.8141385103518788,
    "odd": 1.16,
    "estimated": true,
-   "p": 0.8122872650529313,
-   "edge": -0.05774677253859983,
-   "gap": 0.0030854088315792616,
+   "p": 0.8135553119292414,
+   "edge": -0.05627583816208015,
+   "gap": 0.0009719973710624608,
    "match": "Swansea v Preston NE",
    "league": "Championship",
    "kickoff": "2026-12-19T12:30:00Z"
@@ -371,13 +1730,13 @@
     "kind": "dc",
     "side": "hd"
    },
-   "fair": 0.813364418812558,
+   "fair": 0.816575828546898,
    "model": 0.8623315899976847,
    "odd": 1.16,
    "estimated": true,
-   "p": 0.8329512872866087,
-   "edge": -0.03377650674753396,
-   "gap": 0.04896717118512661,
+   "p": 0.8348781331272126,
+   "edge": -0.03154136557243348,
+   "gap": 0.045755761450786636,
    "match": "Southampton v Blackburn",
    "league": "Championship",
    "kickoff": "2026-12-19T15:00:00Z"
@@ -389,13 +1748,13 @@
     "kind": "dc",
     "side": "ha"
    },
-   "fair": 0.7791294897190036,
+   "fair": 0.7815972656186321,
    "model": 0.7978458812800371,
    "odd": 1.21,
    "estimated": true,
-   "p": 0.786616046343417,
-   "edge": -0.04819458392446552,
-   "gap": 0.01871639156103344,
+   "p": 0.7880967118831941,
+   "edge": -0.046402978621335245,
+   "gap": 0.016248615661405008,
    "match": "Southampton v Blackburn",
    "league": "Championship",
    "kickoff": "2026-12-19T15:00:00Z"
@@ -407,14 +1766,14 @@
     "kind": "dnb",
     "side": "home"
    },
-   "fair": 0.813364418812558,
+   "fair": 0.816575828546898,
    "model": 0.8623315899976847,
-   "odd": 1.24,
+   "odd": 1.23,
    "estimated": true,
    "note": "refund if draw",
-   "p": 0.8329512872866087,
-   "edge": 0.032859596235394806,
-   "gap": 0.04896717118512661,
+   "p": 0.8348781331272126,
+   "edge": 0.02690010374647156,
+   "gap": 0.045755761450786636,
    "match": "Southampton v Blackburn",
    "league": "Championship",
    "kickoff": "2026-12-19T15:00:00Z"
@@ -427,13 +1786,13 @@
     "side": "over",
     "line": 1.5
    },
-   "fair": 0.8230984827501233,
+   "fair": 0.8230538961941017,
    "model": 0.8317234384967342,
    "odd": 1.15,
    "estimated": true,
-   "p": 0.8265484650487677,
-   "edge": -0.049469265193917256,
-   "gap": 0.00862495574661093,
+   "p": 0.8265217131151548,
+   "edge": -0.049500029917572075,
+   "gap": 0.008669542302632505,
    "match": "Southampton v Blackburn",
    "league": "Championship",
    "kickoff": "2026-12-19T15:00:00Z"
@@ -446,33 +1805,33 @@
     "side": "under",
     "line": 4.5
    },
-   "fair": 0.7981973428344687,
+   "fair": 0.7981977940642718,
    "model": 0.7861519686539771,
    "odd": 1.18,
    "estimated": true,
-   "p": 0.793379193162272,
-   "edge": -0.0638125520685191,
-   "gap": -0.012045374180491675,
+   "p": 0.7933794639001539,
+   "edge": -0.06381223259781843,
+   "gap": -0.012045825410294753,
    "match": "Southampton v Blackburn",
    "league": "Championship",
    "kickoff": "2026-12-19T15:00:00Z"
   },
   {
-   "fixtureId": 562019,
-   "label": "Under 3.5 goals",
+   "fixtureId": 562013,
+   "label": "Middlesbrough draw no bet",
    "settle": {
-    "kind": "ou",
-    "side": "under",
-    "line": 3.5
+    "kind": "dnb",
+    "side": "home"
    },
-   "fair": 0.7708491299521049,
-   "model": 0.9041720960645669,
-   "odd": 1.22,
+   "fair": 0.8672875436554133,
+   "model": 0.8674735586278643,
+   "odd": 1.13,
    "estimated": true,
-   "p": 0.8008491299521049,
-   "edge": -0.022964061458432106,
-   "gap": 0.13332296611246208,
-   "match": "Wrexham v QPR",
+   "note": "refund if draw",
+   "p": 0.8673619496443936,
+   "edge": -0.019880996901835313,
+   "gap": 0.00018601497245107623,
+   "match": "Middlesbrough v Portsmouth",
    "league": "Championship",
    "kickoff": "2026-12-19T15:00:00Z"
   }
@@ -486,6 +1845,60 @@
   "profitUnits": -0.8,
   "roi": -0.04210526315789475,
   "streak": 2
+ },
+ "metrics": {
+  "legsSettled": 85,
+  "brier": {
+   "ours": 0.1631,
+   "bookmakers": 0.1612,
+   "skill": -0.012
+  },
+  "edgeOverPrice": {
+   "mean": -0.011,
+   "t": -0.25,
+   "n": 85
+  },
+  "clv": {
+   "mean": 0,
+   "t": null,
+   "n": 0,
+   "positiveShare": null
+  },
+  "calibration": [
+   {
+    "range": "70–80%",
+    "n": 7,
+    "predicted": 0.791,
+    "actual": 1
+   },
+   {
+    "range": "80–85%",
+    "n": 52,
+    "predicted": 0.828,
+    "actual": 0.769
+   },
+   {
+    "range": "85–90%",
+    "n": 26,
+    "predicted": 0.863,
+    "actual": 0.808
+   },
+   {
+    "range": "90–100%",
+    "n": 0,
+    "predicted": 0,
+    "actual": null
+   }
+  ],
+  "evidence": {
+   "level": 1,
+   "text": "Win rate only — not evidence yet."
+  },
+  "lottery": {
+   "played": 0,
+   "won": 0,
+   "returnedUnits": 0
+  }
  },
  "yesterday": {
   "date": "2026-12-18",
