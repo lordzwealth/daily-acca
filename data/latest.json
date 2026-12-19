@@ -115,6 +115,11 @@
         "shortName": "Heerenveen"
        }
       }
+     },
+     "close": {
+      "fair": 0.8187,
+      "odd": null,
+      "at": "2026-12-19T18:07:17.634Z"
      }
     }
    ],
@@ -245,6 +250,11 @@
      "p": 0.8515257998600337,
      "edge": -0.02074533016096125,
      "gap": 0.11431530995322503,
+     "close": {
+      "fair": 0.8215,
+      "odd": null,
+      "at": "2026-12-19T16:07:15.948Z"
+     },
      "ctx": {
       "match": "Osasuna v Villarreal",
       "league": "La Liga",
@@ -275,11 +285,6 @@
        "Osasuna home: 8-4 in 8; Villarreal away: 13-12 in 8",
        "Osasuna relegation battle"
       ]
-     },
-     "close": {
-      "fair": 0.8215,
-      "odd": null,
-      "at": "2026-12-19T16:07:15.948Z"
      }
     }
    ],
@@ -1045,6 +1050,11 @@
     "p": 0.8515257998600337,
     "edge": -0.02074533016096125,
     "gap": 0.11431530995322503,
+    "close": {
+     "fair": 0.8215,
+     "odd": null,
+     "at": "2026-12-19T16:07:15.948Z"
+    },
     "ctx": {
      "match": "Osasuna v Villarreal",
      "league": "La Liga",
@@ -1060,11 +1070,6 @@
        "shortName": "Villarreal"
       }
      }
-    },
-    "close": {
-     "fair": 0.8215,
-     "odd": null,
-     "at": "2026-12-19T16:07:15.948Z"
     }
    },
    {
@@ -1082,6 +1087,11 @@
     "p": 0.8128390894115745,
     "edge": -0.016464701811994886,
     "gap": 0.18890395680571948,
+    "close": {
+     "fair": 0.7603,
+     "odd": null,
+     "at": "2026-12-19T16:07:15.948Z"
+    },
     "ctx": {
      "match": "Liverpool v Tottenham",
      "league": "Premier League",
@@ -1097,11 +1107,6 @@
        "shortName": "Tottenham"
       }
      }
-    },
-    "close": {
-     "fair": 0.7603,
-     "odd": null,
-     "at": "2026-12-19T16:07:15.948Z"
     }
    },
    {
@@ -1119,6 +1124,11 @@
     "p": 0.8059667194347497,
     "edge": -0.040899603872647905,
     "gap": 0.028263221287967433,
+    "close": {
+     "fair": 0.7887,
+     "odd": null,
+     "at": "2026-12-19T16:07:15.948Z"
+    },
     "ctx": {
      "match": "Sittard v Sparta",
      "league": "Eredivisie",
@@ -1134,11 +1144,6 @@
        "shortName": "Sparta"
       }
      }
-    },
-    "close": {
-     "fair": 0.7887,
-     "odd": null,
-     "at": "2026-12-19T16:07:15.948Z"
     }
    },
    {
@@ -1171,6 +1176,11 @@
        "shortName": "Juventus"
       }
      }
+    },
+    "close": {
+     "fair": 0.815,
+     "odd": null,
+     "at": "2026-12-19T18:07:17.634Z"
     }
    },
    {
@@ -1202,6 +1212,11 @@
        "shortName": "Real Sociedad"
       }
      }
+    },
+    "close": {
+     "fair": 0.9003,
+     "odd": null,
+     "at": "2026-12-19T18:07:17.634Z"
     }
    },
    {
@@ -1234,6 +1249,11 @@
        "shortName": "Heerenveen"
       }
      }
+    },
+    "close": {
+     "fair": 0.8187,
+     "odd": null,
+     "at": "2026-12-19T18:07:17.634Z"
     }
    },
    {
@@ -1266,6 +1286,11 @@
        "shortName": "Casa Pia"
       }
      }
+    },
+    "close": {
+     "fair": 0.8844,
+     "odd": null,
+     "at": "2026-12-19T18:07:17.634Z"
     }
    }
   ],
@@ -1527,10 +1552,10 @@
    "n": 85
   },
   "clv": {
-   "mean": 0.003,
-   "t": 1.39,
-   "n": 25,
-   "positiveShare": 0.68
+   "mean": 0.002,
+   "t": 1.07,
+   "n": 29,
+   "positiveShare": 0.62
   },
   "calibration": [
    {
