@@ -161,6 +161,11 @@
        "Elversberg home: 17-11 in 6; HSV away: 6-18 in 7",
        "HSV relegation battle"
       ]
+     },
+     "close": {
+      "fair": 0.7888,
+      "odd": null,
+      "at": "2026-12-19T12:07:15.299Z"
      }
     },
     {
@@ -283,6 +288,11 @@
     "p": 0.8776778492071109,
     "edge": -0.025777587380106826,
     "gap": 0.08077870073009652,
+    "close": {
+     "fair": 0.8477,
+     "odd": null,
+     "at": "2026-12-19T10:07:18.099Z"
+    },
     "ctx": {
      "match": "Millwall v Charlton",
      "league": "Championship",
@@ -298,11 +308,6 @@
        "shortName": "Charlton"
       }
      }
-    },
-    "close": {
-     "fair": 0.8477,
-     "odd": null,
-     "at": "2026-12-19T10:07:18.099Z"
     }
    },
    {
@@ -320,6 +325,11 @@
     "p": 0.8554067115477229,
     "edge": -0.0419444830665503,
     "gap": 0.024205130089754445,
+    "close": {
+     "fair": 0.8457,
+     "odd": null,
+     "at": "2026-12-19T10:07:18.099Z"
+    },
     "ctx": {
      "match": "Watford v Bolton",
      "league": "Championship",
@@ -335,11 +345,6 @@
        "shortName": "Bolton"
       }
      }
-    },
-    "close": {
-     "fair": 0.8457,
-     "odd": null,
-     "at": "2026-12-19T10:07:18.099Z"
     }
    },
    {
@@ -357,6 +362,11 @@
     "p": 0.8464141019355187,
     "edge": -0.052016205832219,
     "gap": 0.0037267356367768345,
+    "close": {
+     "fair": 0.8449,
+     "odd": null,
+     "at": "2026-12-19T10:07:18.099Z"
+    },
     "ctx": {
      "match": "Bristol City v Cardiff",
      "league": "Championship",
@@ -372,11 +382,6 @@
        "shortName": "Cardiff"
       }
      }
-    },
-    "close": {
-     "fair": 0.8449,
-     "odd": null,
-     "at": "2026-12-19T10:07:18.099Z"
     }
    },
    {
@@ -394,6 +399,11 @@
     "p": 0.8281919198943849,
     "edge": -0.022733534524625898,
     "gap": 0.09440008516517706,
+    "close": {
+     "fair": 0.796,
+     "odd": null,
+     "at": "2026-12-19T10:07:18.099Z"
+    },
     "ctx": {
      "match": "Brentford v Newcastle",
      "league": "Premier League",
@@ -409,11 +419,6 @@
        "shortName": "Newcastle"
       }
      }
-    },
-    "close": {
-     "fair": 0.796,
-     "odd": null,
-     "at": "2026-12-19T10:07:18.099Z"
     }
    },
    {
@@ -431,6 +436,11 @@
     "p": 0.8135553119292414,
     "edge": -0.05627583816208015,
     "gap": 0.0009719973710624608,
+    "close": {
+     "fair": 0.8132,
+     "odd": null,
+     "at": "2026-12-19T10:07:18.099Z"
+    },
     "ctx": {
      "match": "Swansea v Preston NE",
      "league": "Championship",
@@ -446,11 +456,6 @@
        "shortName": "Preston NE"
       }
      }
-    },
-    "close": {
-     "fair": 0.8132,
-     "odd": null,
-     "at": "2026-12-19T10:07:18.099Z"
     }
    },
    {
@@ -468,6 +473,11 @@
     "p": 0.8042261893209474,
     "edge": -0.018844049028444276,
     "gap": 0.08704361055301535,
+    "close": {
+     "fair": 0.7742,
+     "odd": null,
+     "at": "2026-12-19T10:07:18.099Z"
+    },
     "ctx": {
      "match": "Birmingham v West Ham",
      "league": "Championship",
@@ -483,11 +493,6 @@
        "shortName": "West Ham"
       }
      }
-    },
-    "close": {
-     "fair": 0.7742,
-     "odd": null,
-     "at": "2026-12-19T10:07:18.099Z"
     }
    },
    {
@@ -520,6 +525,11 @@
        "shortName": "Santander"
       }
      }
+    },
+    "close": {
+     "fair": 0.8692,
+     "odd": null,
+     "at": "2026-12-19T12:07:15.299Z"
     }
    },
    {
@@ -552,6 +562,11 @@
        "shortName": "Parma"
       }
      }
+    },
+    "close": {
+     "fair": 0.8496,
+     "odd": null,
+     "at": "2026-12-19T12:07:15.299Z"
     }
    },
    {
@@ -584,6 +599,11 @@
        "shortName": "HSV"
       }
      }
+    },
+    "close": {
+     "fair": 0.8729,
+     "odd": null,
+     "at": "2026-12-19T12:07:15.299Z"
     }
    },
    {
@@ -615,6 +635,11 @@
        "shortName": "Frankfurt"
       }
      }
+    },
+    "close": {
+     "fair": 0.8419,
+     "odd": null,
+     "at": "2026-12-19T12:07:15.299Z"
     }
    },
    {
@@ -646,6 +671,11 @@
        "shortName": "SC Paderborn"
       }
      }
+    },
+    "close": {
+     "fair": 0.8182,
+     "odd": null,
+     "at": "2026-12-19T12:07:15.299Z"
     }
    },
    {
@@ -1417,10 +1447,10 @@
    "n": 85
   },
   "clv": {
-   "mean": 0,
-   "t": -1.01,
-   "n": 6,
-   "positiveShare": 0.33
+   "mean": 0.001,
+   "t": 1.04,
+   "n": 12,
+   "positiveShare": 0.58
   },
   "calibration": [
    {
