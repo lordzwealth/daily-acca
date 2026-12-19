@@ -26,6 +26,11 @@
      "p": 0.8131766935915303,
      "edge": 0.08965676941265066,
      "gap": 0.07651698290798259,
+     "close": {
+      "fair": 0.7908,
+      "odd": null,
+      "at": "2026-12-19T14:07:17.033Z"
+     },
      "ctx": {
       "match": "Leeds United v Fulham",
       "league": "Premier League",
@@ -41,11 +46,6 @@
         "shortName": "Fulham"
        }
       }
-     },
-     "close": {
-      "fair": 0.7908,
-      "odd": null,
-      "at": "2026-12-19T14:07:17.033Z"
      }
     },
     {
@@ -63,6 +63,11 @@
      "p": 0.8747153978048886,
      "edge": -0.020318754458524713,
      "gap": 0.08757599953956252,
+     "close": {
+      "fair": 0.8504,
+      "odd": null,
+      "at": "2026-12-19T14:07:17.033Z"
+     },
      "ctx": {
       "match": "Excelsior v AZ",
       "league": "Eredivisie",
@@ -78,11 +83,6 @@
         "shortName": "AZ"
        }
       }
-     },
-     "close": {
-      "fair": 0.8504,
-      "odd": null,
-      "at": "2026-12-19T14:07:17.033Z"
      }
     },
     {
@@ -193,6 +193,11 @@
      "p": 0.873762642443615,
      "edge": -0.021385840463151062,
      "gap": 0.08552222796627862,
+     "close": {
+      "fair": 0.8438,
+      "odd": null,
+      "at": "2026-12-19T14:07:17.033Z"
+     },
      "ctx": {
       "match": "Norwich v Wolverhampton",
       "league": "Championship",
@@ -223,11 +228,6 @@
        "Norwich home: 8-7 in 5; Wolverhampton away: 4-2 in 4",
        "Wolverhampton title race"
       ]
-     },
-     "close": {
-      "fair": 0.8438,
-      "odd": null,
-      "at": "2026-12-19T14:07:17.033Z"
      }
     },
     {
@@ -275,6 +275,11 @@
        "Osasuna home: 8-4 in 8; Villarreal away: 13-12 in 8",
        "Osasuna relegation battle"
       ]
+     },
+     "close": {
+      "fair": 0.8215,
+      "odd": null,
+      "at": "2026-12-19T16:07:15.948Z"
      }
     }
    ],
@@ -708,6 +713,11 @@
     "p": 0.9263576363313957,
     "edge": -0.02732448185203451,
     "gap": 0.07150077795083054,
+    "close": {
+     "fair": 0.8994,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
+    },
     "ctx": {
      "match": "Wrexham v QPR",
      "league": "Championship",
@@ -723,11 +733,6 @@
        "shortName": "QPR"
       }
      }
-    },
-    "close": {
-     "fair": 0.8994,
-     "odd": null,
-     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -745,6 +750,11 @@
     "p": 0.9129582669964786,
     "edge": -0.0322642369837326,
     "gap": 0.0671137519524605,
+    "close": {
+     "fair": 0.9133,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
+    },
     "ctx": {
      "match": "Leeds United v Fulham",
      "league": "Premier League",
@@ -760,11 +770,6 @@
        "shortName": "Fulham"
       }
      }
-    },
-    "close": {
-     "fair": 0.9133,
-     "odd": null,
-     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -782,6 +787,11 @@
     "p": 0.8929082063188415,
     "edge": -0.026730055112462736,
     "gap": 0.10125173443394597,
+    "close": {
+     "fair": 0.8703,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
+    },
     "ctx": {
      "match": "Burnley v Stoke",
      "league": "Championship",
@@ -797,11 +807,6 @@
        "shortName": "Stoke"
       }
      }
-    },
-    "close": {
-     "fair": 0.8703,
-     "odd": null,
-     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -819,6 +824,11 @@
     "p": 0.8798535983742832,
     "edge": -0.0497581137557741,
     "gap": 0.02147460841268345,
+    "close": {
+     "fair": 0.8906,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
+    },
     "ctx": {
      "match": "Southampton v Blackburn",
      "league": "Championship",
@@ -834,11 +844,6 @@
        "shortName": "Blackburn"
       }
      }
-    },
-    "close": {
-     "fair": 0.8906,
-     "odd": null,
-     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -855,6 +860,11 @@
     "p": 0.8745458440055567,
     "edge": -0.055490488473998734,
     "gap": 0.004845636676133691,
+    "close": {
+     "fair": 0.8732,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
+    },
     "ctx": {
      "match": "Bournemouth v Coventry City",
      "league": "Premier League",
@@ -870,11 +880,6 @@
        "shortName": "Coventry City"
       }
      }
-    },
-    "close": {
-     "fair": 0.8732,
-     "odd": null,
-     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -892,6 +897,11 @@
     "p": 0.873762642443615,
     "edge": -0.021385840463151062,
     "gap": 0.08552222796627862,
+    "close": {
+     "fair": 0.8438,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
+    },
     "ctx": {
      "match": "Norwich v Wolverhampton",
      "league": "Championship",
@@ -907,11 +917,6 @@
        "shortName": "Wolverhampton"
       }
      }
-    },
-    "close": {
-     "fair": 0.8438,
-     "odd": null,
-     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -929,6 +934,11 @@
     "p": 0.8678233508597637,
     "edge": -0.019359613528467157,
     "gap": 0.14085988520776405,
+    "close": {
+     "fair": 0.8418,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
+    },
     "ctx": {
      "match": "Middlesbrough v Portsmouth",
      "league": "Championship",
@@ -944,11 +954,6 @@
        "shortName": "Portsmouth"
       }
      }
-    },
-    "close": {
-     "fair": 0.8418,
-     "odd": null,
-     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -966,6 +971,11 @@
     "p": 0.9169092222678613,
     "edge": -0.02807622439606694,
     "gap": 0.0643272693074286,
+    "close": {
+     "fair": 0.8912,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
+    },
     "ctx": {
      "match": "Valencia v Espanyol",
      "league": "La Liga",
@@ -981,11 +991,6 @@
        "shortName": "Espanyol"
       }
      }
-    },
-    "close": {
-     "fair": 0.8912,
-     "odd": null,
-     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -1003,6 +1008,11 @@
     "p": 0.8747153978048886,
     "edge": -0.020318754458524713,
     "gap": 0.08757599953956252,
+    "close": {
+     "fair": 0.8504,
+     "odd": null,
+     "at": "2026-12-19T14:07:17.033Z"
+    },
     "ctx": {
      "match": "Excelsior v AZ",
      "league": "Eredivisie",
@@ -1018,11 +1028,6 @@
        "shortName": "AZ"
       }
      }
-    },
-    "close": {
-     "fair": 0.8504,
-     "odd": null,
-     "at": "2026-12-19T14:07:17.033Z"
     }
    },
    {
@@ -1055,6 +1060,11 @@
        "shortName": "Villarreal"
       }
      }
+    },
+    "close": {
+     "fair": 0.8215,
+     "odd": null,
+     "at": "2026-12-19T16:07:15.948Z"
     }
    },
    {
@@ -1087,6 +1097,11 @@
        "shortName": "Tottenham"
       }
      }
+    },
+    "close": {
+     "fair": 0.7603,
+     "odd": null,
+     "at": "2026-12-19T16:07:15.948Z"
     }
    },
    {
@@ -1119,6 +1134,11 @@
        "shortName": "Sparta"
       }
      }
+    },
+    "close": {
+     "fair": 0.7887,
+     "odd": null,
+     "at": "2026-12-19T16:07:15.948Z"
     }
    },
    {
@@ -1507,10 +1527,10 @@
    "n": 85
   },
   "clv": {
-   "mean": 0.004,
-   "t": 2.58,
-   "n": 22,
-   "positiveShare": 0.77
+   "mean": 0.003,
+   "t": 1.39,
+   "n": 25,
+   "positiveShare": 0.68
   },
   "calibration": [
    {
