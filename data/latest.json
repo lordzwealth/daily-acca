@@ -1,296 +1,619 @@
 {
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T05:05:45.029Z",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T05:06:26.075Z",
  "requests": {
-  "footballData": 5,
-  "odds": 4,
-  "oddsCreditsLeft": 340
+  "footballData": 9,
+  "odds": 7,
+  "oddsCreditsLeft": 326
  },
- "scanned": 5,
- "analysed": 5,
+ "scanned": 33,
+ "analysed": 33,
  "slips": [
   {
    "legs": [
     {
-     "fixtureId": 558794,
-     "label": "Telstar draw no bet",
+     "fixtureId": 562013,
+     "label": "Under 4.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "under",
+      "line": 4.5
+     },
+     "fair": 0.8378233508597637,
+     "model": 0.9786832360675277,
+     "odd": 1.13,
+     "estimated": true,
+     "p": 0.8678233508597637,
+     "edge": -0.019359613528467157,
+     "gap": 0.14085988520776405,
+     "ctx": {
+      "match": "Middlesbrough v Portsmouth",
+      "league": "Championship",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "referee": null,
+      "xg": [
+       1.13,
+       0.43
+      ],
+      "marketXg": [
+       2.06,
+       0.8
+      ],
+      "books": 22,
+      "why": [
+       "5th (WLDWW) v 13th (WLLWL)",
+       "xG bookies 2.06–0.80, model 1.13–0.43",
+       "Middlesbrough home: 8-2 in 4; Portsmouth away: 3-3 in 5"
+      ]
+     }
+    },
+    {
+     "fixtureId": 562015,
+     "label": "Under 4.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "under",
+      "line": 4.5
+     },
+     "fair": 0.8378149641850282,
+     "model": 0.9292848704098936,
+     "odd": 1.13,
+     "estimated": true,
+     "p": 0.8678149641850282,
+     "edge": -0.01936909047091817,
+     "gap": 0.0914699062248654,
+     "ctx": {
+      "match": "Norwich v Wolverhampton",
+      "league": "Championship",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "referee": null,
+      "xg": [
+       0.87,
+       1.32
+      ],
+      "marketXg": [
+       1.29,
+       1.58
+      ],
+      "books": 22,
+      "why": [
+       "4th (DDDDD) v 1st (WDWWD)",
+       "xG bookies 1.29–1.58, model 0.87–1.32",
+       "Norwich home: 8-7 in 5; Wolverhampton away: 4-2 in 4",
+       "Wolverhampton title race"
+      ]
+     }
+    },
+    {
+     "fixtureId": 560692,
+     "label": "Leeds United draw no bet",
      "settle": {
       "kind": "dnb",
       "side": "home"
      },
-     "fair": 0.7769883902269971,
-     "model": 0.7863210776957406,
+     "fair": 0.7829592003932493,
+     "model": 0.8596936764995129,
      "odd": 1.34,
      "estimated": true,
      "note": "refund if draw",
-     "p": 0.7807214652144945,
-     "edge": 0.04616676338742276,
-     "gap": 0.009332687468743495,
+     "p": 0.8129592003932493,
+     "edge": 0.08936532852695422,
+     "gap": 0.0767344761062636,
      "ctx": {
-      "match": "Telstar v Willem II",
-      "league": "Eredivisie",
-      "kickoff": "2026-12-18T19:00:00Z",
+      "match": "Leeds United v Fulham",
+      "league": "Premier League",
+      "kickoff": "2026-12-19T15:00:00Z",
       "referee": null,
       "xg": [
-       2.23,
-       1.33
+       1.38,
+       0.55
       ],
       "marketXg": [
-       1.88,
-       1.15
-      ],
-      "books": 22,
-      "why": [
-       "16th (DLLDL) v 18th (DLDWD)",
-       "xG bookies 1.88–1.15, model 2.23–1.33",
-       "Telstar home: 14-21 in 8; Willem II away: 8-26 in 8",
-       "Telstar in relegation zone; Willem II in relegation zone"
-      ]
-     }
-    },
-    {
-     "fixtureId": 565894,
-     "label": "Over 0.5 first-half goals",
-     "settle": {
-      "kind": "fh_ou",
-      "side": "over",
-      "line": 0.5
-     },
-     "fair": 0.8202447379088271,
-     "model": 0.8064595610148777,
-     "odd": 1.15,
-     "estimated": true,
-     "p": 0.8147306671512473,
-     "edge": -0.06305973277606569,
-     "gap": -0.013785176893949425,
-     "ctx": {
-      "match": "Bayern v Bremen",
-      "league": "Bundesliga",
-      "kickoff": "2026-12-18T19:30:00Z",
-      "referee": null,
-      "xg": [
-       2.83,
-       0.91
-      ],
-      "marketXg": [
-       2.79,
-       1.14
-      ],
-      "books": 23,
-      "why": [
-       "4th (WDDWL) v 7th (LWDLL)",
-       "xG bookies 2.79–1.14, model 2.83–0.91",
-       "Bayern home: 22-5 in 6; Bremen away: 8-12 in 6"
-      ]
-     }
-    },
-    {
-     "fixtureId": 558486,
-     "label": "Lecce or Inter (no draw)",
-     "settle": {
-      "kind": "dc",
-      "side": "ha"
-     },
-     "fair": 0.8402787919551211,
-     "model": 0.8566726813898005,
-     "odd": 1.12,
-     "estimated": true,
-     "p": 0.8468363477289929,
-     "edge": -0.05154329054352791,
-     "gap": 0.016393889434679343,
-     "ctx": {
-      "match": "Lecce v Inter",
-      "league": "Serie A",
-      "kickoff": "2026-12-18T19:45:00Z",
-      "referee": null,
-      "xg": [
-       1.13,
-       3.05
-      ],
-      "marketXg": [
-       0.85,
-       2.53
+       1.6,
+       0.95
       ],
       "books": 25,
       "why": [
-       "15th (DLLWL) v 2nd (WDWDD)",
-       "xG bookies 0.85–2.53, model 1.13–3.05",
-       "Lecce home: 6-15 in 7; Inter away: 17-14 in 7",
-       "Lecce relegation battle; Inter title race"
+       "7th (WWLWD) v 16th (DLDDL)",
+       "xG bookies 1.60–0.95, model 1.38–0.55",
+       "Leeds United home: 12-4 in 7; Fulham away: 7-8 in 8",
+       "Fulham relegation battle"
       ]
      }
     }
    ],
-   "totalOdds": 1.73,
-   "prob": 0.539,
-   "ev": -0.07,
+   "totalOdds": 1.71,
+   "prob": 0.612,
+   "ev": 0.048,
+   "result": "pending",
+   "paidOdds": null
+  },
+  {
+   "legs": [
+    {
+     "fixtureId": 565895,
+     "label": "Elversberg draw no bet",
+     "settle": {
+      "kind": "dnb",
+      "side": "home"
+     },
+     "fair": 0.7789662749358088,
+     "model": 0.888500275658697,
+     "odd": 1.32,
+     "estimated": true,
+     "note": "refund if draw",
+     "p": 0.8089662749358089,
+     "edge": 0.06783548291526764,
+     "gap": 0.10953400072288821,
+     "ctx": {
+      "match": "Elversberg v HSV",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-19T14:30:00Z",
+      "referee": null,
+      "xg": [
+       2.98,
+       1.15
+      ],
+      "marketXg": [
+       2.01,
+       1.22
+      ],
+      "books": 23,
+      "why": [
+       "8th (LLLWW) v 14th (WLDWL)",
+       "xG bookies 2.01–1.22, model 2.98–1.15",
+       "Elversberg home: 17-11 in 6; HSV away: 6-18 in 7",
+       "HSV relegation battle"
+      ]
+     }
+    },
+    {
+     "fixtureId": 558799,
+     "label": "Over 1.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "over",
+      "line": 1.5
+     },
+     "fair": 0.8386853406928386,
+     "model": 0.9368009593122968,
+     "odd": 1.12,
+     "estimated": true,
+     "p": 0.8686853406928386,
+     "edge": -0.02707241842402064,
+     "gap": 0.09811561861945817,
+     "ctx": {
+      "match": "Utrecht v Heerenveen",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "referee": null,
+      "xg": [
+       1.34,
+       3.04
+      ],
+      "marketXg": [
+       1.49,
+       1.73
+      ],
+      "books": 22,
+      "why": [
+       "13th (LLWLW) v 3rd (WWWWW)",
+       "xG bookies 1.49–1.73, model 1.34–3.04",
+       "Utrecht home: 14-21 in 8; Heerenveen away: 16-10 in 7",
+       "Utrecht relegation battle; Heerenveen title race"
+      ]
+     }
+    },
+    {
+     "fixtureId": 564793,
+     "label": "Over 2.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "over",
+      "line": 2.5
+     },
+     "fair": 0.8202334630350194,
+     "model": 0.9333508914179591,
+     "odd": 1.1549999999999998,
+     "estimated": false,
+     "p": 0.8502334630350195,
+     "edge": -0.017980350194552686,
+     "gap": 0.1131174283829397,
+     "ctx": {
+      "match": "Barça v Real Sociedad",
+      "league": "La Liga",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "referee": null,
+      "xg": [
+       4.5,
+       1.41
+      ],
+      "marketXg": [
+       3.48,
+       0.97
+      ],
+      "books": 21,
+      "why": [
+       "1st (WWWWW) v 6th (LLLLW)",
+       "xG bookies 3.48–0.97, model 4.50–1.41",
+       "Barça home: 33-11 in 9; Real Sociedad away: 16-19 in 8",
+       "Barça title race"
+      ]
+     }
+    }
+   ],
+   "totalOdds": 1.71,
+   "prob": 0.597,
+   "ev": 0.02,
    "result": "pending",
    "paidOdds": null
   }
  ],
  "topLegs": [
   {
-   "fixtureId": 558482,
-   "label": "Over 0.5 first-half goals",
-   "settle": {
-    "kind": "fh_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.7993658026982148,
-   "model": 0.7890639537157245,
-   "odd": 1.18,
-   "estimated": true,
-   "p": 0.7952450631052187,
-   "edge": -0.06161082553584196,
-   "gap": -0.010301848982490314,
-   "match": "Frosinone v Lazio",
-   "league": "Serie A",
-   "kickoff": "2026-12-18T17:30:00Z"
-  },
-  {
-   "fixtureId": 558486,
-   "label": "Lecce or Inter (no draw)",
-   "settle": {
-    "kind": "dc",
-    "side": "ha"
-   },
-   "fair": 0.8402787919551211,
-   "model": 0.8566726813898005,
-   "odd": 1.12,
-   "estimated": true,
-   "p": 0.8468363477289929,
-   "edge": -0.05154329054352791,
-   "gap": 0.016393889434679343,
-   "match": "Lecce v Inter",
-   "league": "Serie A",
-   "kickoff": "2026-12-18T19:45:00Z"
-  },
-  {
-   "fixtureId": 558486,
-   "label": "Over 0.5 first-half goals",
-   "settle": {
-    "kind": "fh_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.7734005842721304,
-   "model": 0.8393175848941253,
-   "odd": 1.22,
-   "estimated": true,
-   "p": 0.7997673845209283,
-   "edge": -0.024283790884467416,
-   "gap": 0.0659170006219949,
-   "match": "Lecce v Inter",
-   "league": "Serie A",
-   "kickoff": "2026-12-18T19:45:00Z"
-  },
-  {
-   "fixtureId": 558794,
-   "label": "Telstar or draw (double chance)",
-   "settle": {
-    "kind": "dc",
-    "side": "hd"
-   },
-   "fair": 0.7769883902269971,
-   "model": 0.7863210776957406,
-   "odd": 1.21,
-   "estimated": true,
-   "p": 0.7807214652144945,
-   "edge": -0.05532702709046167,
-   "gap": 0.009332687468743495,
-   "match": "Telstar v Willem II",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-18T19:00:00Z"
-  },
-  {
-   "fixtureId": 558794,
-   "label": "Telstar draw no bet",
-   "settle": {
-    "kind": "dnb",
-    "side": "home"
-   },
-   "fair": 0.7769883902269971,
-   "model": 0.7863210776957406,
-   "odd": 1.34,
-   "estimated": true,
-   "note": "refund if draw",
-   "p": 0.7807214652144945,
-   "edge": 0.04616676338742276,
-   "gap": 0.009332687468743495,
-   "match": "Telstar v Willem II",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-18T19:00:00Z"
-  },
-  {
-   "fixtureId": 558794,
+   "fixtureId": 562014,
    "label": "Over 1.5 goals",
    "settle": {
     "kind": "ou",
     "side": "over",
     "line": 1.5
    },
-   "fair": 0.8129301303447504,
-   "model": 0.8768766385775539,
-   "odd": 1.16,
+   "fair": 0.844923407680808,
+   "model": 0.8486501433175848,
+   "odd": 1.12,
    "estimated": true,
-   "p": 0.8385087336378718,
-   "edge": -0.027329868980068728,
-   "gap": 0.06394650823280357,
-   "match": "Telstar v Willem II",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-18T19:00:00Z"
+   "p": 0.8464141019355187,
+   "edge": -0.052016205832219,
+   "gap": 0.0037267356367768345,
+   "match": "Bristol City v Cardiff",
+   "league": "Championship",
+   "kickoff": "2026-12-19T12:30:00Z"
   },
   {
-   "fixtureId": 565894,
-   "label": "Bayern or Bremen (no draw)",
+   "fixtureId": 562014,
+   "label": "Cardiff over 0.5 goals",
+   "settle": {
+    "kind": "away_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.8126915236421827,
+   "model": 0.8452895705495445,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.8257307424051273,
+   "edge": -0.042152338810052314,
+   "gap": 0.03259804690736179,
+   "match": "Bristol City v Cardiff",
+   "league": "Championship",
+   "kickoff": "2026-12-19T12:30:00Z"
+  },
+  {
+   "fixtureId": 562024,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.8457246595118211,
+   "model": 0.8699297896015755,
+   "odd": 1.12,
+   "estimated": true,
+   "p": 0.8554067115477229,
+   "edge": -0.0419444830665503,
+   "gap": 0.024205130089754445,
+   "match": "Watford v Bolton",
+   "league": "Championship",
+   "kickoff": "2026-12-19T12:30:00Z"
+  },
+  {
+   "fixtureId": 562022,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.7826039803544718,
+   "model": 0.8612697998739627,
+   "odd": 1.21,
+   "estimated": true,
+   "p": 0.8126039803544718,
+   "edge": -0.016749183771089138,
+   "gap": 0.07866581951949092,
+   "match": "Birmingham v West Ham",
+   "league": "Championship",
+   "kickoff": "2026-12-19T12:30:00Z"
+  },
+  {
+   "fixtureId": 562023,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.812368907417268,
+   "model": 0.8105375467578965,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.8116363631535194,
+   "edge": -0.05850181874191762,
+   "gap": -0.001831360659371506,
+   "match": "Swansea v Preston NE",
+   "league": "Championship",
+   "kickoff": "2026-12-19T12:30:00Z"
+  },
+  {
+   "fixtureId": 562023,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.8110531015202995,
+   "model": 0.8141385103518788,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.8122872650529313,
+   "edge": -0.05774677253859983,
+   "gap": 0.0030854088315792616,
+   "match": "Swansea v Preston NE",
+   "league": "Championship",
+   "kickoff": "2026-12-19T12:30:00Z"
+  },
+  {
+   "fixtureId": 562020,
+   "label": "Southampton or draw (double chance)",
+   "settle": {
+    "kind": "dc",
+    "side": "hd"
+   },
+   "fair": 0.813364418812558,
+   "model": 0.8623315899976847,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.8329512872866087,
+   "edge": -0.03377650674753396,
+   "gap": 0.04896717118512661,
+   "match": "Southampton v Blackburn",
+   "league": "Championship",
+   "kickoff": "2026-12-19T15:00:00Z"
+  },
+  {
+   "fixtureId": 562020,
+   "label": "Southampton or Blackburn (no draw)",
    "settle": {
     "kind": "dc",
     "side": "ha"
    },
-   "fair": 0.8392995231344246,
-   "model": 0.8530214086514322,
-   "odd": 1.12,
+   "fair": 0.7791294897190036,
+   "model": 0.7978458812800371,
+   "odd": 1.21,
    "estimated": true,
-   "p": 0.8447882773412276,
-   "edge": -0.05383712937782492,
-   "gap": 0.013721885517007593,
-   "match": "Bayern v Bremen",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-18T19:30:00Z"
+   "p": 0.786616046343417,
+   "edge": -0.04819458392446552,
+   "gap": 0.01871639156103344,
+   "match": "Southampton v Blackburn",
+   "league": "Championship",
+   "kickoff": "2026-12-19T15:00:00Z"
   },
   {
-   "fixtureId": 565894,
-   "label": "Over 0.5 first-half goals",
+   "fixtureId": 562020,
+   "label": "Southampton draw no bet",
    "settle": {
-    "kind": "fh_ou",
-    "side": "over",
-    "line": 0.5
+    "kind": "dnb",
+    "side": "home"
    },
-   "fair": 0.8202447379088271,
-   "model": 0.8064595610148777,
+   "fair": 0.813364418812558,
+   "model": 0.8623315899976847,
+   "odd": 1.24,
+   "estimated": true,
+   "note": "refund if draw",
+   "p": 0.8329512872866087,
+   "edge": 0.032859596235394806,
+   "gap": 0.04896717118512661,
+   "match": "Southampton v Blackburn",
+   "league": "Championship",
+   "kickoff": "2026-12-19T15:00:00Z"
+  },
+  {
+   "fixtureId": 562020,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.8230984827501233,
+   "model": 0.8317234384967342,
    "odd": 1.15,
    "estimated": true,
-   "p": 0.8147306671512473,
-   "edge": -0.06305973277606569,
-   "gap": -0.013785176893949425,
-   "match": "Bayern v Bremen",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-18T19:30:00Z"
+   "p": 0.8265484650487677,
+   "edge": -0.049469265193917256,
+   "gap": 0.00862495574661093,
+   "match": "Southampton v Blackburn",
+   "league": "Championship",
+   "kickoff": "2026-12-19T15:00:00Z"
+  },
+  {
+   "fixtureId": 562020,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.7981973428344687,
+   "model": 0.7861519686539771,
+   "odd": 1.18,
+   "estimated": true,
+   "p": 0.793379193162272,
+   "edge": -0.0638125520685191,
+   "gap": -0.012045374180491675,
+   "match": "Southampton v Blackburn",
+   "league": "Championship",
+   "kickoff": "2026-12-19T15:00:00Z"
+  },
+  {
+   "fixtureId": 562019,
+   "label": "Under 3.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 3.5
+   },
+   "fair": 0.7708491299521049,
+   "model": 0.9041720960645669,
+   "odd": 1.22,
+   "estimated": true,
+   "p": 0.8008491299521049,
+   "edge": -0.022964061458432106,
+   "gap": 0.13332296611246208,
+   "match": "Wrexham v QPR",
+   "league": "Championship",
+   "kickoff": "2026-12-19T15:00:00Z"
   }
  ],
  "notice": null,
  "stats": {
-  "settled": 18,
-  "won": 10,
-  "hitRate": 0.5555555555555556,
-  "expectedWins": 10.48,
-  "profitUnits": -1.53,
-  "roi": -0.08500000000000002,
-  "streak": 1
+  "settled": 19,
+  "won": 11,
+  "hitRate": 0.5789473684210527,
+  "expectedWins": 11.02,
+  "profitUnits": -0.8,
+  "roi": -0.04210526315789475,
+  "streak": 2
  },
  "yesterday": {
-  "date": "2026-12-17",
-  "slips": []
+  "date": "2026-12-18",
+  "slips": [
+   {
+    "legs": [
+     {
+      "fixtureId": 558794,
+      "label": "Telstar draw no bet",
+      "settle": {
+       "kind": "dnb",
+       "side": "home"
+      },
+      "fair": 0.7769883902269971,
+      "model": 0.7863210776957406,
+      "odd": 1.34,
+      "estimated": true,
+      "note": "refund if draw",
+      "p": 0.7807214652144945,
+      "edge": 0.04616676338742276,
+      "gap": 0.009332687468743495,
+      "ctx": {
+       "match": "Telstar v Willem II",
+       "league": "Eredivisie",
+       "kickoff": "2026-12-18T19:00:00Z",
+       "referee": null,
+       "xg": [
+        2.23,
+        1.33
+       ],
+       "marketXg": [
+        1.88,
+        1.15
+       ],
+       "books": 22,
+       "why": [
+        "16th (DLLDL) v 18th (DLDWD)",
+        "xG bookies 1.88–1.15, model 2.23–1.33",
+        "Telstar home: 14-21 in 8; Willem II away: 8-26 in 8",
+        "Telstar in relegation zone; Willem II in relegation zone"
+       ]
+      },
+      "result": "won",
+      "score": "2-0"
+     },
+     {
+      "fixtureId": 565894,
+      "label": "Over 0.5 first-half goals",
+      "settle": {
+       "kind": "fh_ou",
+       "side": "over",
+       "line": 0.5
+      },
+      "fair": 0.8202447379088271,
+      "model": 0.8064595610148777,
+      "odd": 1.15,
+      "estimated": true,
+      "p": 0.8147306671512473,
+      "edge": -0.06305973277606569,
+      "gap": -0.013785176893949425,
+      "ctx": {
+       "match": "Bayern v Bremen",
+       "league": "Bundesliga",
+       "kickoff": "2026-12-18T19:30:00Z",
+       "referee": null,
+       "xg": [
+        2.83,
+        0.91
+       ],
+       "marketXg": [
+        2.79,
+        1.14
+       ],
+       "books": 23,
+       "why": [
+        "4th (WDDWL) v 7th (LWDLL)",
+        "xG bookies 2.79–1.14, model 2.83–0.91",
+        "Bayern home: 22-5 in 6; Bremen away: 8-12 in 6"
+       ]
+      },
+      "result": "won",
+      "score": "2-0"
+     },
+     {
+      "fixtureId": 558486,
+      "label": "Lecce or Inter (no draw)",
+      "settle": {
+       "kind": "dc",
+       "side": "ha"
+      },
+      "fair": 0.8402787919551211,
+      "model": 0.8566726813898005,
+      "odd": 1.12,
+      "estimated": true,
+      "p": 0.8468363477289929,
+      "edge": -0.05154329054352791,
+      "gap": 0.016393889434679343,
+      "ctx": {
+       "match": "Lecce v Inter",
+       "league": "Serie A",
+       "kickoff": "2026-12-18T19:45:00Z",
+       "referee": null,
+       "xg": [
+        1.13,
+        3.05
+       ],
+       "marketXg": [
+        0.85,
+        2.53
+       ],
+       "books": 25,
+       "why": [
+        "15th (DLLWL) v 2nd (WDWDD)",
+        "xG bookies 0.85–2.53, model 1.13–3.05",
+        "Lecce home: 6-15 in 7; Inter away: 17-14 in 7",
+        "Lecce relegation battle; Inter title race"
+       ]
+      },
+      "result": "won",
+      "score": "1-5"
+     }
+    ],
+    "totalOdds": 1.73,
+    "prob": 0.539,
+    "ev": -0.07,
+    "result": "won",
+    "paidOdds": 1.73
+   }
+  ]
  }
 }
