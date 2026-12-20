@@ -31,7 +31,6 @@
       "league": "Eredivisie",
       "comp": "DED",
       "kickoff": "2026-12-20T13:30:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "SC Cambuur-Leeuwarden",
@@ -41,22 +40,12 @@
         "name": "FC Groningen",
         "shortName": "Groningen"
        }
-      },
-      "xg": [
-       2.34,
-       3.08
-      ],
-      "marketXg": [
-       1.68,
-       1.76
-      ],
-      "books": 22,
-      "why": [
-       "12th (LWDLL) v 8th (LLDDW)",
-       "xG bookies 1.68–1.76, model 2.34–3.08",
-       "Cambuur home: 16-22 in 8; Groningen away: 17-15 in 7",
-       "Cambuur relegation battle"
-      ]
+      }
+     },
+     "close": {
+      "fair": 0.8388,
+      "odd": null,
+      "at": "2026-12-20T12:07:17.508Z"
      }
     },
     {
@@ -79,7 +68,6 @@
       "league": "Bundesliga",
       "comp": "BL1",
       "kickoff": "2026-12-20T14:30:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "SC Freiburg",
@@ -89,21 +77,12 @@
         "name": "VfB Stuttgart",
         "shortName": "Stuttgart"
        }
-      },
-      "xg": [
-       2.41,
-       1.01
-      ],
-      "marketXg": [
-       1.79,
-       1.31
-      ],
-      "books": 23,
-      "why": [
-       "4th (WWDDW) v 11th (WDDLW)",
-       "xG bookies 1.79–1.31, model 2.41–1.01",
-       "Freiburg home: 17-8 in 7; Stuttgart away: 10-15 in 7"
-      ]
+      }
+     },
+     "close": {
+      "fair": 0.8262,
+      "odd": null,
+      "at": "2026-12-20T12:07:17.508Z"
      }
     },
     {
@@ -126,7 +105,6 @@
       "league": "La Liga",
       "comp": "PD",
       "kickoff": "2026-12-20T17:30:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Deportivo Alavés",
@@ -136,22 +114,7 @@
         "name": "Elche CF",
         "shortName": "Elche"
        }
-      },
-      "xg": [
-       1.62,
-       1.03
-      ],
-      "marketXg": [
-       1.7,
-       1.01
-      ],
-      "books": 21,
-      "why": [
-       "10th (DWWDD) v 19th (LDLLD)",
-       "xG bookies 1.70–1.01, model 1.62–1.03",
-       "Alavés home: 16-9 in 8; Elche away: 11-9 in 8",
-       "Elche in relegation zone"
-      ]
+      }
      }
     }
    ],
@@ -183,7 +146,6 @@
       "league": "Eredivisie",
       "comp": "DED",
       "kickoff": "2026-12-20T13:30:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Feyenoord Rotterdam",
@@ -194,6 +156,7 @@
         "shortName": "Twente"
        }
       },
+      "referee": null,
       "xg": [
        1.4,
        2.3
@@ -202,12 +165,16 @@
        1.96,
        1.56
       ],
-      "books": 22,
       "why": [
        "6th (LLDLL) v 4th (WDWWL)",
        "xG bookies 1.96–1.56, model 1.40–2.30",
        "Feyenoord home: 15-9 in 7; Twente away: 21-8 in 8"
       ]
+     },
+     "close": {
+      "fair": 0.793,
+      "odd": null,
+      "at": "2026-12-20T12:07:17.508Z"
      }
     },
     {
@@ -230,7 +197,6 @@
       "league": "Eredivisie",
       "comp": "DED",
       "kickoff": "2026-12-20T15:45:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Go Ahead Eagles",
@@ -241,6 +207,7 @@
         "shortName": "Ajax"
        }
       },
+      "referee": null,
       "xg": [
        1.15,
        2.63
@@ -249,7 +216,6 @@
        1.29,
        2.33
       ],
-      "books": 22,
       "why": [
        "10th (WLLWL) v 2nd (DWDWW)",
        "xG bookies 1.29–2.33, model 1.15–2.63",
@@ -277,7 +243,6 @@
       "league": "Premier League",
       "comp": "PL",
       "kickoff": "2026-12-20T16:30:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Arsenal FC",
@@ -288,6 +253,7 @@
         "shortName": "Man United"
        }
       },
+      "referee": null,
       "xg": [
        2.74,
        0.66
@@ -296,7 +262,6 @@
        2.4,
        0.95
       ],
-      "books": 25,
       "why": [
        "1st (DDDDW) v 19th (LLLWL)",
        "xG bookies 2.40–0.95, model 2.74–0.66",
@@ -314,6 +279,7 @@
   }
  ],
  "lottery": null,
+ "notice": null,
  "topLegs": [
   {
    "fixtureId": 558792,
@@ -541,7 +507,6 @@
    "kickoff": "2026-12-20T13:00:00Z"
   }
  ],
- "notice": null,
  "stats": {
   "settled": 20,
   "won": 11,
@@ -565,9 +530,9 @@
   },
   "clv": {
    "mean": 0.002,
-   "t": 1.07,
-   "n": 29,
-   "positiveShare": 0.62
+   "t": 1.18,
+   "n": 32,
+   "positiveShare": 0.63
   },
   "calibration": [
    {
@@ -630,6 +595,8 @@
        "odd": null,
        "at": "2026-12-19T14:07:17.033Z"
       },
+      "result": "won",
+      "score": "3-0",
       "ctx": {
        "match": "Leeds United v Fulham",
        "league": "Premier League",
@@ -645,9 +612,7 @@
          "shortName": "Fulham"
         }
        }
-      },
-      "result": "won",
-      "score": "3-0"
+      }
      },
      {
       "fixtureId": 558800,
@@ -669,6 +634,8 @@
        "odd": null,
        "at": "2026-12-19T14:07:17.033Z"
       },
+      "result": "won",
+      "score": "1-3",
       "ctx": {
        "match": "Excelsior v AZ",
        "league": "Eredivisie",
@@ -684,9 +651,7 @@
          "shortName": "AZ"
         }
        }
-      },
-      "result": "won",
-      "score": "1-3"
+      }
      },
      {
       "fixtureId": 558799,
@@ -708,6 +673,8 @@
        "odd": null,
        "at": "2026-12-19T18:07:17.634Z"
       },
+      "result": "lost",
+      "score": "0-0",
       "ctx": {
        "match": "Utrecht v Heerenveen",
        "league": "Eredivisie",
@@ -723,9 +690,7 @@
          "shortName": "Heerenveen"
         }
        }
-      },
-      "result": "lost",
-      "score": "0-0"
+      }
      }
     ],
     "totalOdds": 1.71,
@@ -756,6 +721,8 @@
        "odd": null,
        "at": "2026-12-19T12:07:15.299Z"
       },
+      "result": "void",
+      "score": "1-1",
       "ctx": {
        "match": "Elversberg v HSV",
        "league": "Bundesliga",
@@ -786,9 +753,7 @@
         "Elversberg home: 17-11 in 6; HSV away: 6-18 in 7",
         "HSV relegation battle"
        ]
-      },
-      "result": "void",
-      "score": "1-1"
+      }
      },
      {
       "fixtureId": 562015,
@@ -810,6 +775,8 @@
        "odd": null,
        "at": "2026-12-19T14:07:17.033Z"
       },
+      "result": "won",
+      "score": "3-1",
       "ctx": {
        "match": "Norwich v Wolverhampton",
        "league": "Championship",
@@ -840,9 +807,7 @@
         "Norwich home: 8-7 in 5; Wolverhampton away: 4-2 in 4",
         "Wolverhampton title race"
        ]
-      },
-      "result": "won",
-      "score": "3-1"
+      }
      },
      {
       "fixtureId": 564792,
@@ -864,6 +829,8 @@
        "odd": null,
        "at": "2026-12-19T16:07:15.948Z"
       },
+      "result": "won",
+      "score": "1-3",
       "ctx": {
        "match": "Osasuna v Villarreal",
        "league": "La Liga",
@@ -894,9 +861,7 @@
         "Osasuna home: 8-4 in 8; Villarreal away: 13-12 in 8",
         "Osasuna relegation battle"
        ]
-      },
-      "result": "won",
-      "score": "1-3"
+      }
      }
     ],
     "totalOdds": 1.7,
@@ -929,6 +894,8 @@
       "odd": null,
       "at": "2026-12-19T10:07:18.099Z"
      },
+     "result": "won",
+     "score": "1-1",
      "ctx": {
       "match": "Millwall v Charlton",
       "league": "Championship",
@@ -944,9 +911,7 @@
         "shortName": "Charlton"
        }
       }
-     },
-     "result": "won",
-     "score": "1-1"
+     }
     },
     {
      "fixtureId": 562024,
@@ -968,6 +933,8 @@
       "odd": null,
       "at": "2026-12-19T10:07:18.099Z"
      },
+     "result": "lost",
+     "score": "3-2",
      "ctx": {
       "match": "Watford v Bolton",
       "league": "Championship",
@@ -983,9 +950,7 @@
         "shortName": "Bolton"
        }
       }
-     },
-     "result": "lost",
-     "score": "3-2"
+     }
     },
     {
      "fixtureId": 562014,
@@ -1007,6 +972,8 @@
       "odd": null,
       "at": "2026-12-19T10:07:18.099Z"
      },
+     "result": "won",
+     "score": "1-4",
      "ctx": {
       "match": "Bristol City v Cardiff",
       "league": "Championship",
@@ -1022,9 +989,7 @@
         "shortName": "Cardiff"
        }
       }
-     },
-     "result": "won",
-     "score": "1-4"
+     }
     },
     {
      "fixtureId": 560695,
@@ -1046,6 +1011,8 @@
       "odd": null,
       "at": "2026-12-19T10:07:18.099Z"
      },
+     "result": "lost",
+     "score": "1-4",
      "ctx": {
       "match": "Brentford v Newcastle",
       "league": "Premier League",
@@ -1061,9 +1028,7 @@
         "shortName": "Newcastle"
        }
       }
-     },
-     "result": "lost",
-     "score": "1-4"
+     }
     },
     {
      "fixtureId": 562023,
@@ -1085,6 +1050,8 @@
       "odd": null,
       "at": "2026-12-19T10:07:18.099Z"
      },
+     "result": "won",
+     "score": "1-1",
      "ctx": {
       "match": "Swansea v Preston NE",
       "league": "Championship",
@@ -1100,9 +1067,7 @@
         "shortName": "Preston NE"
        }
       }
-     },
-     "result": "won",
-     "score": "1-1"
+     }
     },
     {
      "fixtureId": 562022,
@@ -1124,6 +1089,8 @@
       "odd": null,
       "at": "2026-12-19T10:07:18.099Z"
      },
+     "result": "won",
+     "score": "0-2",
      "ctx": {
       "match": "Birmingham v West Ham",
       "league": "Championship",
@@ -1139,9 +1106,7 @@
         "shortName": "West Ham"
        }
       }
-     },
-     "result": "won",
-     "score": "0-2"
+     }
     },
     {
      "fixtureId": 564797,
@@ -1163,6 +1128,8 @@
       "odd": null,
       "at": "2026-12-19T12:07:15.299Z"
      },
+     "result": "won",
+     "score": "4-0",
      "ctx": {
       "match": "Sevilla FC v Santander",
       "league": "La Liga",
@@ -1178,9 +1145,7 @@
         "shortName": "Santander"
        }
       }
-     },
-     "result": "won",
-     "score": "4-0"
+     }
     },
     {
      "fixtureId": 558480,
@@ -1202,6 +1167,8 @@
       "odd": null,
       "at": "2026-12-19T12:07:15.299Z"
      },
+     "result": "lost",
+     "score": "4-1",
      "ctx": {
       "match": "Sassuolo v Parma",
       "league": "Serie A",
@@ -1217,9 +1184,7 @@
         "shortName": "Parma"
        }
       }
-     },
-     "result": "lost",
-     "score": "4-1"
+     }
     },
     {
      "fixtureId": 565895,
@@ -1241,6 +1206,8 @@
       "odd": null,
       "at": "2026-12-19T12:07:15.299Z"
      },
+     "result": "won",
+     "score": "1-1",
      "ctx": {
       "match": "Elversberg v HSV",
       "league": "Bundesliga",
@@ -1256,9 +1223,7 @@
         "shortName": "HSV"
        }
       }
-     },
-     "result": "won",
-     "score": "1-1"
+     }
     },
     {
      "fixtureId": 565896,
@@ -1279,6 +1244,8 @@
       "odd": null,
       "at": "2026-12-19T12:07:15.299Z"
      },
+     "result": "won",
+     "score": "4-1",
      "ctx": {
       "match": "Leverkusen v Frankfurt",
       "league": "Bundesliga",
@@ -1294,9 +1261,7 @@
         "shortName": "Frankfurt"
        }
       }
-     },
-     "result": "won",
-     "score": "4-1"
+     }
     },
     {
      "fixtureId": 565901,
@@ -1317,6 +1282,8 @@
       "odd": null,
       "at": "2026-12-19T12:07:15.299Z"
      },
+     "result": "won",
+     "score": "3-2",
      "ctx": {
       "match": "Augsburg v SC Paderborn",
       "league": "Bundesliga",
@@ -1332,9 +1299,7 @@
         "shortName": "SC Paderborn"
        }
       }
-     },
-     "result": "won",
-     "score": "3-2"
+     }
     },
     {
      "fixtureId": 562019,
@@ -1356,6 +1321,8 @@
       "odd": null,
       "at": "2026-12-19T14:07:17.033Z"
      },
+     "result": "won",
+     "score": "2-1",
      "ctx": {
       "match": "Wrexham v QPR",
       "league": "Championship",
@@ -1371,9 +1338,7 @@
         "shortName": "QPR"
        }
       }
-     },
-     "result": "won",
-     "score": "2-1"
+     }
     },
     {
      "fixtureId": 560692,
@@ -1395,6 +1360,8 @@
       "odd": null,
       "at": "2026-12-19T14:07:17.033Z"
      },
+     "result": "won",
+     "score": "3-0",
      "ctx": {
       "match": "Leeds United v Fulham",
       "league": "Premier League",
@@ -1410,9 +1377,7 @@
         "shortName": "Fulham"
        }
       }
-     },
-     "result": "won",
-     "score": "3-0"
+     }
     },
     {
      "fixtureId": 562017,
@@ -1434,6 +1399,8 @@
       "odd": null,
       "at": "2026-12-19T14:07:17.033Z"
      },
+     "result": "lost",
+     "score": "3-3",
      "ctx": {
       "match": "Burnley v Stoke",
       "league": "Championship",
@@ -1449,9 +1416,7 @@
         "shortName": "Stoke"
        }
       }
-     },
-     "result": "lost",
-     "score": "3-3"
+     }
     },
     {
      "fixtureId": 562020,
@@ -1473,6 +1438,8 @@
       "odd": null,
       "at": "2026-12-19T14:07:17.033Z"
      },
+     "result": "won",
+     "score": "3-2",
      "ctx": {
       "match": "Southampton v Blackburn",
       "league": "Championship",
@@ -1488,9 +1455,7 @@
         "shortName": "Blackburn"
        }
       }
-     },
-     "result": "won",
-     "score": "3-2"
+     }
     },
     {
      "fixtureId": 560698,
@@ -1511,6 +1476,8 @@
       "odd": null,
       "at": "2026-12-19T14:07:17.033Z"
      },
+     "result": "won",
+     "score": "1-1",
      "ctx": {
       "match": "Bournemouth v Coventry City",
       "league": "Premier League",
@@ -1526,9 +1493,7 @@
         "shortName": "Coventry City"
        }
       }
-     },
-     "result": "won",
-     "score": "1-1"
+     }
     },
     {
      "fixtureId": 562015,
@@ -1550,6 +1515,8 @@
       "odd": null,
       "at": "2026-12-19T14:07:17.033Z"
      },
+     "result": "won",
+     "score": "3-1",
      "ctx": {
       "match": "Norwich v Wolverhampton",
       "league": "Championship",
@@ -1565,9 +1532,7 @@
         "shortName": "Wolverhampton"
        }
       }
-     },
-     "result": "won",
-     "score": "3-1"
+     }
     },
     {
      "fixtureId": 562013,
@@ -1589,6 +1554,8 @@
       "odd": null,
       "at": "2026-12-19T14:07:17.033Z"
      },
+     "result": "won",
+     "score": "1-0",
      "ctx": {
       "match": "Middlesbrough v Portsmouth",
       "league": "Championship",
@@ -1604,9 +1571,7 @@
         "shortName": "Portsmouth"
        }
       }
-     },
-     "result": "won",
-     "score": "1-0"
+     }
     },
     {
      "fixtureId": 564791,
@@ -1628,6 +1593,8 @@
       "odd": null,
       "at": "2026-12-19T14:07:17.033Z"
      },
+     "result": "won",
+     "score": "0-2",
      "ctx": {
       "match": "Valencia v Espanyol",
       "league": "La Liga",
@@ -1643,9 +1610,7 @@
         "shortName": "Espanyol"
        }
       }
-     },
-     "result": "won",
-     "score": "0-2"
+     }
     },
     {
      "fixtureId": 558800,
@@ -1667,6 +1632,8 @@
       "odd": null,
       "at": "2026-12-19T14:07:17.033Z"
      },
+     "result": "won",
+     "score": "1-3",
      "ctx": {
       "match": "Excelsior v AZ",
       "league": "Eredivisie",
@@ -1682,9 +1649,7 @@
         "shortName": "AZ"
        }
       }
-     },
-     "result": "won",
-     "score": "1-3"
+     }
     },
     {
      "fixtureId": 564792,
@@ -1706,6 +1671,8 @@
       "odd": null,
       "at": "2026-12-19T16:07:15.948Z"
      },
+     "result": "won",
+     "score": "1-3",
      "ctx": {
       "match": "Osasuna v Villarreal",
       "league": "La Liga",
@@ -1721,9 +1688,7 @@
         "shortName": "Villarreal"
        }
       }
-     },
-     "result": "won",
-     "score": "1-3"
+     }
     },
     {
      "fixtureId": 560700,
@@ -1745,6 +1710,8 @@
       "odd": null,
       "at": "2026-12-19T16:07:15.948Z"
      },
+     "result": "won",
+     "score": "2-1",
      "ctx": {
       "match": "Liverpool v Tottenham",
       "league": "Premier League",
@@ -1760,9 +1727,7 @@
         "shortName": "Tottenham"
        }
       }
-     },
-     "result": "won",
-     "score": "2-1"
+     }
     },
     {
      "fixtureId": 558793,
@@ -1784,6 +1749,8 @@
       "odd": null,
       "at": "2026-12-19T16:07:15.948Z"
      },
+     "result": "won",
+     "score": "1-2",
      "ctx": {
       "match": "Sittard v Sparta",
       "league": "Eredivisie",
@@ -1799,9 +1766,7 @@
         "shortName": "Sparta"
        }
       }
-     },
-     "result": "won",
-     "score": "1-2"
+     }
     },
     {
      "fixtureId": 558481,
@@ -1823,6 +1788,8 @@
       "odd": null,
       "at": "2026-12-19T18:07:17.634Z"
      },
+     "result": "lost",
+     "score": "0-3",
      "ctx": {
       "match": "Roma v Juventus",
       "league": "Serie A",
@@ -1838,9 +1805,7 @@
         "shortName": "Juventus"
        }
       }
-     },
-     "result": "lost",
-     "score": "0-3"
+     }
     },
     {
      "fixtureId": 564793,
@@ -1861,6 +1826,8 @@
       "odd": null,
       "at": "2026-12-19T18:07:17.634Z"
      },
+     "result": "won",
+     "score": "3-0",
      "ctx": {
       "match": "Barça v Real Sociedad",
       "league": "La Liga",
@@ -1876,9 +1843,7 @@
         "shortName": "Real Sociedad"
        }
       }
-     },
-     "result": "won",
-     "score": "3-0"
+     }
     },
     {
      "fixtureId": 558799,
@@ -1900,6 +1865,8 @@
       "odd": null,
       "at": "2026-12-19T18:07:17.634Z"
      },
+     "result": "lost",
+     "score": "0-0",
      "ctx": {
       "match": "Utrecht v Heerenveen",
       "league": "Eredivisie",
@@ -1915,9 +1882,7 @@
         "shortName": "Heerenveen"
        }
       }
-     },
-     "result": "lost",
-     "score": "0-0"
+     }
     },
     {
      "fixtureId": 567391,
@@ -1939,6 +1904,8 @@
       "odd": null,
       "at": "2026-12-19T18:07:17.634Z"
      },
+     "result": "won",
+     "score": "1-1",
      "ctx": {
       "match": "Arouca v Casa Pia",
       "league": "Primeira Liga",
@@ -1954,9 +1921,7 @@
         "shortName": "Casa Pia"
        }
       }
-     },
-     "result": "won",
-     "score": "1-1"
+     }
     }
    ],
    "totalOdds": 20.64,
