@@ -26,6 +26,11 @@
      "p": 0.8583842711725562,
      "edge": -0.02144193086328594,
      "gap": 0.12558392377543992,
+     "close": {
+      "fair": 0.8388,
+      "odd": null,
+      "at": "2026-12-20T12:07:17.508Z"
+     },
      "ctx": {
       "match": "Cambuur v Groningen",
       "league": "Eredivisie",
@@ -41,11 +46,6 @@
         "shortName": "Groningen"
        }
       }
-     },
-     "close": {
-      "fair": 0.8388,
-      "odd": null,
-      "at": "2026-12-20T12:07:17.508Z"
      }
     },
     {
@@ -63,6 +63,11 @@
      "p": 0.8626214179136404,
      "edge": -0.02523779775758639,
      "gap": 0.07768368230512368,
+     "close": {
+      "fair": 0.8262,
+      "odd": null,
+      "at": "2026-12-20T12:07:17.508Z"
+     },
      "ctx": {
       "match": "Freiburg v Stuttgart",
       "league": "Bundesliga",
@@ -78,11 +83,6 @@
         "shortName": "Stuttgart"
        }
       }
-     },
-     "close": {
-      "fair": 0.8262,
-      "odd": null,
-      "at": "2026-12-20T12:07:17.508Z"
      }
     },
     {
@@ -141,6 +141,11 @@
      "p": 0.8203884416254072,
      "edge": -0.023737754465765426,
      "gap": 0.10955716367156665,
+     "close": {
+      "fair": 0.793,
+      "odd": null,
+      "at": "2026-12-20T12:07:17.508Z"
+     },
      "ctx": {
       "match": "Feyenoord v Twente",
       "league": "Eredivisie",
@@ -170,11 +175,6 @@
        "xG bookies 1.96–1.56, model 1.40–2.30",
        "Feyenoord home: 15-9 in 7; Twente away: 21-8 in 8"
       ]
-     },
-     "close": {
-      "fair": 0.793,
-      "odd": null,
-      "at": "2026-12-20T12:07:17.508Z"
      }
     },
     {
@@ -222,6 +222,11 @@
        "Go Ahead home: 17-11 in 7; Ajax away: 21-7 in 7",
        "Ajax title race"
       ]
+     },
+     "close": {
+      "fair": 0.8283,
+      "odd": null,
+      "at": "2026-12-20T14:07:19.820Z"
      }
     },
     {
@@ -268,6 +273,11 @@
        "Arsenal home: 16-5 in 7; Man United away: 6-16 in 8",
        "Arsenal title race; Man United in relegation zone"
       ]
+     },
+     "close": {
+      "fair": 0.8286,
+      "odd": null,
+      "at": "2026-12-20T14:07:19.820Z"
      }
     }
    ],
@@ -530,9 +540,9 @@
   },
   "clv": {
    "mean": 0.002,
-   "t": 1.18,
-   "n": 32,
-   "positiveShare": 0.63
+   "t": 1.6,
+   "n": 34,
+   "positiveShare": 0.65
   },
   "calibration": [
    {
