@@ -115,6 +115,11 @@
         "shortName": "Elche"
        }
       }
+     },
+     "close": {
+      "fair": 0.787,
+      "odd": null,
+      "at": "2026-12-20T16:07:17.663Z"
      }
     }
    ],
@@ -192,6 +197,11 @@
      "p": 0.8289603962782783,
      "edge": 0.03620049534784786,
      "gap": 0.05464170013901293,
+     "close": {
+      "fair": 0.8283,
+      "odd": null,
+      "at": "2026-12-20T14:07:19.820Z"
+     },
      "ctx": {
       "match": "Go Ahead v Ajax",
       "league": "Eredivisie",
@@ -222,11 +232,6 @@
        "Go Ahead home: 17-11 in 7; Ajax away: 21-7 in 7",
        "Ajax title race"
       ]
-     },
-     "close": {
-      "fair": 0.8283,
-      "odd": null,
-      "at": "2026-12-20T14:07:19.820Z"
      }
     },
     {
@@ -243,6 +248,11 @@
      "p": 0.8394240958195525,
      "edge": -0.034662289807514735,
      "gap": 0.04026170259034978,
+     "close": {
+      "fair": 0.8286,
+      "odd": null,
+      "at": "2026-12-20T14:07:19.820Z"
+     },
      "ctx": {
       "match": "Arsenal v Man United",
       "league": "Premier League",
@@ -273,11 +283,6 @@
        "Arsenal home: 16-5 in 7; Man United away: 6-16 in 8",
        "Arsenal title race; Man United in relegation zone"
       ]
-     },
-     "close": {
-      "fair": 0.8286,
-      "odd": null,
-      "at": "2026-12-20T14:07:19.820Z"
      }
     }
    ],
@@ -540,9 +545,9 @@
   },
   "clv": {
    "mean": 0.002,
-   "t": 1.6,
-   "n": 34,
-   "positiveShare": 0.65
+   "t": 1.58,
+   "n": 35,
+   "positiveShare": 0.63
   },
   "calibration": [
    {
