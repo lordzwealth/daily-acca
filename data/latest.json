@@ -31,7 +31,6 @@
       "league": "Primeira Liga",
       "comp": "PPL",
       "kickoff": "2026-12-21T18:45:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Rio Ave FC",
@@ -41,22 +40,12 @@
         "name": "Sport Lisboa e Benfica",
         "shortName": "SL Benfica"
        }
-      },
-      "xg": [
-       0.76,
-       4.47
-      ],
-      "marketXg": [
-       0.72,
-       3.19
-      ],
-      "books": 20,
-      "why": [
-       "15th (LLDDW) v 2nd (WWWWW)",
-       "xG bookies 0.72–3.19, model 0.76–4.47",
-       "Rio Ave home: 8-18 in 7; SL Benfica away: 24-6 in 7",
-       "Rio Ave relegation battle; SL Benfica title race"
-      ]
+      }
+     },
+     "close": {
+      "fair": 0.853,
+      "odd": null,
+      "at": "2026-12-21T18:07:19.376Z"
      }
     },
     {
@@ -79,7 +68,6 @@
       "league": "Premier League",
       "comp": "PL",
       "kickoff": "2026-12-21T20:00:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Chelsea FC",
@@ -89,21 +77,12 @@
         "name": "Aston Villa FC",
         "shortName": "Aston Villa"
        }
-      },
-      "xg": [
-       2.3,
-       2.45
-      ],
-      "marketXg": [
-       1.84,
-       1.43
-      ],
-      "books": 25,
-      "why": [
-       "9th (LLWWD) v 11th (DDWDW)",
-       "xG bookies 1.84–1.43, model 2.30–2.45",
-       "Chelsea home: 19-13 in 8; Aston Villa away: 16-12 in 7"
-      ]
+      }
+     },
+     "close": {
+      "fair": 0.7481,
+      "odd": null,
+      "at": "2026-12-21T18:07:19.376Z"
      }
     },
     {
@@ -126,7 +105,6 @@
       "league": "Primeira Liga",
       "comp": "PPL",
       "kickoff": "2026-12-21T20:45:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "FC Famalicão",
@@ -136,22 +114,7 @@
         "name": "FC Porto",
         "shortName": "Porto"
        }
-      },
-      "xg": [
-       0.79,
-       2.32
-      ],
-      "marketXg": [
-       0.72,
-       2.03
-      ],
-      "books": 20,
-      "why": [
-       "10th (LWLWD) v 1st (WWWDW)",
-       "xG bookies 0.72–2.03, model 0.79–2.32",
-       "Famalicão home: 7-8 in 6; Porto away: 16-5 in 7",
-       "Famalicão relegation battle; Porto title race"
-      ]
+      }
      }
     }
    ],
@@ -163,6 +126,7 @@
   }
  ],
  "lottery": null,
+ "notice": null,
  "topLegs": [
   {
    "fixtureId": 567383,
@@ -373,7 +337,6 @@
    "kickoff": "2026-12-21T20:00:00Z"
   }
  ],
- "notice": null,
  "stats": {
   "settled": 21,
   "won": 12,
@@ -396,10 +359,10 @@
    "n": 118
   },
   "clv": {
-   "mean": 0.002,
-   "t": 1.58,
-   "n": 35,
-   "positiveShare": 0.63
+   "mean": 0.003,
+   "t": 1.64,
+   "n": 37,
+   "positiveShare": 0.62
   },
   "calibration": [
    {
@@ -462,6 +425,8 @@
        "odd": null,
        "at": "2026-12-20T12:07:17.508Z"
       },
+      "result": "won",
+      "score": "1-2",
       "ctx": {
        "match": "Cambuur v Groningen",
        "league": "Eredivisie",
@@ -477,9 +442,7 @@
          "shortName": "Groningen"
         }
        }
-      },
-      "result": "won",
-      "score": "1-2"
+      }
      },
      {
       "fixtureId": 565897,
@@ -501,6 +464,8 @@
        "odd": null,
        "at": "2026-12-20T12:07:17.508Z"
       },
+      "result": "won",
+      "score": "2-1",
       "ctx": {
        "match": "Freiburg v Stuttgart",
        "league": "Bundesliga",
@@ -516,9 +481,7 @@
          "shortName": "Stuttgart"
         }
        }
-      },
-      "result": "won",
-      "score": "2-1"
+      }
      },
      {
       "fixtureId": 564790,
@@ -540,6 +503,8 @@
        "odd": null,
        "at": "2026-12-20T16:07:17.663Z"
       },
+      "result": "won",
+      "score": "2-0",
       "ctx": {
        "match": "Alavés v Elche",
        "league": "La Liga",
@@ -555,9 +520,7 @@
          "shortName": "Elche"
         }
        }
-      },
-      "result": "won",
-      "score": "2-0"
+      }
      }
     ],
     "totalOdds": 1.7,
@@ -588,6 +551,8 @@
        "odd": null,
        "at": "2026-12-20T12:07:17.508Z"
       },
+      "result": "won",
+      "score": "1-4",
       "ctx": {
        "match": "Feyenoord v Twente",
        "league": "Eredivisie",
@@ -617,9 +582,7 @@
         "xG bookies 1.96–1.56, model 1.40–2.30",
         "Feyenoord home: 15-9 in 7; Twente away: 21-8 in 8"
        ]
-      },
-      "result": "won",
-      "score": "1-4"
+      }
      },
      {
       "fixtureId": 558796,
@@ -641,6 +604,8 @@
        "odd": null,
        "at": "2026-12-20T14:07:19.820Z"
       },
+      "result": "void",
+      "score": "0-0",
       "ctx": {
        "match": "Go Ahead v Ajax",
        "league": "Eredivisie",
@@ -671,9 +636,7 @@
         "Go Ahead home: 17-11 in 7; Ajax away: 21-7 in 7",
         "Ajax title race"
        ]
-      },
-      "result": "void",
-      "score": "0-0"
+      }
      },
      {
       "fixtureId": 560699,
@@ -694,6 +657,8 @@
        "odd": null,
        "at": "2026-12-20T14:07:19.820Z"
       },
+      "result": "won",
+      "score": "3-2",
       "ctx": {
        "match": "Arsenal v Man United",
        "league": "Premier League",
@@ -724,9 +689,7 @@
         "Arsenal home: 16-5 in 7; Man United away: 6-16 in 8",
         "Arsenal title race; Man United in relegation zone"
        ]
-      },
-      "result": "won",
-      "score": "3-2"
+      }
      }
     ],
     "totalOdds": 1.71,
