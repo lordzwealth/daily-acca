@@ -26,6 +26,11 @@
      "p": 0.8570779595942086,
      "edge": -0.02293112606260228,
      "gap": 0.10995470107544214,
+     "close": {
+      "fair": 0.853,
+      "odd": null,
+      "at": "2026-12-21T18:07:19.376Z"
+     },
      "ctx": {
       "match": "Rio Ave v SL Benfica",
       "league": "Primeira Liga",
@@ -41,11 +46,6 @@
         "shortName": "SL Benfica"
        }
       }
-     },
-     "close": {
-      "fair": 0.853,
-      "odd": null,
-      "at": "2026-12-21T18:07:19.376Z"
      }
     },
     {
@@ -63,6 +63,11 @@
      "p": 0.7898715581439197,
      "edge": -0.020559267901539502,
      "gap": 0.11166429068282857,
+     "close": {
+      "fair": 0.7481,
+      "odd": null,
+      "at": "2026-12-21T18:07:19.376Z"
+     },
      "ctx": {
       "match": "Chelsea v Aston Villa",
       "league": "Premier League",
@@ -78,11 +83,6 @@
         "shortName": "Aston Villa"
        }
       }
-     },
-     "close": {
-      "fair": 0.7481,
-      "odd": null,
-      "at": "2026-12-21T18:07:19.376Z"
      }
     },
     {
@@ -115,6 +115,11 @@
         "shortName": "Porto"
        }
       }
+     },
+     "close": {
+      "fair": 0.7963,
+      "odd": null,
+      "at": "2026-12-21T20:07:15.677Z"
      }
     }
    ],
@@ -360,9 +365,9 @@
   },
   "clv": {
    "mean": 0.003,
-   "t": 1.64,
-   "n": 37,
-   "positiveShare": 0.62
+   "t": 1.94,
+   "n": 38,
+   "positiveShare": 0.63
   },
   "calibration": [
    {
