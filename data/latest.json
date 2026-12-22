@@ -1,367 +1,95 @@
 {
- "date": "2026-12-21",
- "generatedAt": "2026-12-21T05:05:45.126Z",
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T05:05:30.238Z",
  "requests": {
-  "footballData": 5,
-  "odds": 3,
-  "oddsCreditsLeft": 252
+  "footballData": 3,
+  "odds": 1,
+  "oddsCreditsLeft": 244
  },
- "scanned": 4,
- "analysed": 4,
- "slips": [
-  {
-   "legs": [
-    {
-     "fixtureId": 567383,
-     "label": "SL Benfica over 1.5 goals",
-     "settle": {
-      "kind": "away_ou",
-      "side": "over",
-      "line": 1.5
-     },
-     "fair": 0.8270779595942086,
-     "model": 0.9370326606696507,
-     "odd": 1.14,
-     "estimated": true,
-     "p": 0.8570779595942086,
-     "edge": -0.02293112606260228,
-     "gap": 0.10995470107544214,
-     "close": {
-      "fair": 0.853,
-      "odd": null,
-      "at": "2026-12-21T18:07:19.376Z"
-     },
-     "ctx": {
-      "match": "Rio Ave v SL Benfica",
-      "league": "Primeira Liga",
-      "comp": "PPL",
-      "kickoff": "2026-12-21T18:45:00Z",
-      "teams": {
-       "home": {
-        "name": "Rio Ave FC",
-        "shortName": "Rio Ave"
-       },
-       "away": {
-        "name": "Sport Lisboa e Benfica",
-        "shortName": "SL Benfica"
-       }
-      }
-     }
-    },
-    {
-     "fixtureId": 560701,
-     "label": "Over 0.5 first-half goals",
-     "settle": {
-      "kind": "fh_ou",
-      "side": "over",
-      "line": 0.5
-     },
-     "fair": 0.7598715581439197,
-     "model": 0.8715358488267483,
-     "odd": 1.24,
-     "estimated": true,
-     "p": 0.7898715581439197,
-     "edge": -0.020559267901539502,
-     "gap": 0.11166429068282857,
-     "close": {
-      "fair": 0.7481,
-      "odd": null,
-      "at": "2026-12-21T18:07:19.376Z"
-     },
-     "ctx": {
-      "match": "Chelsea v Aston Villa",
-      "league": "Premier League",
-      "comp": "PL",
-      "kickoff": "2026-12-21T20:00:00Z",
-      "teams": {
-       "home": {
-        "name": "Chelsea FC",
-        "shortName": "Chelsea"
-       },
-       "away": {
-        "name": "Aston Villa FC",
-        "shortName": "Aston Villa"
-       }
-      }
-     }
-    },
-    {
-     "fixtureId": 567387,
-     "label": "Over 1.5 goals",
-     "settle": {
-      "kind": "ou",
-      "side": "over",
-      "line": 1.5
-     },
-     "fair": 0.7677766852058028,
-     "model": 0.8225948678207295,
-     "odd": 1.23,
-     "estimated": true,
-     "p": 0.7897039582517735,
-     "edge": -0.028664131350318534,
-     "gap": 0.05481818261492677,
-     "ctx": {
-      "match": "Famalicão v Porto",
-      "league": "Primeira Liga",
-      "comp": "PPL",
-      "kickoff": "2026-12-21T20:45:00Z",
-      "teams": {
-       "home": {
-        "name": "FC Famalicão",
-        "shortName": "Famalicão"
-       },
-       "away": {
-        "name": "FC Porto",
-        "shortName": "Porto"
-       }
-      }
-     },
-     "close": {
-      "fair": 0.7963,
-      "odd": null,
-      "at": "2026-12-21T20:07:15.677Z"
-     }
-    }
-   ],
-   "totalOdds": 1.74,
-   "prob": 0.535,
-   "ev": -0.07,
-   "result": "pending",
-   "paidOdds": null
-  }
- ],
+ "scanned": 2,
+ "analysed": 2,
+ "slips": [],
  "lottery": null,
- "notice": null,
  "topLegs": [
   {
-   "fixtureId": 567383,
-   "label": "Over 0.5 first-half goals",
-   "settle": {
-    "kind": "fh_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.8216257152269664,
-   "model": 0.8998038799409371,
-   "odd": 1.15,
-   "estimated": true,
-   "p": 0.8516257152269664,
-   "edge": -0.02063042748898869,
-   "gap": 0.07817816471397077,
-   "match": "Rio Ave v SL Benfica",
-   "league": "Primeira Liga",
-   "kickoff": "2026-12-21T18:45:00Z"
-  },
-  {
-   "fixtureId": 567383,
-   "label": "SL Benfica over 1.5 goals",
-   "settle": {
-    "kind": "away_ou",
-    "side": "over",
-    "line": 1.5
-   },
-   "fair": 0.8270779595942086,
-   "model": 0.9370326606696507,
-   "odd": 1.14,
-   "estimated": true,
-   "p": 0.8570779595942086,
-   "edge": -0.02293112606260228,
-   "gap": 0.10995470107544214,
-   "match": "Rio Ave v SL Benfica",
-   "league": "Primeira Liga",
-   "kickoff": "2026-12-21T18:45:00Z"
-  },
-  {
-   "fixtureId": 567387,
-   "label": "Famalicão or Porto (no draw)",
-   "settle": {
-    "kind": "dc",
-    "side": "ha"
-   },
-   "fair": 0.7937055399870662,
-   "model": 0.8146519706892734,
-   "odd": 1.19,
-   "estimated": true,
-   "p": 0.8020841122679491,
-   "edge": -0.045519906401140675,
-   "gap": 0.020946430702207253,
-   "match": "Famalicão v Porto",
-   "league": "Primeira Liga",
-   "kickoff": "2026-12-21T20:45:00Z"
-  },
-  {
-   "fixtureId": 567387,
-   "label": "Over 1.5 goals",
-   "settle": {
-    "kind": "ou",
-    "side": "over",
-    "line": 1.5
-   },
-   "fair": 0.7677766852058028,
-   "model": 0.8225948678207295,
-   "odd": 1.23,
-   "estimated": true,
-   "p": 0.7897039582517735,
-   "edge": -0.028664131350318534,
-   "gap": 0.05481818261492677,
-   "match": "Famalicão v Porto",
-   "league": "Primeira Liga",
-   "kickoff": "2026-12-21T20:45:00Z"
-  },
-  {
-   "fixtureId": 564788,
-   "label": "Over 1.5 goals",
-   "settle": {
-    "kind": "ou",
-    "side": "over",
-    "line": 1.5
-   },
-   "fair": 0.8094836111876615,
-   "model": 0.7949477382001404,
-   "odd": 1.17,
-   "estimated": true,
-   "p": 0.8036692619926531,
-   "edge": -0.05970696346859594,
-   "gap": -0.014535872987521126,
-   "match": "Athletic v Real Betis",
-   "league": "La Liga",
-   "kickoff": "2026-12-21T20:00:00Z"
-  },
-  {
-   "fixtureId": 564788,
+   "fixtureId": 567384,
    "label": "Under 4.5 goals",
    "settle": {
     "kind": "ou",
     "side": "under",
     "line": 4.5
    },
-   "fair": 0.8152656865052407,
-   "model": 0.831286007049671,
-   "odd": 1.16,
+   "fair": 0.8236055463420511,
+   "model": 0.8608891542952063,
+   "odd": 1.15,
    "estimated": true,
-   "p": 0.8216738147230128,
-   "edge": -0.04685837492130518,
-   "gap": 0.016020320544430366,
-   "match": "Athletic v Real Betis",
-   "league": "La Liga",
-   "kickoff": "2026-12-21T20:00:00Z"
+   "p": 0.8385189895233132,
+   "edge": -0.03570316204818991,
+   "gap": 0.03728360795315522,
+   "match": "Braga v Acad. Viseu",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-22T18:45:00Z"
   },
   {
-   "fixtureId": 564788,
-   "label": "Athletic over 0.5 goals",
-   "settle": {
-    "kind": "home_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.8326214179136402,
-   "model": 0.8099193745782393,
-   "odd": 1.13,
-   "estimated": true,
-   "p": 0.8235406005794799,
-   "edge": -0.06939912134518789,
-   "gap": -0.022702043335400934,
-   "match": "Athletic v Real Betis",
-   "league": "La Liga",
-   "kickoff": "2026-12-21T20:00:00Z"
-  },
-  {
-   "fixtureId": 560701,
-   "label": "Over 1.5 goals",
-   "settle": {
-    "kind": "ou",
-    "side": "over",
-    "line": 1.5
-   },
-   "fair": 0.8447987100279007,
-   "model": 0.9543332294832337,
-   "odd": 1.12,
-   "estimated": true,
-   "p": 0.8747987100279008,
-   "edge": -0.02022544476875099,
-   "gap": 0.10953451945533299,
-   "match": "Chelsea v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-21T20:00:00Z"
-  },
-  {
-   "fixtureId": 560701,
+   "fixtureId": 567385,
    "label": "Over 0.5 first-half goals",
    "settle": {
     "kind": "fh_ou",
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.7598715581439197,
-   "model": 0.8715358488267483,
-   "odd": 1.24,
+   "fair": 0.7940401706949698,
+   "model": 0.7989584868201293,
+   "odd": 1.19,
    "estimated": true,
-   "p": 0.7898715581439197,
-   "edge": -0.020559267901539502,
-   "gap": 0.11166429068282857,
-   "match": "Chelsea v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-21T20:00:00Z"
+   "p": 0.7960074971450336,
+   "edge": -0.05275107839741,
+   "gap": 0.004918316125159472,
+   "match": "Sporting CP v Estoril Praia",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-22T20:45:00Z"
   },
   {
-   "fixtureId": 560701,
-   "label": "Chelsea over 0.5 goals",
+   "fixtureId": 567385,
+   "label": "Sporting CP over 1.5 goals",
    "settle": {
     "kind": "home_ou",
     "side": "over",
-    "line": 0.5
+    "line": 1.5
    },
-   "fair": 0.8407844304105234,
-   "model": 0.9001465669772695,
-   "odd": 1.12,
+   "fair": 0.7731043300131213,
+   "model": 0.8045819356412215,
+   "odd": 1.22,
    "estimated": true,
-   "p": 0.8645292850372218,
-   "edge": -0.03172720075831148,
-   "gap": 0.05936213656674605,
-   "match": "Chelsea v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-21T20:00:00Z"
-  },
-  {
-   "fixtureId": 560701,
-   "label": "Aston Villa over 0.5 goals",
-   "settle": {
-    "kind": "away_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.759491455996251,
-   "model": 0.9137589639387207,
-   "odd": 1.24,
-   "estimated": true,
-   "p": 0.789491455996251,
-   "edge": -0.02103059456464873,
-   "gap": 0.15426750794246968,
-   "match": "Chelsea v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-21T20:00:00Z"
+   "p": 0.7856953722643614,
+   "edge": -0.04145164583747918,
+   "gap": 0.0314776056281002,
+   "match": "Sporting CP v Estoril Praia",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-22T20:45:00Z"
   }
  ],
+ "notice": null,
  "stats": {
-  "settled": 21,
-  "won": 12,
-  "hitRate": 0.5714285714285714,
-  "expectedWins": 12.21,
-  "profitUnits": -1.1,
-  "roi": -0.052380952380952396,
-  "streak": 1
+  "settled": 22,
+  "won": 13,
+  "hitRate": 0.5909090909090909,
+  "expectedWins": 12.74,
+  "profitUnits": -0.36,
+  "roi": -0.01636363636363638,
+  "streak": 2
  },
  "metrics": {
-  "legsSettled": 118,
+  "legsSettled": 121,
   "brier": {
-   "ours": 0.1599,
-   "bookmakers": 0.1578,
-   "skill": -0.013
+   "ours": 0.1568,
+   "bookmakers": 0.1551,
+   "skill": -0.011
   },
   "edgeOverPrice": {
-   "mean": -0.013,
-   "t": -0.36,
-   "n": 118
+   "mean": -0.008,
+   "t": -0.21,
+   "n": 121
   },
   "clv": {
    "mean": 0.003,
@@ -372,7 +100,7 @@
   "calibration": [
    {
     "range": "70–80%",
-    "n": 8,
+    "n": 10,
     "predicted": 0.79,
     "actual": 1
    },
@@ -384,9 +112,9 @@
    },
    {
     "range": "85–90%",
-    "n": 42,
+    "n": 43,
     "predicted": 0.866,
-    "actual": 0.786
+    "actual": 0.791
    },
    {
     "range": "90–100%",
@@ -406,302 +134,133 @@
   }
  },
  "yesterday": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "slips": [
    {
     "legs": [
      {
-      "fixtureId": 558792,
-      "label": "Groningen over 0.5 goals",
+      "fixtureId": 567383,
+      "label": "SL Benfica over 1.5 goals",
       "settle": {
        "kind": "away_ou",
        "side": "over",
-       "line": 0.5
+       "line": 1.5
       },
-      "fair": 0.8283842711725562,
-      "model": 0.9539681949479961,
+      "fair": 0.8270779595942086,
+      "model": 0.9370326606696507,
       "odd": 1.14,
       "estimated": true,
-      "p": 0.8583842711725562,
-      "edge": -0.02144193086328594,
-      "gap": 0.12558392377543992,
+      "p": 0.8570779595942086,
+      "edge": -0.02293112606260228,
+      "gap": 0.10995470107544214,
       "close": {
-       "fair": 0.8388,
+       "fair": 0.853,
        "odd": null,
-       "at": "2026-12-20T12:07:17.508Z"
+       "at": "2026-12-21T18:07:19.376Z"
       },
-      "result": "won",
-      "score": "1-2",
       "ctx": {
-       "match": "Cambuur v Groningen",
-       "league": "Eredivisie",
-       "comp": "DED",
-       "kickoff": "2026-12-20T13:30:00Z",
+       "match": "Rio Ave v SL Benfica",
+       "league": "Primeira Liga",
+       "comp": "PPL",
+       "kickoff": "2026-12-21T18:45:00Z",
        "teams": {
         "home": {
-         "name": "SC Cambuur-Leeuwarden",
-         "shortName": "Cambuur"
+         "name": "Rio Ave FC",
+         "shortName": "Rio Ave"
         },
         "away": {
-         "name": "FC Groningen",
-         "shortName": "Groningen"
+         "name": "Sport Lisboa e Benfica",
+         "shortName": "SL Benfica"
         }
        }
-      }
+      },
+      "result": "won",
+      "score": "2-5"
      },
      {
-      "fixtureId": 565897,
-      "label": "Freiburg over 0.5 goals",
+      "fixtureId": 560701,
+      "label": "Over 0.5 first-half goals",
       "settle": {
-       "kind": "home_ou",
+       "kind": "fh_ou",
        "side": "over",
        "line": 0.5
       },
-      "fair": 0.8326214179136404,
-      "model": 0.9103051002187641,
-      "odd": 1.13,
+      "fair": 0.7598715581439197,
+      "model": 0.8715358488267483,
+      "odd": 1.24,
       "estimated": true,
-      "p": 0.8626214179136404,
-      "edge": -0.02523779775758639,
-      "gap": 0.07768368230512368,
+      "p": 0.7898715581439197,
+      "edge": -0.020559267901539502,
+      "gap": 0.11166429068282857,
       "close": {
-       "fair": 0.8262,
+       "fair": 0.7481,
        "odd": null,
-       "at": "2026-12-20T12:07:17.508Z"
+       "at": "2026-12-21T18:07:19.376Z"
       },
-      "result": "won",
-      "score": "2-1",
       "ctx": {
-       "match": "Freiburg v Stuttgart",
-       "league": "Bundesliga",
-       "comp": "BL1",
-       "kickoff": "2026-12-20T14:30:00Z",
-       "teams": {
-        "home": {
-         "name": "SC Freiburg",
-         "shortName": "Freiburg"
-        },
-        "away": {
-         "name": "VfB Stuttgart",
-         "shortName": "Stuttgart"
-        }
-       }
-      }
-     },
-     {
-      "fixtureId": 564790,
-      "label": "Alavés draw no bet",
-      "settle": {
-       "kind": "dnb",
-       "side": "home"
-      },
-      "fair": 0.7876106194690264,
-      "model": 0.7698974269962437,
-      "odd": 1.32,
-      "estimated": true,
-      "note": "refund if draw",
-      "p": 0.7805253424799135,
-      "edge": 0.030293452073485883,
-      "gap": -0.01771319247278269,
-      "close": {
-       "fair": 0.787,
-       "odd": null,
-       "at": "2026-12-20T16:07:17.663Z"
-      },
-      "result": "won",
-      "score": "2-0",
-      "ctx": {
-       "match": "Alavés v Elche",
-       "league": "La Liga",
-       "comp": "PD",
-       "kickoff": "2026-12-20T17:30:00Z",
-       "teams": {
-        "home": {
-         "name": "Deportivo Alavés",
-         "shortName": "Alavés"
-        },
-        "away": {
-         "name": "Elche CF",
-         "shortName": "Elche"
-        }
-       }
-      }
-     }
-    ],
-    "totalOdds": 1.7,
-    "prob": 0.578,
-    "ev": -0.017,
-    "result": "won",
-    "paidOdds": 1.7
-   },
-   {
-    "legs": [
-     {
-      "fixtureId": 558797,
-      "label": "Twente over 0.5 goals",
-      "settle": {
-       "kind": "away_ou",
-       "side": "over",
-       "line": 0.5
-      },
-      "fair": 0.7903884416254072,
-      "model": 0.8999456052969739,
-      "odd": 1.19,
-      "estimated": true,
-      "p": 0.8203884416254072,
-      "edge": -0.023737754465765426,
-      "gap": 0.10955716367156665,
-      "close": {
-       "fair": 0.793,
-       "odd": null,
-       "at": "2026-12-20T12:07:17.508Z"
-      },
-      "result": "won",
-      "score": "1-4",
-      "ctx": {
-       "match": "Feyenoord v Twente",
-       "league": "Eredivisie",
-       "comp": "DED",
-       "kickoff": "2026-12-20T13:30:00Z",
-       "teams": {
-        "home": {
-         "name": "Feyenoord Rotterdam",
-         "shortName": "Feyenoord"
-        },
-        "away": {
-         "name": "FC Twente '65",
-         "shortName": "Twente"
-        }
-       },
-       "referee": null,
-       "xg": [
-        1.4,
-        2.3
-       ],
-       "marketXg": [
-        1.96,
-        1.56
-       ],
-       "why": [
-        "6th (LLDLL) v 4th (WDWWL)",
-        "xG bookies 1.96–1.56, model 1.40–2.30",
-        "Feyenoord home: 15-9 in 7; Twente away: 21-8 in 8"
-       ]
-      }
-     },
-     {
-      "fixtureId": 558796,
-      "label": "Ajax draw no bet",
-      "settle": {
-       "kind": "dnb",
-       "side": "away"
-      },
-      "fair": 0.8071037162226731,
-      "model": 0.861745416361686,
-      "odd": 1.25,
-      "estimated": true,
-      "note": "refund if draw",
-      "p": 0.8289603962782783,
-      "edge": 0.03620049534784786,
-      "gap": 0.05464170013901293,
-      "close": {
-       "fair": 0.8283,
-       "odd": null,
-       "at": "2026-12-20T14:07:19.820Z"
-      },
-      "result": "void",
-      "score": "0-0",
-      "ctx": {
-       "match": "Go Ahead v Ajax",
-       "league": "Eredivisie",
-       "comp": "DED",
-       "kickoff": "2026-12-20T15:45:00Z",
-       "teams": {
-        "home": {
-         "name": "Go Ahead Eagles",
-         "shortName": "Go Ahead"
-        },
-        "away": {
-         "name": "AFC Ajax",
-         "shortName": "Ajax"
-        }
-       },
-       "referee": null,
-       "xg": [
-        1.15,
-        2.63
-       ],
-       "marketXg": [
-        1.29,
-        2.33
-       ],
-       "why": [
-        "10th (WLLWL) v 2nd (DWDWW)",
-        "xG bookies 1.29–2.33, model 1.15–2.63",
-        "Go Ahead home: 17-11 in 7; Ajax away: 21-7 in 7",
-        "Ajax title race"
-       ]
-      }
-     },
-     {
-      "fixtureId": 560699,
-      "label": "Arsenal or Man United (no draw)",
-      "settle": {
-       "kind": "dc",
-       "side": "ha"
-      },
-      "fair": 0.8233194147834126,
-      "model": 0.8635811173737624,
-      "odd": 1.15,
-      "estimated": true,
-      "p": 0.8394240958195525,
-      "edge": -0.034662289807514735,
-      "gap": 0.04026170259034978,
-      "close": {
-       "fair": 0.8286,
-       "odd": null,
-       "at": "2026-12-20T14:07:19.820Z"
-      },
-      "result": "won",
-      "score": "3-2",
-      "ctx": {
-       "match": "Arsenal v Man United",
+       "match": "Chelsea v Aston Villa",
        "league": "Premier League",
        "comp": "PL",
-       "kickoff": "2026-12-20T16:30:00Z",
+       "kickoff": "2026-12-21T20:00:00Z",
        "teams": {
         "home": {
-         "name": "Arsenal FC",
-         "shortName": "Arsenal"
+         "name": "Chelsea FC",
+         "shortName": "Chelsea"
         },
         "away": {
-         "name": "Manchester United FC",
-         "shortName": "Man United"
+         "name": "Aston Villa FC",
+         "shortName": "Aston Villa"
         }
-       },
-       "referee": null,
-       "xg": [
-        2.74,
-        0.66
-       ],
-       "marketXg": [
-        2.4,
-        0.95
-       ],
-       "why": [
-        "1st (DDDDW) v 19th (LLLWL)",
-        "xG bookies 2.40–0.95, model 2.74–0.66",
-        "Arsenal home: 16-5 in 7; Man United away: 6-16 in 8",
-        "Arsenal title race; Man United in relegation zone"
-       ]
-      }
+       }
+      },
+      "result": "won",
+      "score": "0-2"
+     },
+     {
+      "fixtureId": 567387,
+      "label": "Over 1.5 goals",
+      "settle": {
+       "kind": "ou",
+       "side": "over",
+       "line": 1.5
+      },
+      "fair": 0.7677766852058028,
+      "model": 0.8225948678207295,
+      "odd": 1.23,
+      "estimated": true,
+      "p": 0.7897039582517735,
+      "edge": -0.028664131350318534,
+      "gap": 0.05481818261492677,
+      "close": {
+       "fair": 0.7963,
+       "odd": null,
+       "at": "2026-12-21T20:07:15.677Z"
+      },
+      "ctx": {
+       "match": "Famalicão v Porto",
+       "league": "Primeira Liga",
+       "comp": "PPL",
+       "kickoff": "2026-12-21T20:45:00Z",
+       "teams": {
+        "home": {
+         "name": "FC Famalicão",
+         "shortName": "Famalicão"
+        },
+        "away": {
+         "name": "FC Porto",
+         "shortName": "Porto"
+        }
+       }
+      },
+      "result": "won",
+      "score": "3-4"
      }
     ],
-    "totalOdds": 1.71,
-    "prob": 0.571,
-    "ev": -0.023,
+    "totalOdds": 1.74,
+    "prob": 0.535,
+    "ev": -0.07,
     "result": "won",
-    "paidOdds": 1.37
+    "paidOdds": 1.74
    }
   ],
   "lottery": null
