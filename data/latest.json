@@ -1,75 +1,17 @@
 {
- "date": "2026-12-22",
- "generatedAt": "2026-12-22T05:05:30.238Z",
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T05:05:21.303Z",
  "requests": {
-  "footballData": 3,
-  "odds": 1,
-  "oddsCreditsLeft": 244
+  "footballData": 1,
+  "odds": 0,
+  "oddsCreditsLeft": null
  },
- "scanned": 2,
- "analysed": 2,
+ "scanned": 0,
+ "analysed": 0,
  "slips": [],
  "lottery": null,
- "topLegs": [
-  {
-   "fixtureId": 567384,
-   "label": "Under 4.5 goals",
-   "settle": {
-    "kind": "ou",
-    "side": "under",
-    "line": 4.5
-   },
-   "fair": 0.8236055463420511,
-   "model": 0.8608891542952063,
-   "odd": 1.15,
-   "estimated": true,
-   "p": 0.8385189895233132,
-   "edge": -0.03570316204818991,
-   "gap": 0.03728360795315522,
-   "match": "Braga v Acad. Viseu",
-   "league": "Primeira Liga",
-   "kickoff": "2026-12-22T18:45:00Z"
-  },
-  {
-   "fixtureId": 567385,
-   "label": "Over 0.5 first-half goals",
-   "settle": {
-    "kind": "fh_ou",
-    "side": "over",
-    "line": 0.5
-   },
-   "fair": 0.7940401706949698,
-   "model": 0.7989584868201293,
-   "odd": 1.19,
-   "estimated": true,
-   "p": 0.7960074971450336,
-   "edge": -0.05275107839741,
-   "gap": 0.004918316125159472,
-   "match": "Sporting CP v Estoril Praia",
-   "league": "Primeira Liga",
-   "kickoff": "2026-12-22T20:45:00Z"
-  },
-  {
-   "fixtureId": 567385,
-   "label": "Sporting CP over 1.5 goals",
-   "settle": {
-    "kind": "home_ou",
-    "side": "over",
-    "line": 1.5
-   },
-   "fair": 0.7731043300131213,
-   "model": 0.8045819356412215,
-   "odd": 1.22,
-   "estimated": true,
-   "p": 0.7856953722643614,
-   "edge": -0.04145164583747918,
-   "gap": 0.0314776056281002,
-   "match": "Sporting CP v Estoril Praia",
-   "league": "Primeira Liga",
-   "kickoff": "2026-12-22T20:45:00Z"
-  }
- ],
- "notice": null,
+ "topLegs": [],
+ "notice": "No matches in covered leagues today.",
  "stats": {
   "settled": 22,
   "won": 13,
@@ -134,135 +76,8 @@
   }
  },
  "yesterday": {
-  "date": "2026-12-21",
-  "slips": [
-   {
-    "legs": [
-     {
-      "fixtureId": 567383,
-      "label": "SL Benfica over 1.5 goals",
-      "settle": {
-       "kind": "away_ou",
-       "side": "over",
-       "line": 1.5
-      },
-      "fair": 0.8270779595942086,
-      "model": 0.9370326606696507,
-      "odd": 1.14,
-      "estimated": true,
-      "p": 0.8570779595942086,
-      "edge": -0.02293112606260228,
-      "gap": 0.10995470107544214,
-      "close": {
-       "fair": 0.853,
-       "odd": null,
-       "at": "2026-12-21T18:07:19.376Z"
-      },
-      "ctx": {
-       "match": "Rio Ave v SL Benfica",
-       "league": "Primeira Liga",
-       "comp": "PPL",
-       "kickoff": "2026-12-21T18:45:00Z",
-       "teams": {
-        "home": {
-         "name": "Rio Ave FC",
-         "shortName": "Rio Ave"
-        },
-        "away": {
-         "name": "Sport Lisboa e Benfica",
-         "shortName": "SL Benfica"
-        }
-       }
-      },
-      "result": "won",
-      "score": "2-5"
-     },
-     {
-      "fixtureId": 560701,
-      "label": "Over 0.5 first-half goals",
-      "settle": {
-       "kind": "fh_ou",
-       "side": "over",
-       "line": 0.5
-      },
-      "fair": 0.7598715581439197,
-      "model": 0.8715358488267483,
-      "odd": 1.24,
-      "estimated": true,
-      "p": 0.7898715581439197,
-      "edge": -0.020559267901539502,
-      "gap": 0.11166429068282857,
-      "close": {
-       "fair": 0.7481,
-       "odd": null,
-       "at": "2026-12-21T18:07:19.376Z"
-      },
-      "ctx": {
-       "match": "Chelsea v Aston Villa",
-       "league": "Premier League",
-       "comp": "PL",
-       "kickoff": "2026-12-21T20:00:00Z",
-       "teams": {
-        "home": {
-         "name": "Chelsea FC",
-         "shortName": "Chelsea"
-        },
-        "away": {
-         "name": "Aston Villa FC",
-         "shortName": "Aston Villa"
-        }
-       }
-      },
-      "result": "won",
-      "score": "0-2"
-     },
-     {
-      "fixtureId": 567387,
-      "label": "Over 1.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "over",
-       "line": 1.5
-      },
-      "fair": 0.7677766852058028,
-      "model": 0.8225948678207295,
-      "odd": 1.23,
-      "estimated": true,
-      "p": 0.7897039582517735,
-      "edge": -0.028664131350318534,
-      "gap": 0.05481818261492677,
-      "close": {
-       "fair": 0.7963,
-       "odd": null,
-       "at": "2026-12-21T20:07:15.677Z"
-      },
-      "ctx": {
-       "match": "Famalicão v Porto",
-       "league": "Primeira Liga",
-       "comp": "PPL",
-       "kickoff": "2026-12-21T20:45:00Z",
-       "teams": {
-        "home": {
-         "name": "FC Famalicão",
-         "shortName": "Famalicão"
-        },
-        "away": {
-         "name": "FC Porto",
-         "shortName": "Porto"
-        }
-       }
-      },
-      "result": "won",
-      "score": "3-4"
-     }
-    ],
-    "totalOdds": 1.74,
-    "prob": 0.535,
-    "ev": -0.07,
-    "result": "won",
-    "paidOdds": 1.74
-   }
-  ],
+  "date": "2026-12-22",
+  "slips": [],
   "lottery": null
  }
 }
