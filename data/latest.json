@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "generatedAt": "2026-12-23T05:05:21.303Z",
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T05:05:22.518Z",
  "requests": {
   "footballData": 1,
   "odds": 0,
@@ -76,7 +76,7 @@
   }
  },
  "yesterday": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "slips": [],
   "lottery": null
  }
