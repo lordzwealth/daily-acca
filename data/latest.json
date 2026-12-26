@@ -41,6 +41,11 @@
         "shortName": "Sunderland"
        }
       }
+     },
+     "close": {
+      "fair": 0.7905,
+      "odd": null,
+      "at": "2026-12-26T14:07:17.514Z"
      }
     },
     {
@@ -99,6 +104,11 @@
      "p": 0.8416090241537484,
      "edge": -0.023733531981651956,
      "gap": 0.10812922748444964,
+     "close": {
+      "fair": 0.8152,
+      "odd": null,
+      "at": "2026-12-26T10:07:20.740Z"
+     },
      "ctx": {
       "match": "Bolton v Burnley",
       "league": "Championship",
@@ -128,11 +138,6 @@
        "xG bookies 1.59–1.43, model 2.30–1.79",
        "Bolton home: 9-13 in 6; Burnley away: 8-14 in 6"
       ]
-     },
-     "close": {
-      "fair": 0.8152,
-      "odd": null,
-      "at": "2026-12-26T10:07:20.740Z"
      }
     },
     {
@@ -179,6 +184,11 @@
        "xG bookies 1.28–0.96, model 0.83–0.43",
        "Stoke home: 7-1 in 6; Wrexham away: 3-6 in 6"
       ]
+     },
+     "close": {
+      "fair": 0.8119,
+      "odd": null,
+      "at": "2026-12-26T14:07:17.514Z"
      }
     },
     {
@@ -226,6 +236,11 @@
        "Ipswich Town home: 8-12 in 7; Brentford away: 12-8 in 7",
        "Ipswich Town in relegation zone"
       ]
+     },
+     "close": {
+      "fair": 0.7912,
+      "odd": null,
+      "at": "2026-12-26T14:07:17.514Z"
      }
     }
    ],
@@ -488,9 +503,9 @@
   },
   "clv": {
    "mean": 0.003,
-   "t": 2,
-   "n": 39,
-   "positiveShare": 0.64
+   "t": 1.96,
+   "n": 42,
+   "positiveShare": 0.62
   },
   "calibration": [
    {
