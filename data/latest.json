@@ -31,7 +31,6 @@
       "league": "Premier League",
       "comp": "PL",
       "kickoff": "2026-12-26T15:00:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Everton FC",
@@ -41,22 +40,7 @@
         "name": "Sunderland AFC",
         "shortName": "Sunderland"
        }
-      },
-      "xg": [
-       1.66,
-       1
-      ],
-      "marketXg": [
-       1.51,
-       0.92
-      ],
-      "books": 25,
-      "why": [
-       "14th (DLDLL) v 16th (LLWDD)",
-       "xG bookies 1.51–0.92, model 1.66–1.00",
-       "Everton home: 11-8 in 7; Sunderland away: 8-15 in 8",
-       "Everton relegation battle; Sunderland relegation battle"
-      ]
+      }
      }
     },
     {
@@ -79,7 +63,6 @@
       "league": "Premier League",
       "comp": "PL",
       "kickoff": "2026-12-26T17:30:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Hull City AFC",
@@ -89,21 +72,7 @@
         "name": "Liverpool FC",
         "shortName": "Liverpool"
        }
-      },
-      "xg": [
-       1.24,
-       0.93
-      ],
-      "marketXg": [
-       1.05,
-       2.31
-      ],
-      "books": 25,
-      "why": [
-       "9th (WDWWL) v 4th (DWLDW)",
-       "xG bookies 1.05–2.31, model 1.24–0.93",
-       "Hull City home: 12-6 in 8; Liverpool away: 11-8 in 7"
-      ]
+      }
      }
     }
    ],
@@ -135,7 +104,6 @@
       "league": "Championship",
       "comp": "ELC",
       "kickoff": "2026-12-26T12:30:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Bolton Wanderers FC",
@@ -146,6 +114,7 @@
         "shortName": "Burnley"
        }
       },
+      "referee": null,
       "xg": [
        2.3,
        1.79
@@ -154,12 +123,16 @@
        1.59,
        1.43
       ],
-      "books": 22,
       "why": [
        "12th (WWWWL) v 20th (WDDLD)",
        "xG bookies 1.59–1.43, model 2.30–1.79",
        "Bolton home: 9-13 in 6; Burnley away: 8-14 in 6"
       ]
+     },
+     "close": {
+      "fair": 0.8152,
+      "odd": null,
+      "at": "2026-12-26T10:07:20.740Z"
      }
     },
     {
@@ -182,7 +155,6 @@
       "league": "Championship",
       "comp": "ELC",
       "kickoff": "2026-12-26T15:00:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Stoke City FC",
@@ -193,6 +165,7 @@
         "shortName": "Wrexham"
        }
       },
+      "referee": null,
       "xg": [
        0.83,
        0.43
@@ -201,7 +174,6 @@
        1.28,
        0.96
       ],
-      "books": 22,
       "why": [
        "5th (LWLWD) v 7th (WDWLW)",
        "xG bookies 1.28–0.96, model 0.83–0.43",
@@ -229,7 +201,6 @@
       "league": "Premier League",
       "comp": "PL",
       "kickoff": "2026-12-26T15:00:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Ipswich Town FC",
@@ -240,6 +211,7 @@
         "shortName": "Brentford"
        }
       },
+      "referee": null,
       "xg": [
        0.91,
        2.22
@@ -248,7 +220,6 @@
        1.1,
        2
       ],
-      "books": 25,
       "why": [
        "19th (DLLLL) v 6th (WDDWL)",
        "xG bookies 1.10–2.00, model 0.91–2.22",
@@ -266,6 +237,7 @@
   }
  ],
  "lottery": null,
+ "notice": null,
  "topLegs": [
   {
    "fixtureId": 562025,
@@ -493,7 +465,6 @@
    "kickoff": "2026-12-26T15:00:00Z"
   }
  ],
- "notice": null,
  "stats": {
   "settled": 22,
   "won": 13,
@@ -517,9 +488,9 @@
   },
   "clv": {
    "mean": 0.003,
-   "t": 1.94,
-   "n": 38,
-   "positiveShare": 0.63
+   "t": 2,
+   "n": 39,
+   "positiveShare": 0.64
   },
   "calibration": [
    {
