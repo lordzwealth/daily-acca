@@ -26,6 +26,11 @@
      "p": 0.7802742004366903,
      "edge": 0.0611729125938989,
      "gap": 0.0026342095352864803,
+     "close": {
+      "fair": 0.7905,
+      "odd": null,
+      "at": "2026-12-26T14:07:17.514Z"
+     },
      "ctx": {
       "match": "Everton v Sunderland",
       "league": "Premier League",
@@ -41,11 +46,6 @@
         "shortName": "Sunderland"
        }
       }
-     },
-     "close": {
-      "fair": 0.7905,
-      "odd": null,
-      "at": "2026-12-26T14:07:17.514Z"
      }
     },
     {
@@ -78,6 +78,11 @@
         "shortName": "Liverpool"
        }
       }
+     },
+     "close": {
+      "fair": 0.7372,
+      "odd": null,
+      "at": "2026-12-26T16:07:17.353Z"
      }
     }
    ],
@@ -155,6 +160,11 @@
      "p": 0.8419291357495222,
      "edge": -0.02336220253055432,
      "gap": 0.1486046877601036,
+     "close": {
+      "fair": 0.8119,
+      "odd": null,
+      "at": "2026-12-26T14:07:17.514Z"
+     },
      "ctx": {
       "match": "Stoke v Wrexham",
       "league": "Championship",
@@ -184,11 +194,6 @@
        "xG bookies 1.28–0.96, model 0.83–0.43",
        "Stoke home: 7-1 in 6; Wrexham away: 3-6 in 6"
       ]
-     },
-     "close": {
-      "fair": 0.8119,
-      "odd": null,
-      "at": "2026-12-26T14:07:17.514Z"
      }
     },
     {
@@ -206,6 +211,11 @@
      "p": 0.8270811872494389,
      "edge": 0.05039310780678741,
      "gap": 0.06428416470479403,
+     "close": {
+      "fair": 0.7912,
+      "odd": null,
+      "at": "2026-12-26T14:07:17.514Z"
+     },
      "ctx": {
       "match": "Ipswich Town v Brentford",
       "league": "Premier League",
@@ -236,11 +246,6 @@
        "Ipswich Town home: 8-12 in 7; Brentford away: 12-8 in 7",
        "Ipswich Town in relegation zone"
       ]
-     },
-     "close": {
-      "fair": 0.7912,
-      "odd": null,
-      "at": "2026-12-26T14:07:17.514Z"
      }
     }
    ],
@@ -503,9 +508,9 @@
   },
   "clv": {
    "mean": 0.003,
-   "t": 1.96,
-   "n": 42,
-   "positiveShare": 0.62
+   "t": 1.69,
+   "n": 43,
+   "positiveShare": 0.6
   },
   "calibration": [
    {
