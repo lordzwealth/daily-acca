@@ -1,17 +1,499 @@
 {
- "date": "2026-12-25",
- "generatedAt": "2026-12-25T05:05:19.897Z",
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T05:05:31.851Z",
  "requests": {
-  "footballData": 1,
-  "odds": 0,
-  "oddsCreditsLeft": null
+  "footballData": 3,
+  "odds": 2,
+  "oddsCreditsLeft": 240
  },
- "scanned": 0,
- "analysed": 0,
- "slips": [],
+ "scanned": 19,
+ "analysed": 19,
+ "slips": [
+  {
+   "legs": [
+    {
+     "fixtureId": 560705,
+     "label": "Everton draw no bet",
+     "settle": {
+      "kind": "dnb",
+      "side": "home"
+     },
+     "fair": 0.7792205166225756,
+     "model": 0.7818547261578621,
+     "odd": 1.36,
+     "estimated": true,
+     "note": "refund if draw",
+     "p": 0.7802742004366903,
+     "edge": 0.0611729125938989,
+     "gap": 0.0026342095352864803,
+     "ctx": {
+      "match": "Everton v Sunderland",
+      "league": "Premier League",
+      "comp": "PL",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Everton FC",
+        "shortName": "Everton"
+       },
+       "away": {
+        "name": "Sunderland AFC",
+        "shortName": "Sunderland"
+       }
+      },
+      "xg": [
+       1.66,
+       1
+      ],
+      "marketXg": [
+       1.51,
+       0.92
+      ],
+      "books": 25,
+      "why": [
+       "14th (DLDLL) v 16th (LLWDD)",
+       "xG bookies 1.51–0.92, model 1.66–1.00",
+       "Everton home: 11-8 in 7; Sunderland away: 8-15 in 8",
+       "Everton relegation battle; Sunderland relegation battle"
+      ]
+     }
+    },
+    {
+     "fixtureId": 560710,
+     "label": "Under 4.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "under",
+      "line": 4.5
+     },
+     "fair": 0.7511497567039214,
+     "model": 0.9299241386646181,
+     "odd": 1.26,
+     "estimated": true,
+     "p": 0.7811497567039214,
+     "edge": -0.015751306553059008,
+     "gap": 0.17877438196069673,
+     "ctx": {
+      "match": "Hull City v Liverpool",
+      "league": "Premier League",
+      "comp": "PL",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Hull City AFC",
+        "shortName": "Hull City"
+       },
+       "away": {
+        "name": "Liverpool FC",
+        "shortName": "Liverpool"
+       }
+      },
+      "xg": [
+       1.24,
+       0.93
+      ],
+      "marketXg": [
+       1.05,
+       2.31
+      ],
+      "books": 25,
+      "why": [
+       "9th (WDWWL) v 4th (DWLDW)",
+       "xG bookies 1.05–2.31, model 1.24–0.93",
+       "Hull City home: 12-6 in 8; Liverpool away: 11-8 in 7"
+      ]
+     }
+    }
+   ],
+   "totalOdds": 1.71,
+   "prob": 0.61,
+   "ev": 0.044,
+   "result": "pending",
+   "paidOdds": null
+  },
+  {
+   "legs": [
+    {
+     "fixtureId": 562025,
+     "label": "Over 1.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "over",
+      "line": 1.5
+     },
+     "fair": 0.8116090241537484,
+     "model": 0.919738251638198,
+     "odd": 1.16,
+     "estimated": true,
+     "p": 0.8416090241537484,
+     "edge": -0.023733531981651956,
+     "gap": 0.10812922748444964,
+     "ctx": {
+      "match": "Bolton v Burnley",
+      "league": "Championship",
+      "comp": "ELC",
+      "kickoff": "2026-12-26T12:30:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Bolton Wanderers FC",
+        "shortName": "Bolton"
+       },
+       "away": {
+        "name": "Burnley FC",
+        "shortName": "Burnley"
+       }
+      },
+      "xg": [
+       2.3,
+       1.79
+      ],
+      "marketXg": [
+       1.59,
+       1.43
+      ],
+      "books": 22,
+      "why": [
+       "12th (WWWWL) v 20th (WDDLD)",
+       "xG bookies 1.59–1.43, model 2.30–1.79",
+       "Bolton home: 9-13 in 6; Burnley away: 8-14 in 6"
+      ]
+     }
+    },
+    {
+     "fixtureId": 562032,
+     "label": "Under 3.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "under",
+      "line": 3.5
+     },
+     "fair": 0.8119291357495222,
+     "model": 0.9605338235096258,
+     "odd": 1.16,
+     "estimated": true,
+     "p": 0.8419291357495222,
+     "edge": -0.02336220253055432,
+     "gap": 0.1486046877601036,
+     "ctx": {
+      "match": "Stoke v Wrexham",
+      "league": "Championship",
+      "comp": "ELC",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Stoke City FC",
+        "shortName": "Stoke"
+       },
+       "away": {
+        "name": "Wrexham AFC",
+        "shortName": "Wrexham"
+       }
+      },
+      "xg": [
+       0.83,
+       0.43
+      ],
+      "marketXg": [
+       1.28,
+       0.96
+      ],
+      "books": 22,
+      "why": [
+       "5th (LWLWD) v 7th (WDWLW)",
+       "xG bookies 1.28–0.96, model 0.83–0.43",
+       "Stoke home: 7-1 in 6; Wrexham away: 3-6 in 6"
+      ]
+     }
+    },
+    {
+     "fixtureId": 560711,
+     "label": "Brentford draw no bet",
+     "settle": {
+      "kind": "dnb",
+      "side": "away"
+     },
+     "fair": 0.8013675213675213,
+     "model": 0.8656516860723154,
+     "odd": 1.27,
+     "estimated": true,
+     "note": "refund if draw",
+     "p": 0.8270811872494389,
+     "edge": 0.05039310780678741,
+     "gap": 0.06428416470479403,
+     "ctx": {
+      "match": "Ipswich Town v Brentford",
+      "league": "Premier League",
+      "comp": "PL",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Ipswich Town FC",
+        "shortName": "Ipswich Town"
+       },
+       "away": {
+        "name": "Brentford FC",
+        "shortName": "Brentford"
+       }
+      },
+      "xg": [
+       0.91,
+       2.22
+      ],
+      "marketXg": [
+       1.1,
+       2
+      ],
+      "books": 25,
+      "why": [
+       "19th (DLLLL) v 6th (WDDWL)",
+       "xG bookies 1.10–2.00, model 0.91–2.22",
+       "Ipswich Town home: 8-12 in 7; Brentford away: 12-8 in 7",
+       "Ipswich Town in relegation zone"
+      ]
+     }
+    }
+   ],
+   "totalOdds": 1.71,
+   "prob": 0.586,
+   "ev": 0.002,
+   "result": "pending",
+   "paidOdds": null
+  }
+ ],
  "lottery": null,
- "topLegs": [],
- "notice": "No matches in covered leagues today.",
+ "topLegs": [
+  {
+   "fixtureId": 562025,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.8116090241537484,
+   "model": 0.919738251638198,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.8416090241537484,
+   "edge": -0.023733531981651956,
+   "gap": 0.10812922748444964,
+   "match": "Bolton v Burnley",
+   "league": "Championship",
+   "kickoff": "2026-12-26T12:30:00Z"
+  },
+  {
+   "fixtureId": 562025,
+   "label": "Bolton over 0.5 goals",
+   "settle": {
+    "kind": "home_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.7955637420381212,
+   "model": 0.8993577509600658,
+   "odd": 1.19,
+   "estimated": true,
+   "p": 0.8255637420381212,
+   "edge": -0.017579146974635806,
+   "gap": 0.10379400892194457,
+   "match": "Bolton v Burnley",
+   "league": "Championship",
+   "kickoff": "2026-12-26T12:30:00Z"
+  },
+  {
+   "fixtureId": 562025,
+   "label": "Burnley over 0.5 goals",
+   "settle": {
+    "kind": "away_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.7594914559962525,
+   "model": 0.8322275225477053,
+   "odd": 1.24,
+   "estimated": true,
+   "p": 0.7885858826168336,
+   "edge": -0.022153505555126296,
+   "gap": 0.07273606655145282,
+   "match": "Bolton v Burnley",
+   "league": "Championship",
+   "kickoff": "2026-12-26T12:30:00Z"
+  },
+  {
+   "fixtureId": 562030,
+   "label": "Wolverhampton or draw (double chance)",
+   "settle": {
+    "kind": "dc",
+    "side": "hd"
+   },
+   "fair": 0.8291559519757523,
+   "model": 0.8674161456950458,
+   "odd": 1.14,
+   "estimated": true,
+   "p": 0.8444600294634697,
+   "edge": -0.037315566411644685,
+   "gap": 0.038260193719293456,
+   "match": "Wolverhampton v Swansea",
+   "league": "Championship",
+   "kickoff": "2026-12-26T15:00:00Z"
+  },
+  {
+   "fixtureId": 562030,
+   "label": "Wolverhampton or Swansea (no draw)",
+   "settle": {
+    "kind": "dc",
+    "side": "ha"
+   },
+   "fair": 0.7818758549643908,
+   "model": 0.8044149538043538,
+   "odd": 1.21,
+   "estimated": true,
+   "p": 0.790891494500376,
+   "edge": -0.043021291654545046,
+   "gap": 0.022539098839962968,
+   "match": "Wolverhampton v Swansea",
+   "league": "Championship",
+   "kickoff": "2026-12-26T15:00:00Z"
+  },
+  {
+   "fixtureId": 562030,
+   "label": "Wolverhampton draw no bet",
+   "settle": {
+    "kind": "dnb",
+    "side": "home"
+   },
+   "fair": 0.8291559519757523,
+   "model": 0.8674161456950458,
+   "odd": 1.21,
+   "estimated": true,
+   "note": "refund if draw",
+   "p": 0.8444600294634697,
+   "edge": 0.021796635650798146,
+   "gap": 0.038260193719293456,
+   "match": "Wolverhampton v Swansea",
+   "league": "Championship",
+   "kickoff": "2026-12-26T15:00:00Z"
+  },
+  {
+   "fixtureId": 562030,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.8123689074172679,
+   "model": 0.8418065310405762,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.8241439568665911,
+   "edge": -0.04399301003475431,
+   "gap": 0.029437623623308373,
+   "match": "Wolverhampton v Swansea",
+   "league": "Championship",
+   "kickoff": "2026-12-26T15:00:00Z"
+  },
+  {
+   "fixtureId": 562036,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.8094836111876617,
+   "model": 0.8079510432539337,
+   "odd": 1.17,
+   "estimated": true,
+   "p": 0.8088705840141706,
+   "edge": -0.053621416703420466,
+   "gap": -0.001532567933727913,
+   "match": "Charlton v Southampton",
+   "league": "Championship",
+   "kickoff": "2026-12-26T15:00:00Z"
+  },
+  {
+   "fixtureId": 562036,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.8152656865052406,
+   "model": 0.8169823583550797,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.8159523552451762,
+   "edge": -0.05349526791559567,
+   "gap": 0.0017166718498391464,
+   "match": "Charlton v Southampton",
+   "league": "Championship",
+   "kickoff": "2026-12-26T15:00:00Z"
+  },
+  {
+   "fixtureId": 562032,
+   "label": "Under 3.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 3.5
+   },
+   "fair": 0.8119291357495222,
+   "model": 0.9605338235096258,
+   "odd": 1.16,
+   "estimated": true,
+   "p": 0.8419291357495222,
+   "edge": -0.02336220253055432,
+   "gap": 0.1486046877601036,
+   "match": "Stoke v Wrexham",
+   "league": "Championship",
+   "kickoff": "2026-12-26T15:00:00Z"
+  },
+  {
+   "fixtureId": 562034,
+   "label": "West Brom over 0.5 goals",
+   "settle": {
+    "kind": "away_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.771221165625616,
+   "model": 0.7952591805895585,
+   "odd": 1.22,
+   "estimated": true,
+   "p": 0.780836371611193,
+   "edge": -0.047379626634344585,
+   "gap": 0.024038014963942422,
+   "match": "Lincoln City v West Brom",
+   "league": "Championship",
+   "kickoff": "2026-12-26T15:00:00Z"
+  },
+  {
+   "fixtureId": 562031,
+   "label": "QPR or draw (double chance)",
+   "settle": {
+    "kind": "dc",
+    "side": "hd"
+   },
+   "fair": 0.8067812354853692,
+   "model": 0.9226710873456653,
+   "odd": 1.17,
+   "estimated": true,
+   "p": 0.8367812354853692,
+   "edge": -0.020965954482118132,
+   "gap": 0.1158898518602961,
+   "match": "QPR v Bristol City",
+   "league": "Championship",
+   "kickoff": "2026-12-26T15:00:00Z"
+  }
+ ],
+ "notice": null,
  "stats": {
   "settled": 22,
   "won": 13,
@@ -76,7 +558,7 @@
   }
  },
  "yesterday": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slips": [],
   "lottery": null
  }
