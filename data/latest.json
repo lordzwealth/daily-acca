@@ -1,127 +1,90 @@
 {
- "date": "2026-12-27",
- "generatedAt": "2026-12-27T05:05:32.407Z",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T05:05:35.634Z",
  "requests": {
-  "footballData": 3,
-  "odds": 2,
-  "oddsCreditsLeft": 228
+  "footballData": 2,
+  "odds": 1,
+  "oddsCreditsLeft": 226
  },
- "scanned": 4,
+ "scanned": 3,
  "analysed": 3,
  "slips": [],
  "lottery": null,
  "topLegs": [
   {
-   "fixtureId": 560706,
-   "label": "Coventry City or Chelsea (no draw)",
+   "fixtureId": 567399,
+   "label": "Braga or draw (double chance)",
    "settle": {
     "kind": "dc",
-    "side": "ha"
+    "side": "da"
    },
-   "fair": 0.7731699563621652,
-   "model": 0.796925384454443,
-   "odd": 1.22,
+   "fair": 0.8069593854951297,
+   "model": 0.8073555075445771,
+   "odd": 1.17,
    "estimated": true,
-   "p": 0.7826721275990765,
-   "edge": -0.04514000432912679,
-   "gap": 0.02375542809227782,
-   "match": "Coventry City v Chelsea",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T14:00:00Z"
+   "p": 0.8071178343149086,
+   "edge": -0.055672133851557004,
+   "gap": 0.0003961220494473894,
+   "match": "Marítimo v Braga",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-28T18:00:00Z"
   },
   {
-   "fixtureId": 560706,
-   "label": "Over 1.5 goals",
+   "fixtureId": 567399,
+   "label": "Braga draw no bet",
    "settle": {
-    "kind": "ou",
-    "side": "over",
-    "line": 1.5
+    "kind": "dnb",
+    "side": "away"
    },
-   "fair": 0.8180703585847501,
-   "model": 0.9215488300800564,
-   "odd": 1.15,
+   "fair": 0.8069593854951297,
+   "model": 0.8073555075445771,
+   "odd": 1.27,
    "estimated": true,
-   "p": 0.8480703585847501,
-   "edge": -0.024719087627537495,
-   "gap": 0.10347847149530631,
-   "match": "Coventry City v Chelsea",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T14:00:00Z"
+   "note": "refund if draw",
+   "p": 0.8071178343149086,
+   "edge": 0.025039649579933876,
+   "gap": 0.0003961220494473894,
+   "match": "Marítimo v Braga",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-28T18:00:00Z"
   },
   {
-   "fixtureId": 560703,
-   "label": "Over 1.5 goals",
+   "fixtureId": 567399,
+   "label": "Braga over 0.5 goals",
    "settle": {
-    "kind": "ou",
-    "side": "over",
-    "line": 1.5
-   },
-   "fair": 0.8203640585212642,
-   "model": 0.8769079460887098,
-   "odd": 1.15,
-   "estimated": true,
-   "p": 0.8429816135482424,
-   "edge": -0.030571144419521246,
-   "gap": 0.05654388756744566,
-   "match": "Man United v Nottingham",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z"
-  },
-  {
-   "fixtureId": 560703,
-   "label": "Man United over 0.5 goals",
-   "settle": {
-    "kind": "home_ou",
+    "kind": "away_ou",
     "side": "over",
     "line": 0.5
    },
-   "fair": 0.8240398550903343,
-   "model": 0.8237182356643163,
+   "fair": 0.8305160861519564,
+   "model": 0.8271624745494366,
    "odd": 1.14,
    "estimated": true,
-   "p": 0.8239112073199271,
-   "edge": -0.06074122365528323,
-   "gap": -0.00032161942601793836,
-   "match": "Man United v Nottingham",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z"
+   "p": 0.8291746415109484,
+   "edge": -0.05474090867751891,
+   "gap": -0.0033536116025197904,
+   "match": "Marítimo v Braga",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-28T18:00:00Z"
   },
   {
-   "fixtureId": 560704,
-   "label": "Crystal Palace or Arsenal (no draw)",
-   "settle": {
-    "kind": "dc",
-    "side": "ha"
-   },
-   "fair": 0.8100381194409148,
-   "model": 0.7867135778985985,
-   "odd": 1.16,
-   "estimated": true,
-   "p": 0.8007083028239883,
-   "edge": -0.0711783687241736,
-   "gap": -0.023324541542316224,
-   "match": "Crystal Palace v Arsenal",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T19:00:00Z"
-  },
-  {
-   "fixtureId": 560704,
-   "label": "Over 1.5 goals",
+   "fixtureId": 567398,
+   "label": "Under 3.5 goals",
    "settle": {
     "kind": "ou",
-    "side": "over",
-    "line": 1.5
+    "side": "under",
+    "line": 3.5
    },
-   "fair": 0.8204174460873964,
-   "model": 0.8564950416920266,
-   "odd": 1.15,
+   "fair": 0.7602450906209435,
+   "model": 0.9069255796259602,
+   "odd": 1.24,
    "estimated": true,
-   "p": 0.8348484843292485,
-   "edge": -0.039924243021364325,
-   "gap": 0.0360775956046302,
-   "match": "Crystal Palace v Arsenal",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T19:00:00Z"
+   "p": 0.7902450906209435,
+   "edge": -0.020096087630030013,
+   "gap": 0.14668048900501673,
+   "match": "Gil Vicente v Arouca",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-28T18:45:00Z"
   }
  ],
  "notice": null,
@@ -189,265 +152,8 @@
   }
  },
  "yesterday": {
-  "date": "2026-12-26",
-  "slips": [
-   {
-    "legs": [
-     {
-      "fixtureId": 560705,
-      "label": "Everton draw no bet",
-      "settle": {
-       "kind": "dnb",
-       "side": "home"
-      },
-      "fair": 0.7792205166225756,
-      "model": 0.7818547261578621,
-      "odd": 1.36,
-      "estimated": true,
-      "note": "refund if draw",
-      "p": 0.7802742004366903,
-      "edge": 0.0611729125938989,
-      "gap": 0.0026342095352864803,
-      "close": {
-       "fair": 0.7905,
-       "odd": null,
-       "at": "2026-12-26T14:07:17.514Z"
-      },
-      "ctx": {
-       "match": "Everton v Sunderland",
-       "league": "Premier League",
-       "comp": "PL",
-       "kickoff": "2026-12-26T15:00:00Z",
-       "teams": {
-        "home": {
-         "name": "Everton FC",
-         "shortName": "Everton"
-        },
-        "away": {
-         "name": "Sunderland AFC",
-         "shortName": "Sunderland"
-        }
-       }
-      },
-      "result": "lost",
-      "score": "0-2"
-     },
-     {
-      "fixtureId": 560710,
-      "label": "Under 4.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "under",
-       "line": 4.5
-      },
-      "fair": 0.7511497567039214,
-      "model": 0.9299241386646181,
-      "odd": 1.26,
-      "estimated": true,
-      "p": 0.7811497567039214,
-      "edge": -0.015751306553059008,
-      "gap": 0.17877438196069673,
-      "close": {
-       "fair": 0.7372,
-       "odd": null,
-       "at": "2026-12-26T16:07:17.353Z"
-      },
-      "ctx": {
-       "match": "Hull City v Liverpool",
-       "league": "Premier League",
-       "comp": "PL",
-       "kickoff": "2026-12-26T17:30:00Z",
-       "teams": {
-        "home": {
-         "name": "Hull City AFC",
-         "shortName": "Hull City"
-        },
-        "away": {
-         "name": "Liverpool FC",
-         "shortName": "Liverpool"
-        }
-       }
-      },
-      "result": "won",
-      "score": "1-1"
-     }
-    ],
-    "totalOdds": 1.71,
-    "prob": 0.61,
-    "ev": 0.044,
-    "result": "lost",
-    "paidOdds": 0
-   },
-   {
-    "legs": [
-     {
-      "fixtureId": 562025,
-      "label": "Over 1.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "over",
-       "line": 1.5
-      },
-      "fair": 0.8116090241537484,
-      "model": 0.919738251638198,
-      "odd": 1.16,
-      "estimated": true,
-      "p": 0.8416090241537484,
-      "edge": -0.023733531981651956,
-      "gap": 0.10812922748444964,
-      "close": {
-       "fair": 0.8152,
-       "odd": null,
-       "at": "2026-12-26T10:07:20.740Z"
-      },
-      "ctx": {
-       "match": "Bolton v Burnley",
-       "league": "Championship",
-       "comp": "ELC",
-       "kickoff": "2026-12-26T12:30:00Z",
-       "teams": {
-        "home": {
-         "name": "Bolton Wanderers FC",
-         "shortName": "Bolton"
-        },
-        "away": {
-         "name": "Burnley FC",
-         "shortName": "Burnley"
-        }
-       },
-       "referee": null,
-       "xg": [
-        2.3,
-        1.79
-       ],
-       "marketXg": [
-        1.59,
-        1.43
-       ],
-       "why": [
-        "12th (WWWWL) v 20th (WDDLD)",
-        "xG bookies 1.59–1.43, model 2.30–1.79",
-        "Bolton home: 9-13 in 6; Burnley away: 8-14 in 6"
-       ]
-      },
-      "result": "won",
-      "score": "2-1"
-     },
-     {
-      "fixtureId": 562032,
-      "label": "Under 3.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "under",
-       "line": 3.5
-      },
-      "fair": 0.8119291357495222,
-      "model": 0.9605338235096258,
-      "odd": 1.16,
-      "estimated": true,
-      "p": 0.8419291357495222,
-      "edge": -0.02336220253055432,
-      "gap": 0.1486046877601036,
-      "close": {
-       "fair": 0.8119,
-       "odd": null,
-       "at": "2026-12-26T14:07:17.514Z"
-      },
-      "ctx": {
-       "match": "Stoke v Wrexham",
-       "league": "Championship",
-       "comp": "ELC",
-       "kickoff": "2026-12-26T15:00:00Z",
-       "teams": {
-        "home": {
-         "name": "Stoke City FC",
-         "shortName": "Stoke"
-        },
-        "away": {
-         "name": "Wrexham AFC",
-         "shortName": "Wrexham"
-        }
-       },
-       "referee": null,
-       "xg": [
-        0.83,
-        0.43
-       ],
-       "marketXg": [
-        1.28,
-        0.96
-       ],
-       "why": [
-        "5th (LWLWD) v 7th (WDWLW)",
-        "xG bookies 1.28–0.96, model 0.83–0.43",
-        "Stoke home: 7-1 in 6; Wrexham away: 3-6 in 6"
-       ]
-      },
-      "result": "won",
-      "score": "1-2"
-     },
-     {
-      "fixtureId": 560711,
-      "label": "Brentford draw no bet",
-      "settle": {
-       "kind": "dnb",
-       "side": "away"
-      },
-      "fair": 0.8013675213675213,
-      "model": 0.8656516860723154,
-      "odd": 1.27,
-      "estimated": true,
-      "note": "refund if draw",
-      "p": 0.8270811872494389,
-      "edge": 0.05039310780678741,
-      "gap": 0.06428416470479403,
-      "close": {
-       "fair": 0.7912,
-       "odd": null,
-       "at": "2026-12-26T14:07:17.514Z"
-      },
-      "ctx": {
-       "match": "Ipswich Town v Brentford",
-       "league": "Premier League",
-       "comp": "PL",
-       "kickoff": "2026-12-26T15:00:00Z",
-       "teams": {
-        "home": {
-         "name": "Ipswich Town FC",
-         "shortName": "Ipswich Town"
-        },
-        "away": {
-         "name": "Brentford FC",
-         "shortName": "Brentford"
-        }
-       },
-       "referee": null,
-       "xg": [
-        0.91,
-        2.22
-       ],
-       "marketXg": [
-        1.1,
-        2
-       ],
-       "why": [
-        "19th (DLLLL) v 6th (WDDWL)",
-        "xG bookies 1.10–2.00, model 0.91–2.22",
-        "Ipswich Town home: 8-12 in 7; Brentford away: 12-8 in 7",
-        "Ipswich Town in relegation zone"
-       ]
-      },
-      "result": "void",
-      "score": "0-0"
-     }
-    ],
-    "totalOdds": 1.71,
-    "prob": 0.586,
-    "ev": 0.002,
-    "result": "won",
-    "paidOdds": 1.35
-   }
-  ],
+  "date": "2026-12-27",
+  "slips": [],
   "lottery": null
  }
 }
