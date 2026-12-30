@@ -31,7 +31,6 @@
       "league": "Premier League",
       "comp": "PL",
       "kickoff": "2026-12-30T19:30:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Crystal Palace FC",
@@ -41,22 +40,12 @@
         "name": "AFC Bournemouth",
         "shortName": "Bournemouth"
        }
-      },
-      "xg": [
-       1.81,
-       1.97
-      ],
-      "marketXg": [
-       1.2,
-       1.71
-      ],
-      "books": 25,
-      "why": [
-       "19th (LDWDD) v 12th (DLLDL)",
-       "xG bookies 1.20–1.71, model 1.81–1.97",
-       "Crystal Palace home: 12-18 in 8; Bournemouth away: 12-16 in 8",
-       "Crystal Palace in relegation zone"
-      ]
+      }
+     },
+     "close": {
+      "fair": 0.8006,
+      "odd": null,
+      "at": "2026-12-30T18:07:18.370Z"
      }
     },
     {
@@ -79,7 +68,6 @@
       "league": "Premier League",
       "comp": "PL",
       "kickoff": "2026-12-30T19:30:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Manchester United FC",
@@ -89,22 +77,12 @@
         "name": "Sunderland AFC",
         "shortName": "Sunderland"
        }
-      },
-      "xg": [
-       1.82,
-       1.56
-      ],
-      "marketXg": [
-       2,
-       1
-      ],
-      "books": 25,
-      "why": [
-       "17th (LWLLW) v 15th (LWDDW)",
-       "xG bookies 2.00–1.00, model 1.82–1.56",
-       "Man United home: 15-16 in 8; Sunderland away: 10-15 in 9",
-       "Man United relegation battle; Sunderland relegation battle"
-      ]
+      }
+     },
+     "close": {
+      "fair": 0.7953,
+      "odd": null,
+      "at": "2026-12-30T18:07:18.370Z"
      }
     },
     {
@@ -127,7 +105,6 @@
       "league": "Premier League",
       "comp": "PL",
       "kickoff": "2026-12-30T19:30:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Coventry City FC",
@@ -137,22 +114,12 @@
         "name": "Brentford FC",
         "shortName": "Brentford"
        }
-      },
-      "xg": [
-       1.01,
-       2.25
-      ],
-      "marketXg": [
-       1.14,
-       1.94
-      ],
-      "books": 25,
-      "why": [
-       "16th (WLLDL) v 7th (DDWLD)",
-       "xG bookies 1.14–1.94, model 1.01–2.25",
-       "Coventry City home: 13-20 in 9; Brentford away: 12-8 in 8",
-       "Coventry City relegation battle"
-      ]
+      }
+     },
+     "close": {
+      "fair": 0.7927,
+      "odd": null,
+      "at": "2026-12-30T18:07:18.370Z"
      }
     }
    ],
@@ -164,6 +131,7 @@
   }
  ],
  "lottery": null,
+ "notice": null,
  "topLegs": [
   {
    "fixtureId": 560712,
@@ -373,7 +341,6 @@
    "kickoff": "2026-12-30T20:15:00Z"
   }
  ],
- "notice": null,
  "stats": {
   "settled": 24,
   "won": 13,
@@ -396,10 +363,10 @@
    "n": 131
   },
   "clv": {
-   "mean": 0.003,
-   "t": 2.03,
-   "n": 49,
-   "positiveShare": 0.61
+   "mean": 0.002,
+   "t": 1.6,
+   "n": 52,
+   "positiveShare": 0.6
   },
   "calibration": [
    {
@@ -462,6 +429,8 @@
        "odd": null,
        "at": "2026-12-29T16:07:33.033Z"
       },
+      "result": "lost",
+      "score": "0-1",
       "ctx": {
        "match": "Wrexham v Blackburn",
        "league": "Championship",
@@ -477,9 +446,7 @@
          "shortName": "Blackburn"
         }
        }
-      },
-      "result": "lost",
-      "score": "0-1"
+      }
      },
      {
       "fixtureId": 562042,
@@ -500,6 +467,8 @@
        "odd": null,
        "at": "2026-12-29T18:07:18.695Z"
       },
+      "result": "won",
+      "score": "1-0",
       "ctx": {
        "match": "Norwich v Charlton",
        "league": "Championship",
@@ -515,9 +484,7 @@
          "shortName": "Charlton"
         }
        }
-      },
-      "result": "won",
-      "score": "1-0"
+      }
      },
      {
       "fixtureId": 562040,
@@ -539,6 +506,8 @@
        "odd": null,
        "at": "2026-12-29T18:07:18.695Z"
       },
+      "result": "won",
+      "score": "0-0",
       "ctx": {
        "match": "Watford v Wolverhampton",
        "league": "Championship",
@@ -554,9 +523,7 @@
          "shortName": "Wolverhampton"
         }
        }
-      },
-      "result": "won",
-      "score": "0-0"
+      }
      }
     ],
     "totalOdds": 1.73,
@@ -587,6 +554,8 @@
        "odd": null,
        "at": "2026-12-29T18:07:18.695Z"
       },
+      "result": "lost",
+      "score": "0-5",
       "ctx": {
        "match": "Hull City v Leeds United",
        "league": "Premier League",
@@ -616,9 +585,7 @@
         "xG bookies 0.92–1.59, model 1.09–0.65",
         "Hull City home: 13-7 in 9; Leeds United away: 7-10 in 9"
        ]
-      },
-      "result": "lost",
-      "score": "0-5"
+      }
      },
      {
       "fixtureId": 562037,
@@ -640,6 +607,8 @@
        "odd": null,
        "at": "2026-12-29T18:07:18.695Z"
       },
+      "result": "lost",
+      "score": "0-6",
       "ctx": {
        "match": "West Brom v Preston NE",
        "league": "Championship",
@@ -671,9 +640,7 @@
         "West Brom title race",
         "met this season: 1-1"
        ]
-      },
-      "result": "lost",
-      "score": "0-6"
+      }
      },
      {
       "fixtureId": 562045,
@@ -695,6 +662,8 @@
        "odd": null,
        "at": "2026-12-29T18:07:18.695Z"
       },
+      "result": "won",
+      "score": "3-4",
       "ctx": {
        "match": "Birmingham v Cardiff",
        "league": "Championship",
@@ -725,9 +694,7 @@
         "Birmingham home: 11-11 in 6; Cardiff away: 6-10 in 5",
         "met this season: 1-0"
        ]
-      },
-      "result": "won",
-      "score": "3-4"
+      }
      }
     ],
     "totalOdds": 1.72,
