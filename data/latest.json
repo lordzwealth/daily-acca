@@ -1,17 +1,553 @@
 {
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T05:05:26.774Z",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T05:05:44.141Z",
  "requests": {
-  "footballData": 2,
-  "odds": 0,
-  "oddsCreditsLeft": null
+  "footballData": 3,
+  "odds": 2,
+  "oddsCreditsLeft": 496
  },
- "scanned": 0,
- "analysed": 0,
- "slips": [],
+ "scanned": 13,
+ "analysed": 13,
+ "slips": [
+  {
+   "legs": [
+    {
+     "fixtureId": 562060,
+     "label": "West Ham over 0.5 goals",
+     "settle": {
+      "kind": "away_ou",
+      "side": "over",
+      "line": 0.5
+     },
+     "fair": 0.8367539434226448,
+     "model": 0.9406632746132142,
+     "odd": 1.13,
+     "estimated": true,
+     "p": 0.8667539434226448,
+     "edge": -0.020568043932411517,
+     "gap": 0.10390933119056944,
+     "ctx": {
+      "match": "Bristol City v West Ham",
+      "league": "Championship",
+      "comp": "ELC",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Bristol City FC",
+        "shortName": "Bristol City"
+       },
+       "away": {
+        "name": "West Ham United FC",
+        "shortName": "West Ham"
+       }
+      },
+      "xg": [
+       0.67,
+       2.82
+      ],
+      "marketXg": [
+       0.96,
+       1.81
+      ],
+      "books": 22,
+      "why": [
+       "24th (LLLDL) v 16th (LWWDW)",
+       "xG bookies 0.96–1.81, model 0.67–2.82",
+       "Bristol City home: 5-19 in 6; West Ham away: 10-7 in 6",
+       "Bristol City in relegation zone",
+       "met this season: 2-0"
+      ]
+     }
+    },
+    {
+     "fixtureId": 562056,
+     "label": "Norwich or draw (double chance)",
+     "settle": {
+      "kind": "dc",
+      "side": "hd"
+     },
+     "fair": 0.8071610409202338,
+     "model": 0.8736433259445058,
+     "odd": 1.17,
+     "estimated": true,
+     "p": 0.8337539549299426,
+     "edge": -0.024507872731967195,
+     "gap": 0.066482285024272,
+     "ctx": {
+      "match": "Norwich v Lincoln City",
+      "league": "Championship",
+      "comp": "ELC",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Norwich City FC",
+        "shortName": "Norwich"
+       },
+       "away": {
+        "name": "Lincoln City FC",
+        "shortName": "Lincoln City"
+       }
+      },
+      "xg": [
+       1.99,
+       0.76
+      ],
+      "marketXg": [
+       1.89,
+       1
+      ],
+      "books": 22,
+      "why": [
+       "2nd (DDWDW) v 23rd (WDDDL)",
+       "xG bookies 1.89–1.00, model 1.99–0.76",
+       "Norwich home: 12-8 in 7; Lincoln City away: 4-12 in 6",
+       "Norwich title race; Lincoln City in relegation zone",
+       "met this season: 2-2"
+      ]
+     }
+    },
+    {
+     "fixtureId": 560724,
+     "label": "Leeds United draw no bet",
+     "settle": {
+      "kind": "dnb",
+      "side": "home"
+     },
+     "fair": 0.794344473007712,
+     "model": 0.9278023979016052,
+     "odd": 1.31,
+     "estimated": true,
+     "note": "refund if draw",
+     "p": 0.8243444730077121,
+     "edge": 0.07989125964010291,
+     "gap": 0.1334579248938932,
+     "ctx": {
+      "match": "Leeds United v Everton",
+      "league": "Premier League",
+      "comp": "PL",
+      "kickoff": "2027-01-01T20:00:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Leeds United FC",
+        "shortName": "Leeds United"
+       },
+       "away": {
+        "name": "Everton FC",
+        "shortName": "Everton"
+       }
+      },
+      "xg": [
+       1.9,
+       0.45
+      ],
+      "marketXg": [
+       1.61,
+       0.91
+      ],
+      "books": 25,
+      "why": [
+       "5th (WDWLW) v 14th (DLLLD)",
+       "xG bookies 1.61–0.91, model 1.90–0.45",
+       "Leeds United home: 15-4 in 8; Everton away: 7-15 in 9",
+       "Everton relegation battle"
+      ]
+     }
+    }
+   ],
+   "totalOdds": 1.73,
+   "prob": 0.596,
+   "ev": 0.032,
+   "result": "pending",
+   "paidOdds": null
+  },
+  {
+   "legs": [
+    {
+     "fixtureId": 562057,
+     "label": "Swansea draw no bet",
+     "settle": {
+      "kind": "dnb",
+      "side": "home"
+     },
+     "fair": 0.8320316367596783,
+     "model": 0.8765125382563418,
+     "odd": 1.2,
+     "estimated": true,
+     "note": "refund if draw",
+     "p": 0.8498239973583437,
+     "edge": 0.019788796830012334,
+     "gap": 0.044480901496663505,
+     "ctx": {
+      "match": "Swansea v Charlton",
+      "league": "Championship",
+      "comp": "ELC",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Swansea City AFC",
+        "shortName": "Swansea"
+       },
+       "away": {
+        "name": "Charlton Athletic FC",
+        "shortName": "Charlton"
+       }
+      },
+      "xg": [
+       1.93,
+       0.72
+      ],
+      "marketXg": [
+       1.99,
+       0.95
+      ],
+      "books": 22,
+      "why": [
+       "9th (LDDDD) v 15th (LDDWL)",
+       "xG bookies 1.99–0.95, model 1.93–0.72",
+       "Swansea home: 15-8 in 7; Charlton away: 2-10 in 6",
+       "Charlton relegation battle",
+       "met this season: 1-1"
+      ]
+     }
+    },
+    {
+     "fixtureId": 562050,
+     "label": "Cardiff over 0.5 goals",
+     "settle": {
+      "kind": "away_ou",
+      "side": "over",
+      "line": 0.5
+     },
+     "fair": 0.8030880908120519,
+     "model": 0.8392457182351624,
+     "odd": 1.17,
+     "estimated": true,
+     "p": 0.8175511417812962,
+     "edge": -0.043465164115883526,
+     "gap": 0.03615762742311046,
+     "ctx": {
+      "match": "Southampton v Cardiff",
+      "league": "Championship",
+      "comp": "ELC",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Southampton FC",
+        "shortName": "Southampton"
+       },
+       "away": {
+        "name": "Cardiff City FC",
+        "shortName": "Cardiff"
+       }
+      },
+      "xg": [
+       2.31,
+       1.83
+      ],
+      "marketXg": [
+       2.11,
+       1.63
+      ],
+      "books": 22,
+      "why": [
+       "11th (DLWLL) v 10th (DWWLW)",
+       "xG bookies 2.11–1.63, model 2.31–1.83",
+       "Southampton home: 12-7 in 6; Cardiff away: 10-13 in 6",
+       "met this season: 4-1"
+      ]
+     }
+    },
+    {
+     "fixtureId": 562049,
+     "label": "Under 4.5 goals",
+     "settle": {
+      "kind": "ou",
+      "side": "under",
+      "line": 4.5
+     },
+     "fair": 0.7694368506826379,
+     "model": 0.8992308834721214,
+     "odd": 1.23,
+     "estimated": true,
+     "p": 0.7994368506826379,
+     "edge": -0.016692673660355317,
+     "gap": 0.12979403278948354,
+     "ctx": {
+      "match": "Middlesbrough v Preston NE",
+      "league": "Championship",
+      "comp": "ELC",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "referee": null,
+      "teams": {
+       "home": {
+        "name": "Middlesbrough FC",
+        "shortName": "Middlesbrough"
+       },
+       "away": {
+        "name": "Preston North End FC",
+        "shortName": "Preston NE"
+       }
+      },
+      "xg": [
+       1.36,
+       1.08
+      ],
+      "marketXg": [
+       2.45,
+       0.81
+      ],
+      "books": 22,
+      "why": [
+       "3rd (WWWLW) v 19th (LLDDW)",
+       "xG bookies 2.45–0.81, model 1.36–1.08",
+       "Middlesbrough home: 12-4 in 6; Preston NE away: 13-5 in 6",
+       "Middlesbrough title race",
+       "met this season: 1-3"
+      ]
+     }
+    }
+   ],
+   "totalOdds": 1.73,
+   "prob": 0.555,
+   "ev": -0.041,
+   "result": "pending",
+   "paidOdds": null
+  }
+ ],
  "lottery": null,
- "topLegs": [],
- "notice": "No matches in covered leagues today.",
+ "topLegs": [
+  {
+   "fixtureId": 562054,
+   "label": "Birmingham over 0.5 goals",
+   "settle": {
+    "kind": "home_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.8079498274863313,
+   "model": 0.8172449252142311,
+   "odd": 1.17,
+   "estimated": true,
+   "p": 0.8116678665774912,
+   "edge": -0.050348596104335286,
+   "gap": 0.009295097727899826,
+   "match": "Birmingham v Portsmouth",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562050,
+   "label": "Over 0.5 first-half goals",
+   "settle": {
+    "kind": "fh_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.8036300137999094,
+   "model": 0.8342545566419282,
+   "odd": 1.17,
+   "estimated": true,
+   "p": 0.8158798309367169,
+   "edge": -0.045420597804041285,
+   "gap": 0.030624542842018765,
+   "match": "Southampton v Cardiff",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562050,
+   "label": "Cardiff over 0.5 goals",
+   "settle": {
+    "kind": "away_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.8030880908120519,
+   "model": 0.8392457182351624,
+   "odd": 1.17,
+   "estimated": true,
+   "p": 0.8175511417812962,
+   "edge": -0.043465164115883526,
+   "gap": 0.03615762742311046,
+   "match": "Southampton v Cardiff",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562060,
+   "label": "West Ham or draw (double chance)",
+   "settle": {
+    "kind": "dc",
+    "side": "da"
+   },
+   "fair": 0.8087340661302077,
+   "model": 0.9427194648202263,
+   "odd": 1.17,
+   "estimated": true,
+   "p": 0.8387340661302077,
+   "edge": -0.018681142627656966,
+   "gap": 0.13398539869001858,
+   "match": "Bristol City v West Ham",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562060,
+   "label": "Bristol City or West Ham (no draw)",
+   "settle": {
+    "kind": "dc",
+    "side": "ha"
+   },
+   "fair": 0.7553286430366943,
+   "model": 0.8692938501410299,
+   "odd": 1.25,
+   "estimated": true,
+   "p": 0.7853286430366944,
+   "edge": -0.018339196204132047,
+   "gap": 0.11396520710433555,
+   "match": "Bristol City v West Ham",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562060,
+   "label": "West Ham draw no bet",
+   "settle": {
+    "kind": "dnb",
+    "side": "away"
+   },
+   "fair": 0.8087340661302077,
+   "model": 0.9427194648202263,
+   "odd": 1.26,
+   "estimated": true,
+   "note": "refund if draw",
+   "p": 0.8387340661302077,
+   "edge": 0.05680492332406173,
+   "gap": 0.13398539869001858,
+   "match": "Bristol City v West Ham",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562060,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.7733316172698043,
+   "model": 0.8681907257595755,
+   "odd": 1.22,
+   "estimated": true,
+   "p": 0.8033316172698043,
+   "edge": -0.01993542693083883,
+   "gap": 0.0948591084897712,
+   "match": "Bristol City v West Ham",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562060,
+   "label": "West Ham over 0.5 goals",
+   "settle": {
+    "kind": "away_ou",
+    "side": "over",
+    "line": 0.5
+   },
+   "fair": 0.8367539434226448,
+   "model": 0.9406632746132142,
+   "odd": 1.13,
+   "estimated": true,
+   "p": 0.8667539434226448,
+   "edge": -0.020568043932411517,
+   "gap": 0.10390933119056944,
+   "match": "Bristol City v West Ham",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562056,
+   "label": "Norwich or draw (double chance)",
+   "settle": {
+    "kind": "dc",
+    "side": "hd"
+   },
+   "fair": 0.8071610409202338,
+   "model": 0.8736433259445058,
+   "odd": 1.17,
+   "estimated": true,
+   "p": 0.8337539549299426,
+   "edge": -0.024507872731967195,
+   "gap": 0.066482285024272,
+   "match": "Norwich v Lincoln City",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562056,
+   "label": "Norwich draw no bet",
+   "settle": {
+    "kind": "dnb",
+    "side": "home"
+   },
+   "fair": 0.8071610409202338,
+   "model": 0.8736433259445058,
+   "odd": 1.26,
+   "estimated": true,
+   "note": "refund if draw",
+   "p": 0.8337539549299426,
+   "edge": 0.050529983211727636,
+   "gap": 0.066482285024272,
+   "match": "Norwich v Lincoln City",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562056,
+   "label": "Over 1.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "over",
+    "line": 1.5
+   },
+   "fair": 0.7918186658851057,
+   "model": 0.7694678352360558,
+   "odd": 1.19,
+   "estimated": true,
+   "p": 0.7828783336254858,
+   "edge": -0.06837478298567201,
+   "gap": -0.02235083064904997,
+   "match": "Norwich v Lincoln City",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  },
+  {
+   "fixtureId": 562056,
+   "label": "Under 4.5 goals",
+   "settle": {
+    "kind": "ou",
+    "side": "under",
+    "line": 4.5
+   },
+   "fair": 0.8338032392873926,
+   "model": 0.8541042611033759,
+   "odd": 1.13,
+   "estimated": true,
+   "p": 0.8419236480137859,
+   "edge": -0.048626277744421964,
+   "gap": 0.020301021815983256,
+   "match": "Norwich v Lincoln City",
+   "league": "Championship",
+   "kickoff": "2027-01-01T15:00:00Z"
+  }
+ ],
+ "notice": null,
  "stats": {
   "settled": 25,
   "won": 14,
@@ -76,135 +612,8 @@
   }
  },
  "yesterday": {
-  "date": "2026-12-30",
-  "slips": [
-   {
-    "legs": [
-     {
-      "fixtureId": 560721,
-      "label": "Bournemouth over 0.5 goals",
-      "settle": {
-       "kind": "away_ou",
-       "side": "over",
-       "line": 0.5
-      },
-      "fair": 0.819585454504236,
-      "model": 0.8612228471571015,
-      "odd": 1.15,
-      "estimated": true,
-      "p": 0.8362404115653822,
-      "edge": -0.03832352669981054,
-      "gap": 0.04163739265286548,
-      "close": {
-       "fair": 0.8006,
-       "odd": null,
-       "at": "2026-12-30T18:07:18.370Z"
-      },
-      "ctx": {
-       "match": "Crystal Palace v Bournemouth",
-       "league": "Premier League",
-       "comp": "PL",
-       "kickoff": "2026-12-30T19:30:00Z",
-       "teams": {
-        "home": {
-         "name": "Crystal Palace FC",
-         "shortName": "Crystal Palace"
-        },
-        "away": {
-         "name": "AFC Bournemouth",
-         "shortName": "Bournemouth"
-        }
-       }
-      },
-      "result": "won",
-      "score": "0-2"
-     },
-     {
-      "fixtureId": 560717,
-      "label": "Over 1.5 goals",
-      "settle": {
-       "kind": "ou",
-       "side": "over",
-       "line": 1.5
-      },
-      "fair": 0.8088160671474371,
-      "model": 0.8585072700458172,
-      "odd": 1.17,
-      "estimated": true,
-      "p": 0.8286925483067892,
-      "edge": -0.03042971848105669,
-      "gap": 0.04969120289838003,
-      "close": {
-       "fair": 0.7953,
-       "odd": null,
-       "at": "2026-12-30T18:07:18.370Z"
-      },
-      "ctx": {
-       "match": "Man United v Sunderland",
-       "league": "Premier League",
-       "comp": "PL",
-       "kickoff": "2026-12-30T19:30:00Z",
-       "teams": {
-        "home": {
-         "name": "Manchester United FC",
-         "shortName": "Man United"
-        },
-        "away": {
-         "name": "Sunderland AFC",
-         "shortName": "Sunderland"
-        }
-       }
-      },
-      "result": "won",
-      "score": "2-0"
-     },
-     {
-      "fixtureId": 560713,
-      "label": "Brentford draw no bet",
-      "settle": {
-       "kind": "dnb",
-       "side": "away"
-      },
-      "fair": 0.7852980793970307,
-      "model": 0.8497594399489734,
-      "odd": 1.31,
-      "estimated": true,
-      "note": "refund if draw",
-      "p": 0.8110826236178077,
-      "edge": 0.06251823693932823,
-      "gap": 0.06446136055194274,
-      "close": {
-       "fair": 0.7927,
-       "odd": null,
-       "at": "2026-12-30T18:07:18.370Z"
-      },
-      "ctx": {
-       "match": "Coventry City v Brentford",
-       "league": "Premier League",
-       "comp": "PL",
-       "kickoff": "2026-12-30T19:30:00Z",
-       "teams": {
-        "home": {
-         "name": "Coventry City FC",
-         "shortName": "Coventry City"
-        },
-        "away": {
-         "name": "Brentford FC",
-         "shortName": "Brentford"
-        }
-       }
-      },
-      "result": "won",
-      "score": "1-3"
-     }
-    ],
-    "totalOdds": 1.76,
-    "prob": 0.562,
-    "ev": -0.009,
-    "result": "won",
-    "paidOdds": 1.76
-   }
-  ],
+  "date": "2026-12-31",
+  "slips": [],
   "lottery": null
  }
 }
