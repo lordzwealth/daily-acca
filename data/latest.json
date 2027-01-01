@@ -31,7 +31,6 @@
       "league": "Championship",
       "comp": "ELC",
       "kickoff": "2027-01-01T15:00:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Bristol City FC",
@@ -41,23 +40,12 @@
         "name": "West Ham United FC",
         "shortName": "West Ham"
        }
-      },
-      "xg": [
-       0.67,
-       2.82
-      ],
-      "marketXg": [
-       0.96,
-       1.81
-      ],
-      "books": 22,
-      "why": [
-       "24th (LLLDL) v 16th (LWWDW)",
-       "xG bookies 0.96–1.81, model 0.67–2.82",
-       "Bristol City home: 5-19 in 6; West Ham away: 10-7 in 6",
-       "Bristol City in relegation zone",
-       "met this season: 2-0"
-      ]
+      }
+     },
+     "close": {
+      "fair": 0.8408,
+      "odd": null,
+      "at": "2027-01-01T14:07:13.689Z"
      }
     },
     {
@@ -79,7 +67,6 @@
       "league": "Championship",
       "comp": "ELC",
       "kickoff": "2027-01-01T15:00:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Norwich City FC",
@@ -89,23 +76,12 @@
         "name": "Lincoln City FC",
         "shortName": "Lincoln City"
        }
-      },
-      "xg": [
-       1.99,
-       0.76
-      ],
-      "marketXg": [
-       1.89,
-       1
-      ],
-      "books": 22,
-      "why": [
-       "2nd (DDWDW) v 23rd (WDDDL)",
-       "xG bookies 1.89–1.00, model 1.99–0.76",
-       "Norwich home: 12-8 in 7; Lincoln City away: 4-12 in 6",
-       "Norwich title race; Lincoln City in relegation zone",
-       "met this season: 2-2"
-      ]
+      }
+     },
+     "close": {
+      "fair": 0.8052,
+      "odd": null,
+      "at": "2027-01-01T14:07:13.689Z"
      }
     },
     {
@@ -128,7 +104,6 @@
       "league": "Premier League",
       "comp": "PL",
       "kickoff": "2027-01-01T20:00:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Leeds United FC",
@@ -138,22 +113,7 @@
         "name": "Everton FC",
         "shortName": "Everton"
        }
-      },
-      "xg": [
-       1.9,
-       0.45
-      ],
-      "marketXg": [
-       1.61,
-       0.91
-      ],
-      "books": 25,
-      "why": [
-       "5th (WDWLW) v 14th (DLLLD)",
-       "xG bookies 1.61–0.91, model 1.90–0.45",
-       "Leeds United home: 15-4 in 8; Everton away: 7-15 in 9",
-       "Everton relegation battle"
-      ]
+      }
      }
     }
    ],
@@ -185,7 +145,6 @@
       "league": "Championship",
       "comp": "ELC",
       "kickoff": "2027-01-01T15:00:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Swansea City AFC",
@@ -196,6 +155,7 @@
         "shortName": "Charlton"
        }
       },
+      "referee": null,
       "xg": [
        1.93,
        0.72
@@ -204,7 +164,6 @@
        1.99,
        0.95
       ],
-      "books": 22,
       "why": [
        "9th (LDDDD) v 15th (LDDWL)",
        "xG bookies 1.99–0.95, model 1.93–0.72",
@@ -212,6 +171,11 @@
        "Charlton relegation battle",
        "met this season: 1-1"
       ]
+     },
+     "close": {
+      "fair": 0.8095,
+      "odd": null,
+      "at": "2027-01-01T14:07:13.689Z"
      }
     },
     {
@@ -234,7 +198,6 @@
       "league": "Championship",
       "comp": "ELC",
       "kickoff": "2027-01-01T15:00:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Southampton FC",
@@ -245,6 +208,7 @@
         "shortName": "Cardiff"
        }
       },
+      "referee": null,
       "xg": [
        2.31,
        1.83
@@ -253,13 +217,17 @@
        2.11,
        1.63
       ],
-      "books": 22,
       "why": [
        "11th (DLWLL) v 10th (DWWLW)",
        "xG bookies 2.11–1.63, model 2.31–1.83",
        "Southampton home: 12-7 in 6; Cardiff away: 10-13 in 6",
        "met this season: 4-1"
       ]
+     },
+     "close": {
+      "fair": 0.7981,
+      "odd": null,
+      "at": "2027-01-01T14:07:13.689Z"
      }
     },
     {
@@ -282,7 +250,6 @@
       "league": "Championship",
       "comp": "ELC",
       "kickoff": "2027-01-01T15:00:00Z",
-      "referee": null,
       "teams": {
        "home": {
         "name": "Middlesbrough FC",
@@ -293,6 +260,7 @@
         "shortName": "Preston NE"
        }
       },
+      "referee": null,
       "xg": [
        1.36,
        1.08
@@ -301,7 +269,6 @@
        2.45,
        0.81
       ],
-      "books": 22,
       "why": [
        "3rd (WWWLW) v 19th (LLDDW)",
        "xG bookies 2.45–0.81, model 1.36–1.08",
@@ -309,6 +276,11 @@
        "Middlesbrough title race",
        "met this season: 1-3"
       ]
+     },
+     "close": {
+      "fair": 0.7626,
+      "odd": null,
+      "at": "2027-01-01T14:07:13.689Z"
      }
     }
    ],
@@ -320,6 +292,7 @@
   }
  ],
  "lottery": null,
+ "notice": null,
  "topLegs": [
   {
    "fixtureId": 562054,
@@ -547,7 +520,6 @@
    "kickoff": "2027-01-01T15:00:00Z"
   }
  ],
- "notice": null,
  "stats": {
   "settled": 25,
   "won": 14,
@@ -571,9 +543,9 @@
   },
   "clv": {
    "mean": 0.002,
-   "t": 1.6,
-   "n": 52,
-   "positiveShare": 0.6
+   "t": 1.13,
+   "n": 57,
+   "positiveShare": 0.56
   },
   "calibration": [
    {
