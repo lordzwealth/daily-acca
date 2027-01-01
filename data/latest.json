@@ -26,6 +26,11 @@
      "p": 0.8667539434226448,
      "edge": -0.020568043932411517,
      "gap": 0.10390933119056944,
+     "close": {
+      "fair": 0.8408,
+      "odd": null,
+      "at": "2027-01-01T14:07:13.689Z"
+     },
      "ctx": {
       "match": "Bristol City v West Ham",
       "league": "Championship",
@@ -41,11 +46,6 @@
         "shortName": "West Ham"
        }
       }
-     },
-     "close": {
-      "fair": 0.8408,
-      "odd": null,
-      "at": "2027-01-01T14:07:13.689Z"
      }
     },
     {
@@ -62,6 +62,11 @@
      "p": 0.8337539549299426,
      "edge": -0.024507872731967195,
      "gap": 0.066482285024272,
+     "close": {
+      "fair": 0.8052,
+      "odd": null,
+      "at": "2027-01-01T14:07:13.689Z"
+     },
      "ctx": {
       "match": "Norwich v Lincoln City",
       "league": "Championship",
@@ -77,11 +82,6 @@
         "shortName": "Lincoln City"
        }
       }
-     },
-     "close": {
-      "fair": 0.8052,
-      "odd": null,
-      "at": "2027-01-01T14:07:13.689Z"
      }
     },
     {
@@ -114,6 +114,11 @@
         "shortName": "Everton"
        }
       }
+     },
+     "close": {
+      "fair": 0.7917,
+      "odd": null,
+      "at": "2027-01-01T18:07:13.457Z"
      }
     }
    ],
@@ -140,6 +145,11 @@
      "p": 0.8498239973583437,
      "edge": 0.019788796830012334,
      "gap": 0.044480901496663505,
+     "close": {
+      "fair": 0.8095,
+      "odd": null,
+      "at": "2027-01-01T14:07:13.689Z"
+     },
      "ctx": {
       "match": "Swansea v Charlton",
       "league": "Championship",
@@ -171,11 +181,6 @@
        "Charlton relegation battle",
        "met this season: 1-1"
       ]
-     },
-     "close": {
-      "fair": 0.8095,
-      "odd": null,
-      "at": "2027-01-01T14:07:13.689Z"
      }
     },
     {
@@ -193,6 +198,11 @@
      "p": 0.8175511417812962,
      "edge": -0.043465164115883526,
      "gap": 0.03615762742311046,
+     "close": {
+      "fair": 0.7981,
+      "odd": null,
+      "at": "2027-01-01T14:07:13.689Z"
+     },
      "ctx": {
       "match": "Southampton v Cardiff",
       "league": "Championship",
@@ -223,11 +233,6 @@
        "Southampton home: 12-7 in 6; Cardiff away: 10-13 in 6",
        "met this season: 4-1"
       ]
-     },
-     "close": {
-      "fair": 0.7981,
-      "odd": null,
-      "at": "2027-01-01T14:07:13.689Z"
      }
     },
     {
@@ -245,6 +250,11 @@
      "p": 0.7994368506826379,
      "edge": -0.016692673660355317,
      "gap": 0.12979403278948354,
+     "close": {
+      "fair": 0.7626,
+      "odd": null,
+      "at": "2027-01-01T14:07:13.689Z"
+     },
      "ctx": {
       "match": "Middlesbrough v Preston NE",
       "league": "Championship",
@@ -276,11 +286,6 @@
        "Middlesbrough title race",
        "met this season: 1-3"
       ]
-     },
-     "close": {
-      "fair": 0.7626,
-      "odd": null,
-      "at": "2027-01-01T14:07:13.689Z"
      }
     }
    ],
@@ -543,9 +548,9 @@
   },
   "clv": {
    "mean": 0.002,
-   "t": 1.13,
-   "n": 57,
-   "positiveShare": 0.56
+   "t": 1.1,
+   "n": 58,
+   "positiveShare": 0.55
   },
   "calibration": [
    {
