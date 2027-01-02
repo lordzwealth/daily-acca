@@ -63,6 +63,11 @@
      "p": 0.8605160861519577,
      "edge": -0.019011661786768275,
      "gap": 0.13423804949113738,
+     "close": {
+      "fair": 0.8408,
+      "odd": null,
+      "at": "2027-01-02T12:07:11.488Z"
+     },
      "ctx": {
       "match": "Fiorentina v Lazio",
       "league": "Serie A",
@@ -78,11 +83,6 @@
         "shortName": "Lazio"
        }
       }
-     },
-     "close": {
-      "fair": 0.8408,
-      "odd": null,
-      "at": "2027-01-02T12:07:11.488Z"
      }
     },
     {
@@ -193,6 +193,11 @@
      "p": 0.8156823106177562,
      "edge": 0.035916534484550455,
      "gap": 0.02945907408145121,
+     "close": {
+      "fair": 0.8089,
+      "odd": null,
+      "at": "2027-01-02T12:07:11.488Z"
+     },
      "ctx": {
       "match": "Rayo Vallecano v Atleti",
       "league": "La Liga",
@@ -223,11 +228,6 @@
        "Rayo Vallecano home: 14-16 in 9; Atleti away: 20-9 in 10",
        "Atleti title race"
       ]
-     },
-     "close": {
-      "fair": 0.8089,
-      "odd": null,
-      "at": "2027-01-02T12:07:11.488Z"
      }
     },
     {
@@ -275,6 +275,11 @@
        "Brest home: 11-7 in 7; Marseille away: 13-7 in 7",
        "Marseille title race"
       ]
+     },
+     "close": {
+      "fair": 0.8194,
+      "odd": null,
+      "at": "2027-01-02T14:07:13.378Z"
      }
     }
    ],
@@ -535,9 +540,9 @@
   },
   "clv": {
    "mean": 0.002,
-   "t": 1.19,
-   "n": 62,
-   "positiveShare": 0.55
+   "t": 1.14,
+   "n": 63,
+   "positiveShare": 0.54
   },
   "calibration": [
    {
