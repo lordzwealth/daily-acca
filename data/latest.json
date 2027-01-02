@@ -26,6 +26,11 @@
      "p": 0.7979340700505714,
      "edge": 0.07721099456827152,
      "gap": 0.1986133194327807,
+     "close": {
+      "fair": 0.7618,
+      "odd": null,
+      "at": "2027-01-02T10:07:13.916Z"
+     },
      "ctx": {
       "match": "Brighton Hove v Man United",
       "league": "Premier League",
@@ -41,11 +46,6 @@
         "shortName": "Man United"
        }
       }
-     },
-     "close": {
-      "fair": 0.7618,
-      "odd": null,
-      "at": "2027-01-02T10:07:13.916Z"
      }
     },
     {
@@ -78,6 +78,11 @@
         "shortName": "Lazio"
        }
       }
+     },
+     "close": {
+      "fair": 0.8408,
+      "odd": null,
+      "at": "2027-01-02T12:07:11.488Z"
      }
     },
     {
@@ -136,6 +141,11 @@
      "p": 0.8394331607017683,
      "edge": -0.017863201978931098,
      "gap": 0.14741994401814784,
+     "close": {
+      "fair": 0.8094,
+      "odd": null,
+      "at": "2027-01-02T10:07:13.916Z"
+     },
      "ctx": {
       "match": "Cagliari v Genoa",
       "league": "Serie A",
@@ -166,11 +176,6 @@
        "Cagliari home: 3-5 in 7; Genoa away: 5-13 in 7",
        "Cagliari relegation battle; Genoa relegation battle"
       ]
-     },
-     "close": {
-      "fair": 0.8094,
-      "odd": null,
-      "at": "2027-01-02T10:07:13.916Z"
      }
     },
     {
@@ -218,6 +223,11 @@
        "Rayo Vallecano home: 14-16 in 9; Atleti away: 20-9 in 10",
        "Atleti title race"
       ]
+     },
+     "close": {
+      "fair": 0.8089,
+      "odd": null,
+      "at": "2027-01-02T12:07:11.488Z"
      }
     },
     {
@@ -524,10 +534,10 @@
    "n": 140
   },
   "clv": {
-   "mean": 0.001,
-   "t": 1.02,
-   "n": 60,
-   "positiveShare": 0.53
+   "mean": 0.002,
+   "t": 1.19,
+   "n": 62,
+   "positiveShare": 0.55
   },
   "calibration": [
    {
